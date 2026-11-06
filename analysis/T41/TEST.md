@@ -1,6 +1,6 @@
 # T41 · Case study at scale: a 60-product category review with a launch (pre-registration, 2026-11-06)
 
-Scoped with the user 2026-11-06 (conjoint docs/OPTIMIZER.md). Kill criteria proposed by Claude, **not yet accepted**.
+Scoped with the user 2026-11-06 (conjoint docs/OPTIMIZER.md). Kill criteria proposed by Claude, accepted by the user 2026-11-06.
 
 ## Why
 
@@ -38,9 +38,9 @@ with the same data.
   choice (tuned on the holdout), each on respondent means and over 100 posterior draws.
 - **Capability benchmark (no pass criterion):** R's probit fitters on rep 0 (`mlogit` with probit = TRUE; `MNP`),
   6-hour limit each on a 4-core Modal CPU container; record fit time, failure or result, and its D1 pick if it
-  finishes. Stata not tested (no licence). Python: T31 already stopped pybhatlib (MACML) after ~11 iterations.
+  finishes. Stata not tested (no licence); the case study names only what was run (user 2026-11-06: R likely stands for Stata, but the page says R). Python: T31 already stopped pybhatlib (MACML) after ~11 iterations.
 
-## Kill criteria (proposed)
+## Kill criteria (accepted 2026-11-06)
 
 Δ = best standard arm's regret − Chosŏn's regret, points of % best profit, paired over the 5 `uneven` reps, Holm
 over D1 and D2.
