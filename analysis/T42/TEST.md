@@ -35,7 +35,10 @@ case where the engine beats GHK as d grows, or does shared-draw simulation solve
 | 60 | simulation 100k | 0.15 | 0.10 / 0.030 | 1 | 0.071 |
 | 60 | simulation 2M (the reference) | 4 (both shelves) | | 1 | 0.015 (its noise) |
 
-Order 0 tracks order 1 (max share error 0.6-1.4 points). GHK at 65,536 draws: drop TV 0.009 / 0.028 / 0.064.
+Order 0 tracks order 1 (max share error 0.6-1.4 points). Plain order 2 (v0.3.1 "highest"; `o2.py`, added after
+the user asked) ties the fast engine: J = 20 / 40 / 60 share error max 0.09 / 0.12 / 0.12, mean 0.04 / 0.04 / 0.03
+points, raw sum 0.992 / 0.974 / 0.957, drop TV 0.023 / 0.048 / 0.111, 0.008 / 0.028 / 0.084 s; identical with
+dup_corr = 0 (no near-copy pairs here, the switch never fires). GHK at 65,536 draws: drop TV 0.009 / 0.028 / 0.064.
 
 - **Shares:** GHK 1,024, the fast engine and 100k shoppers are equally accurate on average (mean error 0.03-0.04
   points at J = 60). The fast engine is 4-5x faster than GHK at every J (not a growing gap here), but its raw shares
