@@ -1,0 +1,8 @@
+{
+ "kind": "mlogit",
+ "status": "stopped at the 6-hour limit",
+ "seconds": 21600.099128246307,
+ "stdout": "390000 rows, 30000 choices, 2000 respondents\nInitial value of the function : 72256.4958437736 \niteration 1, step = 1, lnL = 71415.15613917, chi2 = 1340.33400256\niteration 2, step = 0.25, lnL = 71332.56214081, chi2 = 606.2122348\niteration 3, step = 0.5, lnL = 71327.79931661, chi2 = 53.40444669\niteration 4, step = 0.5, lnL = 71317.98342738, chi2 = 49.37661601\niteration 5, step = 0.25, lnL = 71309.71831706, chi2 = 95.60832865\n",
+ "stderr": "",
+ "coef": null
+}

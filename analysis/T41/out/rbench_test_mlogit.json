@@ -1,0 +1,8 @@
+{
+ "kind": "mlogit",
+ "status": "error (exit 1)",
+ "seconds": 124.30293846130371,
+ "stdout": "19500 rows, 1500 choices, 100 respondents\nInitial value of the function : 3573.86506059883 \niteration 1, step = 0.5, lnL = 3534.7138398, chi2 = 125.64067099\n",
+ "stderr": "Error in if (is.null(initial.value) || lnl <= initial.value) break : \n  missing value where TRUE/FALSE needed\nCalls: mlogit ... eval -> mlogit.optim -> eval -> eval -> lnl.mprobit\nExecution halted\n",
+ "coef": null
+}
