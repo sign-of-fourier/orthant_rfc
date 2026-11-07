@@ -92,7 +92,7 @@ def run(truth, rep):
     combos, _, mg = t41.columns()
     n = len(w["shelf"])
     shelf = list(range(n))
-    flv, brd, pk = (combos[:n, a] for a in range(3))
+    brd, flv, pk = (combos[:n, a] for a in range(3))          # world() combos are (brand, flavor, pack)
     same = {name: (v[:, None] == v[None, :]) for name, v in (("flavor", flv), ("brand", brd), ("pack", pk))}
     T = t41.truth_scorer(truth)
     Dt = diversion(T, shelf)

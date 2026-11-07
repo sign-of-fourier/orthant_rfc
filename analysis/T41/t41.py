@@ -43,7 +43,10 @@ TVAR = math.pi ** 2 / 6
 B_TRUE = [0.2, 0.1, -0.1, -0.3, -0.4, 0.3, 0.1, 0.2, -0.1, -0.2, 0.9, -1.6, 1.0]
 SD_TRUE = [0.5] * 5 + [0.6] * 5 + [0.4, 0.4, 1.0]
 TRUTHS = {"uneven": dict(brand=0.25, flavor=0.40, pack=0.05, product=0.30),
-          "flat": dict(product=1.0)}
+          "flat": dict(product=1.0),
+          # T43 guard: a real decision tree, flavor -> brand -> pack (a shock per flavor, one per flavor x brand
+          # branch shared by its two packs, then the product's own)
+          "tree": dict(flavor=0.40, flavor_brand=0.25, product=0.35)}
 R_TRUTH = 300_000
 R_MODEL = 100_000                      # Choson arm: simulated shoppers at the point estimate
 RFC_R_MEANS, RFC_R_DRAWS = 50, 2
@@ -103,6 +106,10 @@ def shocks(rng, R, combos, shares, n_lv=(6, 6, 2)):
         if s > 0:
             Z = rng.standard_normal((R, n_lv[a]))
             E += math.sqrt(s * TVAR) * Z[:, combos[:, a]]
+    s = shares.get("flavor_brand", 0.0)
+    if s > 0:
+        Z = rng.standard_normal((R, 36))
+        E += math.sqrt(s * TVAR) * Z[:, combos[:, 1] * 6 + combos[:, 0]]
     return E, math.sqrt(TVAR) * rng.standard_normal(R)
 
 
@@ -129,6 +136,10 @@ def make_data(truth, rep):
             if s > 0:
                 Z = r_data.standard_normal((m, T_TASKS, (6, 6, 2)[a]))
                 e += math.sqrt(s * TVAR) * np.take_along_axis(Z, cmb[n0:n1, :, :, a], 2)
+        s = sh.get("flavor_brand", 0.0)
+        if s > 0:
+            Z = r_data.standard_normal((m, T_TASKS, 36))
+            e += math.sqrt(s * TVAR) * np.take_along_axis(Z, cmb[n0:n1, :, :, 1] * 6 + cmb[n0:n1, :, :, 0], 2)
         eps[n0:n1, :, :J_TASK] = e
         eps[n0:n1, :, J_TASK] = math.sqrt(TVAR) * r_data.standard_normal((m, T_TASKS))
     y = (U + eps).argmax(-1)

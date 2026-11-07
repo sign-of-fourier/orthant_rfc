@@ -108,6 +108,11 @@ Regret in points of % best profit; forecast = own forecast of its pick's profit 
 
 ## Part B: where switching goes (2026-11-06, on the same fits; `t41b.py`, `out/*/partb.json`, `out/partb_summary.json`)
 
+**Corrected 2026-11-07.** The first version read world()'s product columns as (flavor, brand, pack) instead of (brand,
+flavor, pack): its "same brand" was same flavor and vice versa, and the brand-owner analysis grouped products by
+flavor. Found while building T43; rerun on the same fits. The numbers below are the corrected ones; the published
+case study and home page were corrected the same day.
+
 Added after the user's reframe: the case study's point is the switching pattern, which category-profit decisions
 barely touch (a retailer keeps the buyer whichever product they move to). No pass/fail rule; descriptive.
 
@@ -120,21 +125,21 @@ barely touch (a retailer keeps the buyer whichever product they move to). No pas
 
 | | truth | Chosŏn | SoP means | RFC means | SoP draws | RFC draws |
 |---|---|---|---|---|---|---|
-| cut product's buyers to the same brand | 45.2% | 47.1% | 18.6% | 26.5% | 20.7% | 26.0% |
-| ... same flavor | 35.9% | 38.6% | 17.2% | 25.4% | 19.3% | 24.6% |
+| cut product's buyers to the same flavor | 45.2% | 47.1% | 18.6% | 26.5% | 20.7% | 26.0% |
+| ... same brand | 35.9% | 38.6% | 17.2% | 25.4% | 19.3% | 24.6% |
 | ... same pack | 55.8% | 55.8% | 49.6% | 59.3% | 51.4% | 57.6% |
 | buyers sent to the wrong place (TV distance) | 0 | 9.3% | 37.2% | 23.4% | 33.5% | 24.3% |
-| launch: share of volume from own products | 10.4% | 10.4% (abs err 1.0) | 15.3% | 13.9% | 15.0% | 14.0% |
-| launch: own profit gain, abs error | | 5% | 10% | 11% | 10% | 10% |
-| brand cuts 3 of 10: regret / abs forecast error | | 0.13 / 2.1% | 0.38 / 5.9% | 0.24 / 6.7% | 0.34 / 3.8% | 0.19 / 4.3% |
+| launch: share of volume from own brand's products | 38.8% | 41.4% (abs err 2.8) | 18.9% | 27.1% | 21.1% | 26.4% |
+| launch: own profit gain vs truth (mean) | | -5% | +47% | +28% | +44% | +30% |
+| brand cuts 3 of 10: regret / abs forecast error | | 0.23 / 2.3% | 0.98 / 6.7% | 1.02 / 7.8% | 0.37 / 5.8% | 0.35 / 6.0% |
 
-- The standard method sends about half as many of a cut product's buyers to the same brand and the same flavor as
+- The standard method sends about half as many of a cut product's buyers to the same flavor and the same brand as
   really go there, on every survey; RFC moves part way and puts relatively too much on pack (59% vs 56%).
-- It overstates a brand's self-cannibalization by about half (14-15% vs 10.4%): the truth's flavor pull draws the
-  launch's buyers from other brands' same-flavor products, which a logit cannot represent.
-- `flat` guard (2 surveys): Chosŏn diversion error 9.5% vs 5.9-8.6% (the argmax arms carry simulation noise, about
-  1,600 simulated buyers per removed product; the logit arms are exact given their parameters); cannibalization
-  error 1.0 vs 0.9-1.3 points; no structure invented (same brand 22.8% vs truth 22.9%).
+- It understates a brand's self-cannibalization by a third to a half (19-27% vs 39%) and so overstates the launch's
+  added profit by 28-47% (every brand, every survey: +4% to +77%); Chosŏn -5% (-18% to +9%).
+- `flat` guard (2 surveys): diversion error Chosŏn 9.5% vs 5.9-8.6% (the argmax arms carry simulation noise; the
+  logit arms are exact given their parameters); same flavor 22.8% vs truth 22.9%, same brand 21.7% vs 20.3%: no
+  structure invented. Cannibalization error 1.3 vs 2.1-4.1 points, cut regret 0.18 vs 0.67-1.20.
 
 ## Part C: what other tools can fit (2026-11-06/07; `rbench.py`/`rbench.R`, `others.py`/`apollo.R`, `out/rbench_*`, `out/others_*`)
 
