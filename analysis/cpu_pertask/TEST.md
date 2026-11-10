@@ -105,3 +105,51 @@ M = 4,096 and 0.0003 at 16,384 (simulation noise only). Modal CPU, 4 cores:
 Shares and diversion identical (same fit). The finish took 154 / 363 s here vs 127 / 314 s in the first timing
 (container-to-container spread ~15%). The engine is not an option for this step (panel orthants of 100-240 dims: the
 engine is 5-58 nats off, ENGINE.md, T18). Cost: 2 containers, ~$0.05.
+
+## Engine vs GHK at 12-20 per task (`engine_cpu.py`, `out_engine_cpu.json`)
+
+Question: T27 had GHK needing 6-23x the engine's time for the same accuracy from d = 16 (random Ω, one core). Does
+the engine beat per-task GHK inside the CPU fit at 16-20 products per task? Modal CPU, 4 cores (fit_cpu). Showcase
+truth A, 200 respondents x 9 fit tasks (1,800 tasks), at the 1,000 x 20 fit's estimate; reference GHK M = 16,384.
+Error = |log P - log P_ref| per task.
+
+| per task | J = 12 | J = 16 | J = 20 |
+|---|---|---|---|
+| GHK M = 256: ms, median / p99 error | 0.058, 0.0011 / 0.0050 | 0.116, 0.0014 / 0.0074 | 0.161, 0.0019 / 0.0084 |
+| GHK M = 1,024 | 0.224, 0.0002 / 0.0014 | 0.454, 0.0005 / 0.0025 | 0.497, 0.0006 / 0.0031 |
+| engine smooth | 0.111, 0.0042 / 0.029 | 0.188, 0.0060 / 0.047 | 0.259, 0.0078 / 0.055 |
+| engine order 2 | 0.096, 0.0049 / 0.029 | 0.156, 0.0071 / 0.045 | 0.198, 0.0093 / 0.052 |
+| fit evaluation (LL + gradient): GHK 256 by autograd | 0.20 | 0.27 | 0.38 |
+| engine smooth, central differences (45 calls) | 5.0 | 8.5 | 11.7 |
+
+The engine is slower than GHK M = 256 and 4x less accurate at every size here, and the gap does not close with J.
+GHK ran on 4 threads (torch), the engine on numpy, one thread (it is vectorized over rows but numpy's elementwise
+work is single-threaded); the 4-process rerun below confirms it, and the gradient by finite differences makes a fit evaluation 25-30x GHK's. T27's
+speed-up was against GHK at matched accuracy on a random Ω; on the product's covariance (tastes + brand / flavor /
+pack shares) the engine is less accurate than GHK at 256 points, so there is no matched-accuracy saving to have.
+Conclusion: the engine is not part of the CPU fit at any size we offer. Cost: 3 containers, ~$0.03.
+
+### Rerun with the engine on 4 processes (`out_engine_cpu_4proc.json`)
+
+Engine = `boaz/modal/orthant.py` at 96956e1 (pure numpy, vectorized over rows in chunks of 1,024): `order=2,
+smooth=True` is the fast engine (v0.3.1 `resolution="smooth"`), `order=2` is v0.3.1 "highest". Rows split over 4
+spawned processes (the container's 4 cores). GHK at M = 64 added for matched accuracy.
+
+| per task, ms (median error) | J = 12 | J = 16 | J = 20 |
+|---|---|---|---|
+| GHK M = 64 | 0.018 (0.0040) | 0.026 (0.0040) | 0.037 (0.0047) |
+| GHK M = 256 | 0.058 (0.0011) | 0.084 (0.0014) | 0.138 (0.0019) |
+| engine smooth, 1 process | 0.124 (0.0042) | 0.176 (0.0060) | 0.237 (0.0078) |
+| engine smooth, 4 processes | 0.067 (0.0042) | 0.070 (0.0060) | 0.126 (0.0078) |
+| engine order 2, 4 processes | 0.058 (0.0049) | 0.059 (0.0071) | 0.080 (0.0093) |
+| fit evaluation: GHK 256, autograd | 0.21 | 0.21 | 0.36 |
+| fit evaluation: engine smooth 4 proc, central / forward differences | 3.0 / 1.5 | 3.1 / 1.6 | 5.7 / 2.9 |
+
+4 processes give 1.9-2.5x (process overhead on 450 rows each). At matched accuracy GHK M = 64 is 2-4x faster than
+the engine on 4 processes; at its own speed the engine is 2-4x less accurate than GHK M = 256. With finite-difference
+gradients a fit evaluation is 8-16x GHK's. Conclusion unchanged. Cost: 3 more containers, ~$0.03.
+
+Analytic engine score (considered 2026-11-10, not run): d threshold sub-calls at d−1 plus d(d−1)/2 Plackett
+sub-calls at d−2 per gradient, i.e. ~80-210 engine calls at 12-20 per task, against 45 for central differences
+over the fit's 22 free parameters. It pays only at small d (J = 4-6, where it was prototyped); here it would cost
+more than the finite differences that already lose, and GHK is faster on values alone at matched accuracy.

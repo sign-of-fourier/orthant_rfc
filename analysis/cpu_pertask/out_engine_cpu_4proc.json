@@ -1,0 +1,224 @@
+[
+ {
+  "J": 12,
+  "d": 12,
+  "rows": 1800,
+  "ref_s": 7.973644018173218,
+  "ghk64": {
+   "ms_per_task": 0.01835187276204427,
+   "median_abs_dlogp": 0.004032240499810991,
+   "p99_abs_dlogp": 0.022868623309362776,
+   "sum_dlogp": -7.913044579671192,
+   "nonpositive": 0
+  },
+  "ghk256": {
+   "ms_per_task": 0.05812962849934896,
+   "median_abs_dlogp": 0.0010538357116702812,
+   "p99_abs_dlogp": 0.004980520015613168,
+   "sum_dlogp": 1.3473907596701247,
+   "nonpositive": 0
+  },
+  "ghk1024": {
+   "ms_per_task": 0.27587135632832843,
+   "median_abs_dlogp": 0.0002481148792075061,
+   "p99_abs_dlogp": 0.0013976825078600762,
+   "sum_dlogp": 0.07345004789020615,
+   "nonpositive": 0
+  },
+  "engine_smooth_4proc": {
+   "ms_per_task": 0.06695800357394749,
+   "median_abs_dlogp": 0.004235865563910091,
+   "p99_abs_dlogp": 0.029224889563208383,
+   "sum_dlogp": -0.8332598160948055,
+   "nonpositive": 0
+  },
+  "engine_o2_4proc": {
+   "ms_per_task": 0.05847308370802137,
+   "median_abs_dlogp": 0.004858471218914362,
+   "p99_abs_dlogp": 0.029380964061655475,
+   "sum_dlogp": -3.1737775305605735,
+   "nonpositive": 0
+  },
+  "engine_smooth": {
+   "ms_per_task": 0.12402044402228461,
+   "median_abs_dlogp": 0.004235865563910091,
+   "p99_abs_dlogp": 0.029224889563208383,
+   "sum_dlogp": -0.8332598160948055,
+   "nonpositive": 0
+  },
+  "engine_o2": {
+   "ms_per_task": 0.10471330748664008,
+   "median_abs_dlogp": 0.004858471218914362,
+   "p99_abs_dlogp": 0.029380964061655475,
+   "sum_dlogp": -3.1737775305605735,
+   "nonpositive": 0
+  },
+  "ghk256_eval": {
+   "ms_per_task_grad": 0.20568291346232095,
+   "ms_per_task_value": 0.08022414313422309
+  },
+  "ghk1024_eval": {
+   "ms_per_task_grad": 0.5668874581654867,
+   "ms_per_task_value": 0.27668118476867676
+  },
+  "engine_smooth_eval_fd": {
+   "ms_per_task_grad": 5.580919981002808
+  },
+  "engine_smooth_4proc_eval_fd": {
+   "ms_per_task_grad": 3.013110160827637,
+   "forward_diff": 1.5400340822007923
+  },
+  "threads": {
+   "torch": 4,
+   "cpu_count": 20
+  }
+ },
+ {
+  "J": 16,
+  "d": 16,
+  "rows": 1800,
+  "ref_s": 9.58698558807373,
+  "ghk64": {
+   "ms_per_task": 0.025587081909179688,
+   "median_abs_dlogp": 0.0040479452233628255,
+   "p99_abs_dlogp": 0.024034336322904325,
+   "sum_dlogp": -6.902260342719448,
+   "nonpositive": 0
+  },
+  "ghk256": {
+   "ms_per_task": 0.08420825004577637,
+   "median_abs_dlogp": 0.0013627331039498536,
+   "p99_abs_dlogp": 0.007364342050653451,
+   "sum_dlogp": -0.7108118593128547,
+   "nonpositive": 0
+  },
+  "ghk1024": {
+   "ms_per_task": 0.3221176730261909,
+   "median_abs_dlogp": 0.0004896496106492343,
+   "p99_abs_dlogp": 0.002507045084222561,
+   "sum_dlogp": 0.06707661957910249,
+   "nonpositive": 0
+  },
+  "engine_smooth_4proc": {
+   "ms_per_task": 0.0699660513136122,
+   "median_abs_dlogp": 0.005954947992106274,
+   "p99_abs_dlogp": 0.047281629017664965,
+   "sum_dlogp": -0.368192243838249,
+   "nonpositive": 0
+  },
+  "engine_o2_4proc": {
+   "ms_per_task": 0.05870978037516276,
+   "median_abs_dlogp": 0.007115852786153898,
+   "p99_abs_dlogp": 0.04462508603603952,
+   "sum_dlogp": -3.6751971124161242,
+   "nonpositive": 0
+  },
+  "engine_smooth": {
+   "ms_per_task": 0.17630577087402344,
+   "median_abs_dlogp": 0.005954947992106274,
+   "p99_abs_dlogp": 0.047281629017664965,
+   "sum_dlogp": -0.368192243838249,
+   "nonpositive": 0
+  },
+  "engine_o2": {
+   "ms_per_task": 0.15073921945359972,
+   "median_abs_dlogp": 0.007115852786153898,
+   "p99_abs_dlogp": 0.04462508603603952,
+   "sum_dlogp": -3.6751971124161242,
+   "nonpositive": 0
+  },
+  "ghk256_eval": {
+   "ms_per_task_grad": 0.20654545889960396,
+   "ms_per_task_value": 0.07985499170091417
+  },
+  "ghk1024_eval": {
+   "ms_per_task_grad": 0.7128055890401205,
+   "ms_per_task_value": 0.32167355219523114
+  },
+  "engine_smooth_eval_fd": {
+   "ms_per_task_grad": 7.933759689331055
+  },
+  "engine_smooth_4proc_eval_fd": {
+   "ms_per_task_grad": 3.148472309112549,
+   "forward_diff": 1.6092191802130804
+  },
+  "threads": {
+   "torch": 4,
+   "cpu_count": 20
+  }
+ },
+ {
+  "J": 20,
+  "d": 20,
+  "rows": 1800,
+  "ref_s": 17.379899740219116,
+  "ghk64": {
+   "ms_per_task": 0.037228796217176646,
+   "median_abs_dlogp": 0.004725351667427935,
+   "p99_abs_dlogp": 0.023278570132055164,
+   "sum_dlogp": 1.5133681566339265,
+   "nonpositive": 0
+  },
+  "ghk256": {
+   "ms_per_task": 0.13768990834554037,
+   "median_abs_dlogp": 0.001854362524230213,
+   "p99_abs_dlogp": 0.008426396975250671,
+   "sum_dlogp": 0.7546182206208288,
+   "nonpositive": 0
+  },
+  "ghk1024": {
+   "ms_per_task": 0.5024649037255181,
+   "median_abs_dlogp": 0.0006466633832999946,
+   "p99_abs_dlogp": 0.003131088427520687,
+   "sum_dlogp": 0.39229643335560627,
+   "nonpositive": 0
+  },
+  "engine_smooth_4proc": {
+   "ms_per_task": 0.12600262959798178,
+   "median_abs_dlogp": 0.007833139554588087,
+   "p99_abs_dlogp": 0.05485232231341994,
+   "sum_dlogp": -1.1085088135712937,
+   "nonpositive": 0
+  },
+  "engine_o2_4proc": {
+   "ms_per_task": 0.0802567270067003,
+   "median_abs_dlogp": 0.009266842091332883,
+   "p99_abs_dlogp": 0.05161035555722393,
+   "sum_dlogp": -4.5699471890266645,
+   "nonpositive": 0
+  },
+  "engine_smooth": {
+   "ms_per_task": 0.23678302764892578,
+   "median_abs_dlogp": 0.007833139554588087,
+   "p99_abs_dlogp": 0.05485232231341994,
+   "sum_dlogp": -1.1085088135712937,
+   "nonpositive": 0
+  },
+  "engine_o2": {
+   "ms_per_task": 0.17441418435838488,
+   "median_abs_dlogp": 0.009266842091332883,
+   "p99_abs_dlogp": 0.05161035555722393,
+   "sum_dlogp": -4.5699471890266645,
+   "nonpositive": 0
+  },
+  "ghk256_eval": {
+   "ms_per_task_grad": 0.3569772508409288,
+   "ms_per_task_value": 0.14523771074083117
+  },
+  "ghk1024_eval": {
+   "ms_per_task_grad": 1.1381394333309598,
+   "ms_per_task_value": 0.5733948283725314
+  },
+  "engine_smooth_eval_fd": {
+   "ms_per_task_grad": 10.65523624420166
+  },
+  "engine_smooth_4proc_eval_fd": {
+   "ms_per_task_grad": 5.67011833190918,
+   "forward_diff": 2.898060480753581
+  },
+  "threads": {
+   "torch": 4,
+   "cpu_count": 20
+  }
+ }
+]

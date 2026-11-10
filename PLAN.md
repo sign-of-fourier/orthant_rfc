@@ -77,6 +77,48 @@ T38 open.
 
 ### Open
 
+- **T46 · Paid-tier CPU CBC fit: per-task likelihood (2026-11-10).** One (J−1)-dim GHK orthant per task, tastes
+  folded into its covariance (composite likelihood, sandwich ranges), on Modal CPU (4 cores). 1,000 x 12 per task
+  in 3.4 min, 1,000 x 20 in 8.1 min; shelf shares 0.08-0.17 pts from truth (2 truths). The "cannot pin down every
+  quantity" warning was the loose stop, not identification: a Newton finish removes it. Faster holdout (one GHK
+  pass, conditional last task): 399 → 23 s at 1,000 x 20, same answer. Engine vs GHK on these orthants at 12-20 per
+  task: GHK at matched accuracy 2-4x faster even with the engine on 4 processes, and the engine has no gradient:
+  not used. ~$0.45 on Modal. [Write-up](analysis/cpu_pertask/TEST.md).
+- **T45 · Compute-class timing (2026-11-10).** The panel GHK fit timed per likelihood + gradient evaluation on
+  this box's CPU, T4 and H100, for conjoint docs/TIERS.md class bounds. T4 about 10x slower than an H100 at 1/7 the
+  price (dropped). ~$1 on Modal. [Write-up](analysis/timing/TIMING.md).
+- **T44 · Test next and recommend: the best set vs the top k (pre-registered 2026-11-09).** Showcase world and
+  fit (20 products, N = 1,000). Q1 slate take rate: set vs top k, Chosŏn vs HB logit. Q2 next test: chance a batch
+  holds a true winner; Step 0 checks the T11 / T13 risk (joint = ranking at N = 1,000), Step 1 refits at N = 100 /
+  200 on CPU only if needed. Local, $0. [Design](analysis/T44/TEST.md).
+  Step 0 (2026-11-09, 6 s): recommend, set beats top k by 1.21 / 0.61 points at k = 4 / 6 (shown), Chosŏn set =
+  HB logit set (within 0.5). Test next decided by point estimates at N = 1,000 (posterior SD ~1 pt vs gaps of
+  several; chances 0 or 1), as T11 / T13.
+  Step 1 (N = 100 / 200, 10 CPU fits, 480 decisions): **KILL** for test next: batch PI / EI vs top k 0.0 points
+  [0.0, 0.0] on holding a true winner; Chosŏn vs HB +0.2 [0.0, 0.6]. Spread-out candidates and shared uncertainty
+  never reorder arms. Recommend (a) stands; test next ships with no claim.
+  Step 2 (2026-11-10, 1,240 configurations, market gap by brand / flavor / pack, 2 min local): holds-a-winner
+  criterion not met (≤ +7.6 pts; most worlds have many winners). Best lift: batch EI beats top k by point by 3.3-3.5c
+  at gap 0.10 and 12-14c at 0.20 (top k = one drink at many prices); a one-per-brand-flavor rule gets 70-80% of it.
+  Chosŏn vs HB +5-7c (truth from our model family). PI is the wrong goal.
+- **T40 · Per-row MBC pattern probabilities at small k, engine vs OVUS vs GHK (2026-10-29): GHK M = 256 most
+  accurate (max |ΔP| ≤ 0.017 pts); order 2 vs OVUS mixed (order 2 smaller worst-case |ΔP|, OVUS smaller median
+  and log tails); order 1 tails to 0.45 pts with one P ≤ 0 at k = 12. Matched error: at max ≤ 0.05 pts OVUS ≈ GHK (M 64-256) ≈
+  order 2 (35-125 µs/row); at ≤ 0.01 pts only GHK (M 512-1,024); batched GHK at M 16 matches order 0-1 speed with
+  smaller error. At k = 24 (orthants only, P ~3e-6, log error): OVUS best fixed-cost (median 0.004,
+  max ≤ 0.05 at 190 µs); GHK needs M ≈ 512 (4x time); engine order 2 dominated by OVUS.** [Write-up](analysis/T40/TEST.md). Local, $0.
+- **T39 · MBC: panel MVP vs HB incumbents, heterogeneity vs within-occasion dependence (design draft 2026-10-28).**
+  - Panel MVP (persistent tastes + within-occasion correlation, one orthant per respondent) vs HB independent
+    logits and HB serial cross-effects, on truths that isolate heterogeneity, within-occasion dependence, both,
+    and nulls. Tests whether T2 / T14's MBC edge survives HB incumbents (T16 worry) and which MVP Choson ships.
+  - [Design](analysis/T39/TEST.md). First pass 2026-10-28 (150 datasets): Q1 TIE vs better HB (+0.06 pts, p 0.75);
+    beats IFM on next-visit/period (+0.73, p 0.006, all retarget); trails HB on H1 (tastes only); H0 guard fails by
+    one flip; k = 30 taste share off by 0.11. Cause: simulated-ML bias at d = 300 (not rank). Remedy PPL (same
+    model, pairwise likelihood, CPU): matches the best arm on every |dP| metric and truth; beats better HB on regret
+    +0.53 pts [+0.27, +0.78]; beats IFM on next visit +0.72 pts. PPL SEs (two-step sandwich, 2026-10-29): 95%
+    coverage 0.94-0.97 at k = 8-30, N = 300-1,000 (gate 0.85, PASS); taste-variance SEs ~1.7x too wide, cause open.
+    Ported to Choson 2026-10-31 (analytic derivatives, same SEs).
+
 - **T38 · MACML vs GPU MNP on T34's assortment (scoped 2026-10-24; Step 0 only).**
   - Step 0 probe: MACML at J = 20 (pairs of tasks, d = 40, 66,000 orthants per likelihood) on CPU with
     finite-difference gradients is 6-57 h per fit. OVUS's median |Δlog P| on pair orthants is 0.084; the release
@@ -89,7 +131,7 @@ T38 open.
   - Speed: "highest" 1.5–2.1× OVUS up to d = 32, equal at 64, with lower |ΔP| at every d (OVUS 5e-4 → 2.4e-3).
     GHK needs 6–23× the engine's time for matched accuracy from d = 16; SciPy reaches 1.9 s per row at d = 64.
   - Fit (J = 5, N = 1,000): L-BFGS converges in 35–36 iterations; 0.28–0.33 SE from the GHK MLE.
-  - Near-1 nests: the release engine's fixed near-duplicate cutoff makes the likelihood jump, and a 3-alternative
+  - Near-1 nests: engine v0.3.1's fixed near-duplicate cutoff makes the likelihood jump, and a 3-alternative
     nest at r = 0.97 gives 5 SE bias. A private prototype (smooth) plus an exact rewrite of analyst-declared nests
     brings every case to 0.06–0.21 SE; OVUS reaches 5.35 SE on the 3-alternative nest at r = 0.9.
   - Ornery matrices: the engine returns P ≤ 0 on sign-frustrated / low-rank small-P rows where OVUS and GHK do not;
@@ -324,6 +366,23 @@ T38 open.
 - `analysis/joint_vs_proxy/run.py`: pending head-to-head (coded subsets
   C1 = 3 items, C2 = 2 items, vs MVP), no results yet. Absorbed by T3.
 - `research/similarity_kernel/`: kernel on product error, one replicate run.
+
+## Other analyses (not numbered tests)
+
+Indexed 2026-11-10 so every analysis can be found from here. Rule from 2026-11-10: test code and full results live
+in `analysis/T<n>/` (or a folder registered above); conjoint's docs carry the decision and the T number.
+
+| where | what it answered | status |
+|---|---|---|
+| `analysis/X1/` | tree vs linear utilities on real CBC with unseen combinations | parked 2026-10-16: no method more share-accurate |
+| `analysis/engine_certify/` | engine fit until the covariance leaves its accurate range, then QMC; screen and GPU bench | follow-up to T4; see ORTHANT_PLAN.md |
+| `analysis/conjointly_turf/` | MVP reach vs counting on a Conjointly MaxDiff / TURF export (N = 202) | inconclusive; CONJOINTLY_EXPERIMENT_7_TURF.md |
+| `analysis/rho_test/` | within-trip error correlation in dunnhumby baskets | GO (pasta x sauce ρ 0.70); data source for T3 |
+| `analysis/joint_vs_proxy/` | MVP vs coded subsets on the rho_test baskets | absorbed by T3 |
+| `~/projects/boaz/modal/orthant_study/` | engine accuracy / cost sweeps (nodes, ρ threshold, batch, GPU cost), 2026-08 | engine development; results/ |
+| `~/projects/boaz/modal/prototypes/mnp_engine/` | fast engine, nest rewrite, T36 near-clone runs, high-d engine vs OVUS (d 32-256) | private; results in T27 / T36 and conjoint docs/ENGINE.md |
+| `~/projects/conjoint/notes/omega_prior/` | prior on the taste covariance for panel MNP at N 100-400 | plain ML worse than zero correlation; conjoint docs/BACKLOG.md |
+| `~/projects/conjoint/notes/excel_plugin_sdraw_*` | shared-draw simulator for the Excel add-in, numpy and JS timing | decided: add-in uses shared draws; conjoint docs/BACKLOG.md |
 
 ## Environment and baselines (2026-10-06)
 
