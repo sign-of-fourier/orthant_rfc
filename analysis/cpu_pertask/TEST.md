@@ -89,3 +89,19 @@ Modal CPU, 4 cores, 8 GB (fit_cpu's size), product run() without HB, showcase sh
 No curvature warning at any size. At 20 per task the panel holdout (one 180-dim orthant per respondent) is half
 the run. Modal CPU at list price ~$0.25/h for 4 cores + 8 GB: about $0.02 / $0.03 / $0.06 per fit.
 Cost of this section and the one above: 6 containers, ~60 container-min, ~$0.25 estimated.
+
+## Faster holdout (2026-11-10, `timing_sizes.py --only 0,2`, `out_timing_holdout.json`)
+
+The holdout P(j | other tasks) was a ratio of full panel orthants, J' + 1 panel evaluations. Now (conjoint
+mnp.holdout_probs) one GHK pass over the other tasks keeps its draws and continues into the holdout task for each j
+(the same estimator with the holdout task last). Against the ratio on 30 respondents: max difference 0.001 at
+M = 4,096 and 0.0003 at 16,384 (simulation noise only). Modal CPU, 4 cores:
+
+| N x J | holdout before | holdout now | total before | total now |
+|---|---|---|---|---|
+| 1,000 x 12 | 60 s | 5 s | 3.8 min | 3.4 min |
+| 1,000 x 20 | 399 s | 23 s | 13.2 min | 8.1 min |
+
+Shares and diversion identical (same fit). The finish took 154 / 363 s here vs 127 / 314 s in the first timing
+(container-to-container spread ~15%). The engine is not an option for this step (panel orthants of 100-240 dims: the
+engine is 5-58 nats off, ENGINE.md, T18). Cost: 2 containers, ~$0.05.

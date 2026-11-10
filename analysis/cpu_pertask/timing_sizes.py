@@ -59,9 +59,10 @@ def timed(key, N, J, T, with_outputs, M=256):
 
 
 @app.local_entrypoint()
-def main():
-    calls = [timed.spawn(*r) for r in RUNS]
+def main(only: str = "", out_file: str = "out_timing_sizes.json"):
+    runs = [RUNS[int(i)] for i in only.split(",")] if only else RUNS
+    calls = [timed.spawn(*r) for r in runs]
     out = [c.get() for c in calls]
-    json.dump(out, open("out_timing_sizes.json", "w"), indent=1)
+    json.dump(out, open(out_file, "w"), indent=1)
     for o in out:
         print(json.dumps({k: v for k, v in o.items() if k not in ("theta", "se")}))

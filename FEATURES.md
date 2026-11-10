@@ -1,8 +1,8 @@
 # Features
 
-Last updated 2026-10-27 (through T37). What the product does, in the buyer's terms. A feature is a thing in itself;
+Last updated 2026-10-27 (through T37; menu switch point, search tied to switching). What the product does, in the buyer's terms. A feature is a thing in itself;
 the evidence behind it is the test list on each one, and a test can back more than one feature.
-[ADVANTAGES.md](ADVANTAGES.md) holds the technical comparisons; [USE_CASES.md](USE_CASES.md) holds the decisions
+[ADVANTAGES.md](ADVANTAGES.md) (stale since 2026-10-27, not maintained) holds the technical comparisons; [USE_CASES.md](USE_CASES.md) holds the decisions
 and the two tests a case must pass against the incumbent.
 
 Scope: stated-preference conjoint (CBC, shelf CBC, menu-based choice). "Sawtooth" means Sawtooth and Conjointly as
@@ -23,8 +23,8 @@ expect it, nothing measures it yet.
 | [Forecasts you can take to a hurdle](#forecasts-you-can-take-to-a-hurdle) | the volume or profit level is right, not just the ranking | **shown** on forecast error; hurdle flips untested |
 | [Full-shelf studies](#full-shelf-studies) | 20–60 SKUs at once, estimates in minutes | **shown** at 20, partial at 60, untested at 100+ |
 | [Fewer respondents for small studies](#fewer-respondents-for-small-studies) | right answer at 50 respondents where the alternative plateaus | **partial** |
-| [Large add-on menus](#large-add-on-menus) | 20–30 linked menu items, no cap on combinations | **same as Sawtooth** |
-| [Range and placement search](#range-and-placement-search) | thousands of candidate lines a minute, across store clusters | **partial** (borderline) |
+| [One menu model at every size](#one-menu-model-at-every-size) | 6–30 linked menu items in one model, no switch point to get wrong | **partial**: shown against coded subsets, tie against serial cross-effects at 20–30, untested between |
+| [Range and placement search](#range-and-placement-search) | the best line and store-cluster placement, chosen on how shoppers switch | **partial** (borderline) |
 
 ## Learns how shoppers switch
 
@@ -87,24 +87,31 @@ lower; over posterior draws it halves to about 3.5 pts and stays flat.
 stated data with no error correlation (Swissmetro, T22) the gain is negligible. Not tested against a structural
 logit fitted to the choices.
 
-## Large add-on menus
+## One menu model at every size
 
-**What you get.** Menu-based choice with 20–30 linked items (options, add-ons, bundles), with every pair's
-dependence estimated, and no cap on the number of combinations.
+**What you get.** Menu-based choice with any number of linked items (options, add-ons, bundles) in one model, with
+every pair's dependence estimated. The method doesn't change as the menu grows.
 
-**Sawtooth today.** Coded subsets cap out near 5 items. For large menus Sawtooth recommends serial cross-effects
-models, which tie ours (49 vs 50 flips of 240, T33).
+**Sawtooth today.** The model changes with menu size. Coding every combination grows as 2^k, so it is practical only
+for a few items; Sawtooth's guidance stops it around 8 items (256 combinations) and gives no exact switch point. Mid-size
+menus are split into sections coded that way and treated as independent of each other (coded subsets); large menus
+move to serial cross-effects.
 
-**Evidence.** Ahead of coded subsets by 118–157 flips of 240 (T2, T14); tie against the recommended large-menu
-model (T33).
+**Evidence.** Against coded subsets: 28 vs 146 flips of 240 at 6–12 items (T2), 50 vs 207 at 20–30 (T14). Against
+serial cross-effects at 20–30 items: tie, 49 vs 50 (T33). Serial cross-effects at 6–12 items, the size where an
+analyst has to choose, is untested.
 
 ## Range and placement search
 
-**What you get.** An optimizer that scores thousands of candidate lines a minute, across store clusters, on the
-switching-aware model.
+**What you get.** For a brand: which products to put in a line (up to 6) and which store clusters to place each in,
+picked on a model that knows how shoppers switch. There are too many combinations to try every one, so an optimizer
+searches them.
 
-**Sawtooth today.** Search on logit share of preference or randomized first choice.
+**Sawtooth today.** The same kind of search on logit share of preference or randomized first choice.
 
-**Evidence.** 0.35 / 0.75% regret against 0.91 / 2.32% (logit) and 2.49 / 3.60% (randomized first choice) at a
-fixed 300 s (T25). Every gap is under 3 $ per 1,000 trips, two seeds, and the truth was estimated from purchase
-data [RP]. Right direction; materiality unshown.
+**Evidence.** At a fixed 300 s, 0.35 / 0.75% regret against 0.91 / 2.32% (logit) and 2.49 / 3.60% (randomized first
+choice) on an estimated / stress truth (T25). Every gap is under 3 $ per 1,000 trips, two seeds, and the estimated
+truth (from purchase data [RP]) had no switching structure, so the switching feature was barely exercised. The search
+speed is not the edge: a simulator built the same way as randomized first choice searches as fast or faster (T26).
+Any advantage here is [learns how shoppers switch](#learns-how-shoppers-switch) applied to line and placement; a test
+on a truth with switching structure would settle it.
