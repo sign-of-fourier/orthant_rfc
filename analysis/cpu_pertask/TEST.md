@@ -44,3 +44,48 @@ Today's panel fit on 2 CPU cores at this size: 1-2 h projected (analysis/timing)
 - One survey, one seed: a check that it works, not a test of accuracy.
 
 Cost: two Modal CPU containers, ~5 min each including start-up: under $0.10.
+
+## Curvature warning (2026-11-10, `hess_diag.py`, `out_hess_diag.json`)
+
+Every product CPU fit warned "The data cannot pin down every quantity" (the sandwich H had an eigenvalue <= 0).
+Two truths, the product's run() on Modal CPU (4 cores): A = the showcase; B = other means, spreads and shares
+(brand / flavor / pack / product 0.15 / 0.25 / 0.30 / 0.30, none spread 1.2), seed 20261110.
+
+- Not structural: the Jacobian of theta -> each task's scale-free difference mean and covariance has full rank over
+  900 tasks (smallest column-normalised singular value 0.32, largest 1.79).
+- Not finite-difference noise: H's asymmetry is 3e-10 of its largest entry; h = 1e-3 and 1e-4 give the same smallest eigenvalues to 4 digits.
+- The loose stop (ftol 3e-6). Conditioning ~7e4: taste spreads trade against error shares along long flat ridges.
+
+| | loose stop | tight refit (L-BFGS from there, same draws and order) |
+|---|---|---|
+| A: smallest eigenvalue of H (largest ~3,300) | **-0.71** (pack spread 0.80, u[pack] -0.58) | +0.049 (+0.62 nats, 175 iterations, 6.3 min) |
+| B: smallest eigenvalue of H | +0.65 (largest gradient entry 7.3) | ~1e-6: three spreads run to the 0 bound (+2.4 nats, 123 iterations) |
+| A: shelf share error / diversion misplaced | 0.09 / 4.1 pts | 0.08 / 4.9 pts |
+| B: shelf share error / diversion misplaced | 0.16 / 4.9 pts | 0.16 / 5.6 pts |
+
+Fix (conjoint mnp.newton_finish, run.py): after the loose stop, Newton steps on the finite-difference H the ranges
+need anyway (eigenvalues made positive, BFGS-updated, box held), then H again at the end; entries at a box edge
+(a spread at zero) are boundary estimates, held there with zero variance and left out of the curvature check.
+
+| | finish | evaluations | warning | shelf share error | none share (truth) | diversion misplaced |
+|---|---|---|---|---|---|---|
+| A | +0.60 nats (tight: +0.62) | 10 | gone | 0.08 pts | 7.02% (7.11%) | 4.8 pts |
+| B | +2.34 nats (tight: +2.41) | 19 | gone | 0.17 pts | 10.65% (10.88%) | 5.6 pts |
+
+"Shares and forecasts are unaffected" by holding none's spread at zero holds on B (true none spread 1.2): none share
+0.2 pts off, shelf shares 0.17 pts. Reaching the maximum does not move shares or diversion (within ~0.7 pts of TV);
+what it fixes is that the ranges come from the curvature at a maximum.
+
+## Timing at 3 sizes (2026-11-10, `timing_sizes.py`, `out_timing_sizes.json`)
+
+Modal CPU, 4 cores, 8 GB (fit_cpu's size), product run() without HB, showcase shelf and truth, T = 10 (9 fitted).
+
+| N x J | units N T J² | one eval | loose fit | finish (2 Hessians) | panel stages (posterior + holdout) | total | peak RSS |
+|---|---|---|---|---|---|---|---|
+| 1,000 x 12 | 1.4 M | 1.8 s | 34 s | 127 s | 64 s | 3.8 min | 4.3 GB |
+| 3,000 x 12 | 4.3 M | 3.3 s | 72 s | 275 s | 137 s | 8.1 min | 4.8 GB |
+| 1,000 x 20 | 4.0 M | 3.2 s | 59 s | 314 s | 415 s | 13.2 min | 4.8 GB |
+
+No curvature warning at any size. At 20 per task the panel holdout (one 180-dim orthant per respondent) is half
+the run. Modal CPU at list price ~$0.25/h for 4 cores + 8 GB: about $0.02 / $0.03 / $0.06 per fit.
+Cost of this section and the one above: 6 containers, ~60 container-min, ~$0.25 estimated.

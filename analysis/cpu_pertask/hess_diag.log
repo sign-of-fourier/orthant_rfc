@@ -1,0 +1,380 @@
+✓ Initialized. View run at 
+https://modal.com/apps/info-29741/main/ap-2NHW8QdNu8dSna84FNqWk0
+✓ Created objects.
+├── 🔨 Created mount 
+│   /home/ubuntu/projects/orthant_rfc/analysis/cpu_pertask/hess_diag.py
+├── 🔨 Created mount PythonPackage:conjoint
+└── 🔨 Created function diag.
+logit: LL -19648.8 (0.23s)
+logit: LL -18820.5 (0.23s)
+MNP: LL -19534.1, 22 iterations, 2 order rounds, CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH (36s)
+MNP: LL -18672.5, 21 iterations, 2 order rounds, CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH (40s)
+B loose {'ll': -19534.11747475833, 'grad_inf': 7.34213386786478, 'fd_asym': 5.778193123512938e-10, 'eig': [0.6478336109912415, 1.5102043863953278, 2.175489901832151, 3.6786943119902835], 'eig_max': 3656.7076529706105, 'eig_corr': [0.007343692363239921, 0.015169694652366207, 0.022448982387034556], 'worst': [('u[brand]', 0.508), ('logsd[brand=Nova]', -0.445), ('logsd[brand=Surge]', -0.412), ('logsd[brand=Bolt]', -0.398), ('logsd[brand=Apex]', -0.303)]}
+A loose {'ll': -18672.509018519195, 'grad_inf': 2.144948821555957, 'fd_asym': 3.260913197459956e-10, 'eig': [-0.7121062944024725, 2.607043169936187, 3.3668133502362716, 4.373885345302544], 'eig_max': 3300.196772819825, 'eig_corr': [-0.02510492875586909, 0.025199685965756412, 0.03781502133641371], 'worst': [('logsd[pack=500ml can]', 0.803), ('u[pack]', -0.579), ('none', 0.072), ('price', -0.058), ('logsd[price]', 0.051)]}
+B tight {'ll': -19531.702463944297, 'gain': 2.4150108140347584, 'n_iter': 123, 'n_eval': 136, 's': 288.832008600235, 'msg': 'CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH', 'grad_inf': 6.857867168674758e-05, 'fd_asym': 6.465599133996689e-10, 'moved': [('brand=Surge', 0.528, 0.612), ('brand=Nova', 0.115, 0.175), ('flavor=Citrus', 0.305, 0.361), ('flavor=Mango', -0.224, -0.304), ('price', -1.222, -1.312), ('none', 0.837, 0.997), ('logsd[brand=Surge]', -0.962, -7.0), ('logsd[brand=Apex]', -0.487, -0.377), ('logsd[brand=Nova]', -0.997, -6.702), ('logsd[brand=Bolt]', -0.743, -0.813), ('logsd[flavor=Berry]', 0.024, 0.083), ('logsd[flavor=Citrus]', -1.049, -4.628), ('logsd[flavor=Mango]', -0.45, -0.173), ('logsd[pack=500ml can]', -0.333, 0.1), ('u[brand]', -0.347, -0.184), ('u[flavor]', -0.063, -0.232), ('u[pack]', 0.057, -1.067)], 'eig': [1.1467227692388183e-06, 3.1782676615659332e-06, 6.785369283263958e-06, 0.477110454050122], 'eig_max': 3308.20183218811, 'eig_corr': [0.010593492930697257, 0.035585532071831336, 0.04425272728110483], 'worst': [('logsd[flavor=Citrus]', -1.0), ('logsd[brand=Nova]', 0.0), ('u[flavor]', 0.0), ('logsd[flavor=Mango]', -0.0), ('u[pack]', -0.0)], 'eig_h1e3': [1.1467462914395295e-06, 3.1782694094417455e-06, 6.785373782057081e-06]}
+A tight {'ll': -18671.884593998184, 'gain': 0.6244245210109511, 'n_iter': 175, 'n_eval': 183, 's': 376.66342639923096, 'msg': 'CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH', 'grad_inf': 0.0001824151325333645, 'fd_asym': 3.339763167785375e-10, 'moved': [('brand=Bolt', -0.344, -0.287), ('logsd[brand=Surge]', -0.489, -0.645), ('logsd[brand=Apex]', -0.595, -0.716), ('logsd[brand=Nova]', -0.74, -1.01), ('logsd[brand=Bolt]', -0.843, -1.861), ('logsd[flavor=Berry]', -0.398, -0.338), ('logsd[flavor=Citrus]', -0.313, -0.252), ('logsd[flavor=Mango]', -0.779, -0.85), ('logsd[pack=500ml can]', -0.801, -0.433), ('u[brand]', 0.036, 0.097), ('u[flavor]', 0.28, 0.185), ('u[pack]', -0.516, -1.105)], 'eig': [0.0489442158533738, 0.4368281881353262, 1.7303437183562156, 1.7870762572502727], 'eig_max': 3224.33023543648, 'eig_corr': [0.012110232067181313, 0.02081641169191554, 0.029791137464028127], 'worst': [('logsd[brand=Bolt]', 0.992), ('logsd[brand=Nova]', 0.088), ('logsd[brand=Apex]', 0.049), ('logsd[brand=Surge]', 0.048), ('u[brand]', -0.044)], 'eig_h1e3': [0.04894757448822495, 0.43684477392599985, 1.7303948700417793]}
+{
+ "key": "A",
+ "run_s": 179.9306058883667,
+ "timings": null,
+ "warnings": [
+  "How much the pull of 'none' differs from person to person is not estimated on this compute (it needs each respondent's whole set of answers, which large runs use); shares and forecasts are unaffected.",
+  "The data cannot pin down every quantity (often too few respondents or tasks); some confidence ranges are unreliable."
+ ],
+ "loose": {
+  "ll": -18672.509018519195,
+  "grad_inf": 2.144948821555957,
+  "fd_asym": 3.260913197459956e-10,
+  "eig": [
+   -0.7121062944024725,
+   2.607043169936187,
+   3.3668133502362716,
+   4.373885345302544
+  ],
+  "eig_max": 3300.196772819825,
+  "eig_corr": [
+   -0.02510492875586909,
+   0.025199685965756412,
+   0.03781502133641371
+  ],
+  "worst": [
+   [
+    "logsd[pack=500ml can]",
+    0.803
+   ],
+   [
+    "u[pack]",
+    -0.579
+   ],
+   [
+    "none",
+    0.072
+   ],
+   [
+    "price",
+    -0.058
+   ],
+   [
+    "logsd[price]",
+    0.051
+   ]
+  ]
+ },
+ "tight": {
+  "ll": -18671.884593998184,
+  "gain": 0.6244245210109511,
+  "n_iter": 175,
+  "n_eval": 183,
+  "s": 376.66342639923096,
+  "msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+  "grad_inf": 0.0001824151325333645,
+  "fd_asym": 3.339763167785375e-10,
+  "moved": [
+   [
+    "brand=Bolt",
+    -0.344,
+    -0.287
+   ],
+   [
+    "logsd[brand=Surge]",
+    -0.489,
+    -0.645
+   ],
+   [
+    "logsd[brand=Apex]",
+    -0.595,
+    -0.716
+   ],
+   [
+    "logsd[brand=Nova]",
+    -0.74,
+    -1.01
+   ],
+   [
+    "logsd[brand=Bolt]",
+    -0.843,
+    -1.861
+   ],
+   [
+    "logsd[flavor=Berry]",
+    -0.398,
+    -0.338
+   ],
+   [
+    "logsd[flavor=Citrus]",
+    -0.313,
+    -0.252
+   ],
+   [
+    "logsd[flavor=Mango]",
+    -0.779,
+    -0.85
+   ],
+   [
+    "logsd[pack=500ml can]",
+    -0.801,
+    -0.433
+   ],
+   [
+    "u[brand]",
+    0.036,
+    0.097
+   ],
+   [
+    "u[flavor]",
+    0.28,
+    0.185
+   ],
+   [
+    "u[pack]",
+    -0.516,
+    -1.105
+   ]
+  ],
+  "eig": [
+   0.0489442158533738,
+   0.4368281881353262,
+   1.7303437183562156,
+   1.7870762572502727
+  ],
+  "eig_max": 3224.33023543648,
+  "eig_corr": [
+   0.012110232067181313,
+   0.02081641169191554,
+   0.029791137464028127
+  ],
+  "worst": [
+   [
+    "logsd[brand=Bolt]",
+    0.992
+   ],
+   [
+    "logsd[brand=Nova]",
+    0.088
+   ],
+   [
+    "logsd[brand=Apex]",
+    0.049
+   ],
+   [
+    "logsd[brand=Surge]",
+    0.048
+   ],
+   [
+    "u[brand]",
+    -0.044
+   ]
+  ],
+  "eig_h1e3": [
+   0.04894757448822495,
+   0.43684477392599985,
+   1.7303948700417793
+  ]
+ },
+ "outputs_loose": {
+  "shelf_mae_pts": 0.091522038084962,
+  "none_share_model": 0.0720173358894608,
+  "diversion_tv_pts": 4.149138301449537
+ },
+ "outputs_tight": {
+  "shelf_mae_pts": 0.08338438285655002,
+  "none_share_model": 0.07014393481801996,
+  "diversion_tv_pts": 4.897959666871228
+ }
+}
+{
+ "key": "B",
+ "run_s": 165.87606692314148,
+ "timings": null,
+ "warnings": [
+  "How much the pull of 'none' differs from person to person is not estimated on this compute (it needs each respondent's whole set of answers, which large runs use); shares and forecasts are unaffected."
+ ],
+ "loose": {
+  "ll": -19534.11747475833,
+  "grad_inf": 7.34213386786478,
+  "fd_asym": 5.778193123512938e-10,
+  "eig": [
+   0.6478336109912415,
+   1.5102043863953278,
+   2.175489901832151,
+   3.6786943119902835
+  ],
+  "eig_max": 3656.7076529706105,
+  "eig_corr": [
+   0.007343692363239921,
+   0.015169694652366207,
+   0.022448982387034556
+  ],
+  "worst": [
+   [
+    "u[brand]",
+    0.508
+   ],
+   [
+    "logsd[brand=Nova]",
+    -0.445
+   ],
+   [
+    "logsd[brand=Surge]",
+    -0.412
+   ],
+   [
+    "logsd[brand=Bolt]",
+    -0.398
+   ],
+   [
+    "logsd[brand=Apex]",
+    -0.303
+   ]
+  ]
+ },
+ "tight": {
+  "ll": -19531.702463944297,
+  "gain": 2.4150108140347584,
+  "n_iter": 123,
+  "n_eval": 136,
+  "s": 288.832008600235,
+  "msg": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+  "grad_inf": 6.857867168674758e-05,
+  "fd_asym": 6.465599133996689e-10,
+  "moved": [
+   [
+    "brand=Surge",
+    0.528,
+    0.612
+   ],
+   [
+    "brand=Nova",
+    0.115,
+    0.175
+   ],
+   [
+    "flavor=Citrus",
+    0.305,
+    0.361
+   ],
+   [
+    "flavor=Mango",
+    -0.224,
+    -0.304
+   ],
+   [
+    "price",
+    -1.222,
+    -1.312
+   ],
+   [
+    "none",
+    0.837,
+    0.997
+   ],
+   [
+    "logsd[brand=Surge]",
+    -0.962,
+    -7.0
+   ],
+   [
+    "logsd[brand=Apex]",
+    -0.487,
+    -0.377
+   ],
+   [
+    "logsd[brand=Nova]",
+    -0.997,
+    -6.702
+   ],
+   [
+    "logsd[brand=Bolt]",
+    -0.743,
+    -0.813
+   ],
+   [
+    "logsd[flavor=Berry]",
+    0.024,
+    0.083
+   ],
+   [
+    "logsd[flavor=Citrus]",
+    -1.049,
+    -4.628
+   ],
+   [
+    "logsd[flavor=Mango]",
+    -0.45,
+    -0.173
+   ],
+   [
+    "logsd[pack=500ml can]",
+    -0.333,
+    0.1
+   ],
+   [
+    "u[brand]",
+    -0.347,
+    -0.184
+   ],
+   [
+    "u[flavor]",
+    -0.063,
+    -0.232
+   ],
+   [
+    "u[pack]",
+    0.057,
+    -1.067
+   ]
+  ],
+  "eig": [
+   1.1467227692388183e-06,
+   3.1782676615659332e-06,
+   6.785369283263958e-06,
+   0.477110454050122
+  ],
+  "eig_max": 3308.20183218811,
+  "eig_corr": [
+   0.010593492930697257,
+   0.035585532071831336,
+   0.04425272728110483
+  ],
+  "worst": [
+   [
+    "logsd[flavor=Citrus]",
+    -1.0
+   ],
+   [
+    "logsd[brand=Nova]",
+    0.0
+   ],
+   [
+    "u[flavor]",
+    0.0
+   ],
+   [
+    "logsd[flavor=Mango]",
+    -0.0
+   ],
+   [
+    "u[pack]",
+    -0.0
+   ]
+  ],
+  "eig_h1e3": [
+   1.1467462914395295e-06,
+   3.1782694094417455e-06,
+   6.785373782057081e-06
+  ]
+ },
+ "outputs_loose": {
+  "shelf_mae_pts": 0.15874037264551774,
+  "none_share_model": 0.11264878174101693,
+  "diversion_tv_pts": 4.913764993336345
+ },
+ "outputs_tight": {
+  "shelf_mae_pts": 0.16218950389069756,
+  "none_share_model": 0.10693043190802744,
+  "diversion_tv_pts": 5.628803414968925
+ }
+}
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/info-29741/main/ap-2NHW8QdNu8dSna84FNqWk0

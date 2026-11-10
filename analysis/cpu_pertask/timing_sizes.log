@@ -1,0 +1,27 @@
+✓ Initialized. View run at 
+https://modal.com/apps/info-29741/main/ap-hY08Xfk7Ok4oVVz4uFv5Zc
+✓ Created objects.
+├── 🔨 Created mount 
+│   /home/ubuntu/projects/orthant_rfc/analysis/cpu_pertask/timing_sizes.py
+├── 🔨 Created mount PythonPackage:hess_diag
+├── 🔨 Created mount PythonPackage:conjoint
+└── 🔨 Created function timed.
+logit: LL -19648.8 (0.25s)
+logit: LL -18820.5 (0.26s)
+logit: LL -21958.7 (0.41s)
+logit: LL -56713.3 (0.49s)
+MNP: LL -18672.5, 21 iterations, 2 order rounds, CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH (34s)
+MNP: LL -19534.1, 22 iterations, 2 order rounds, CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH (34s)
+MNP: LL -21818.3, 17 iterations, 2 order rounds, CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH (59s)
+MNP: LL -56260.2, 23 iterations, 2 order rounds, CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH (72s)
+MNP Newton finish: +0.60 nats, 8 steps, 10 evaluations
+MNP Newton finish: +2.34 nats, 13 steps, 19 evaluations
+MNP Newton finish: +3.55 nats, 13 steps, 14 evaluations
+MNP Newton finish: +2.24 nats, 17 steps, 18 evaluations
+{"key": "A", "N": 1000, "J": 12, "T": 10, "units": 1440000, "eval_s": 1.7503814697265625, "total_s": 226.66972732543945, "timings": {"logit": 0.255692720413208, "mnp_fit": 34.23087954521179, "mnp_finish": 126.88805937767029, "mnp_se": 1.282745361328125, "posterior": 4.0749828815460205, "holdout": 59.82346844673157}, "iterations": 21, "warnings": ["How much the pull of 'none' differs from person to person is not estimated on this compute (it needs each respondent's whole set of answers, which large runs use); shares and forecasts are unaffected."], "log": ["logit: LL -18820.5 (0.26s)", "MNP: LL -18672.5, 21 iterations, 2 order rounds, CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH (34s)", "MNP Newton finish: +0.60 nats, 8 steps, 10 evaluations"], "peak_rss_mb": 4282.61328125, "outputs": {"shelf_mae_pts": 0.08420560921578647, "none_model": 0.07020444486598246, "none_truth": 0.07114685256294301, "diversion_tv_pts": 4.771209891363127}}
+{"key": "B", "N": 1000, "J": 12, "T": 10, "units": 1440000, "eval_s": 1.5135502815246582, "total_s": 225.70623540878296, "timings": {"logit": 0.24563169479370117, "mnp_fit": 34.33241057395935, "mnp_finish": 130.68767786026, "mnp_se": 1.2989630699157715, "posterior": 3.8289482593536377, "holdout": 55.21565222740173}, "iterations": 22, "warnings": ["How much the pull of 'none' differs from person to person is not estimated on this compute (it needs each respondent's whole set of answers, which large runs use); shares and forecasts are unaffected."], "log": ["logit: LL -19648.8 (0.25s)", "MNP: LL -19534.1, 22 iterations, 2 order rounds, CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH (34s)", "MNP Newton finish: +2.34 nats, 13 steps, 19 evaluations"], "peak_rss_mb": 4248.6640625, "outputs": {"shelf_mae_pts": 0.16788346205996457, "none_model": 0.10653797093369484, "none_truth": 0.108767862570802, "diversion_tv_pts": 5.627026876355918}}
+{"key": "A", "N": 1000, "J": 20, "T": 10, "units": 4000000, "eval_s": 3.163820266723633, "total_s": 791.554771900177, "timings": {"logit": 0.41379261016845703, "mnp_fit": 59.29991316795349, "mnp_finish": 313.5217833518982, "mnp_se": 3.2041211128234863, "posterior": 16.323794841766357, "holdout": 398.5951991081238}, "iterations": 17, "warnings": ["How much the pull of 'none' differs from person to person is not estimated on this compute (it needs each respondent's whole set of answers, which large runs use); shares and forecasts are unaffected."], "log": ["logit: LL -21958.7 (0.41s)", "MNP: LL -21818.3, 17 iterations, 2 order rounds, CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH (59s)", "MNP Newton finish: +2.24 nats, 17 steps, 18 evaluations"], "peak_rss_mb": 4755.8515625}
+{"key": "A", "N": 3000, "J": 12, "T": 10, "units": 4320000, "eval_s": 3.2747864723205566, "total_s": 487.0753254890442, "timings": {"logit": 0.4891164302825928, "mnp_fit": 72.0183973312378, "mnp_finish": 274.60863995552063, "mnp_se": 2.5682363510131836, "posterior": 8.366990566253662, "holdout": 128.8554756641388}, "iterations": 23, "warnings": ["How much the pull of 'none' differs from person to person is not estimated on this compute (it needs each respondent's whole set of answers, which large runs use); shares and forecasts are unaffected."], "log": ["logit: LL -56713.3 (0.49s)", "MNP: LL -56260.2, 23 iterations, 2 order rounds, CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH (72s)", "MNP Newton finish: +3.55 nats, 13 steps, 14 evaluations"], "peak_rss_mb": 4796.33203125}
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/info-29741/main/ap-hY08Xfk7Ok4oVVz4uFv5Zc
