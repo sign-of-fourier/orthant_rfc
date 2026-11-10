@@ -1,0 +1,6 @@
+ghk256 {'ms_per_row': 0.19002, 'median_abs_dlogp': 0.00089, 'p99_abs_dlogp': 0.00426, 'sum_dlogp': 1.29256, 'nonpositive': 0}
+ghk1024 {'ms_per_row': 0.71468, 'median_abs_dlogp': 0.0002, 'p99_abs_dlogp': 0.00112, 'sum_dlogp': 0.01734, 'nonpositive': 0}
+engine_o1 {'ms_per_row': 0.04195, 'median_abs_dlogp': 0.01439, 'p99_abs_dlogp': 0.08707, 'sum_dlogp': -16.78366, 'nonpositive': 0}
+engine_o2 {'ms_per_row': 0.13125, 'median_abs_dlogp': 0.00375, 'p99_abs_dlogp': 0.02238, 'sum_dlogp': -2.23658, 'nonpositive': 0}
+engine_smooth {'ms_per_row': 0.15079, 'median_abs_dlogp': 0.00319, 'p99_abs_dlogp': 0.02053, 'sum_dlogp': 0.06008, 'nonpositive': 0}
+ovus {'ms_per_row': 0.01494, 'median_abs_dlogp': 0.01824, 'p99_abs_dlogp': 0.12482, 'sum_dlogp': 28.43159, 'nonpositive': 0}

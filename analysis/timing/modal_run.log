@@ -1,0 +1,17 @@
+✓ Initialized. View run at 
+https://modal.com/apps/info-29741/main/ap-HoxhGRRMVfssEdRQmkQ8wI
+✓ Created objects.
+├── 🔨 Created mount 
+│   /home/ubuntu/projects/orthant_rfc/analysis/timing/timing_app.py
+├── 🔨 Created mount PythonPackage:conjoint
+├── 🔨 Created function on_t4.
+└── 🔨 Created function on_h100.
+{"cfg": {"name": "C", "J": 20, "N": 1000, "T": 12, "M": 1024}, "data_s": 0.5098252296447754, "build_s": 0.5605766773223877, "n_theta": 37, "order_s": 1.1256613731384277, "eval_s": [0.5666234493255615, 0.5484013557434082], "peak_gb": 4.595249176025391, "eval64_s": 0.7000887393951416, "prgrad_s": 0.7013204097747803, "hb_s_per_1000": 1.308408260345459}
+{"cfg": {"name": "A", "J": 12, "N": 500, "T": 12, "M": 1024}, "data_s": 0.22715282440185547, "build_s": 0.7363243103027344, "n_theta": 37, "order_s": 1.5203559398651123, "eval_s": [0.7826786041259766, 0.7657241821289062], "peak_gb": 0.7972850799560547, "eval64_s": 1.815208911895752, "prgrad_s": 1.817732334136963, "hb_s_per_1000": 1.6369729042053223}
+{"cfg": {"name": "B", "J": 20, "N": 1000, "T": 12, "M": 1024}, "data_s": 0.7987382411956787, "build_s": 0.7308909893035889, "n_theta": 37, "order_s": 6.128915071487427, "eval_s": [5.0252015590667725, 4.757047891616821], "peak_gb": 0.9936184883117676, "eval64_s": 9.97329044342041, "prgrad_s": 9.875206708908081, "hb_s_per_1000": 2.3453454971313477}
+{"cfg": {"name": "D", "J": 60, "N": 1000, "T": 12, "M": 1024}, "data_s": 2.4363856315612793, "build_s": 3.2727508544921875, "n_theta": 37, "order_s": 8.681192874908447, "eval_s": [6.029109239578247, 6.0220842361450195], "peak_gb": 8.273926258087158, "eval64_s": 9.628654956817627, "prgrad_s": 9.230924844741821, "hb_s_per_1000": 1.891139030456543}
+{"cfg": {"name": "E", "J": 60, "N": 3000, "T": 12, "M": 1024}, "data_s": 6.032558441162109, "build_s": 7.419795274734497, "n_theta": 37, "order_s": 21.529404163360596, "eval_s": [16.809166431427002, 16.924598932266235], "peak_gb": 9.559951782226562, "eval64_s": 26.99366855621338, "prgrad_s": 26.794945240020752, "hb_s_per_1000": 1.9613571166992188}
+{"cfg": {"name": "F", "J": 60, "N": 2500, "T": 15, "M": 1024}, "data_s": 6.885823488235474, "build_s": 9.891070365905762, "n_theta": 37, "order_s": 36.33834266662598, "eval_s": [26.761101007461548, 26.824856758117676], "peak_gb": 10.858344078063965, "eval64_s": 43.92465543746948, "prgrad_s": 43.15571141242981, "hb_s_per_1000": 2.436265468597412}
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/info-29741/main/ap-HoxhGRRMVfssEdRQmkQ8wI

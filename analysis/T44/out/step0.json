@@ -1,0 +1,3294 @@
+{
+ "q1": [
+  {
+   "k": 3,
+   "arms": {
+    "truth_best": {
+     "products": [
+      "Volt Berry 250ml",
+      "Surge Mango 250ml",
+      "Apex Original 250ml"
+     ],
+     "true_take": [
+      0.827925,
+      0.826270767508486,
+      0.829579232491514
+     ],
+     "dup": {
+      "brand": 0,
+      "flavor": 0
+     },
+     "regret": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "chosun_set": {
+     "products": [
+      "Surge Berry 250ml",
+      "Surge Mango 250ml",
+      "Apex Citrus 250ml"
+     ],
+     "true_take": [
+      0.826565,
+      0.8249056078265828,
+      0.8282243921734171
+     ],
+     "dup": {
+      "brand": 1,
+      "flavor": 0
+     },
+     "regret": [
+      0.00136,
+      8.661398608163489e-05,
+      0.0026333860139183653
+     ]
+    },
+    "chosun_topk": {
+     "products": [
+      "Surge Berry 250ml",
+      "Surge Mango 250ml",
+      "Volt Berry 250ml"
+     ],
+     "true_take": [
+      0.822975,
+      0.8213021662494262,
+      0.8246478337505738
+     ],
+     "dup": {
+      "brand": 1,
+      "flavor": 1
+     },
+     "regret": [
+      0.00495,
+      0.003899196994239746,
+      0.006000803005760255
+     ]
+    },
+    "hb_set": {
+     "products": [
+      "Volt Berry 250ml",
+      "Surge Berry 250ml",
+      "Surge Mango 250ml"
+     ],
+     "true_take": [
+      0.822975,
+      0.8213021662494262,
+      0.8246478337505738
+     ],
+     "dup": {
+      "brand": 1,
+      "flavor": 1
+     },
+     "regret": [
+      0.00495,
+      0.003899196994239746,
+      0.006000803005760255
+     ]
+    },
+    "hb_topk": {
+     "products": [
+      "Surge Berry 250ml",
+      "Surge Mango 250ml",
+      "Volt Berry 250ml"
+     ],
+     "true_take": [
+      0.822975,
+      0.8213021662494262,
+      0.8246478337505738
+     ],
+     "dup": {
+      "brand": 1,
+      "flavor": 1
+     },
+     "regret": [
+      0.00495,
+      0.003899196994239746,
+      0.006000803005760255
+     ]
+    }
+   },
+   "set_vs_topk_chosun": [
+    0.00359,
+    0.0025406455931866697,
+    0.00463935440681333
+   ],
+   "set_vs_topk_hb": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "chosun_vs_hb_set": [
+    0.00359,
+    0.0025406455931866697,
+    0.00463935440681333
+   ]
+  },
+  {
+   "k": 4,
+   "arms": {
+    "truth_best": {
+     "products": [
+      "Volt Berry 250ml",
+      "Surge Berry 500ml",
+      "Surge Mango 250ml",
+      "Apex Original 250ml"
+     ],
+     "true_take": [
+      0.85596,
+      0.8544210998192944,
+      0.8574989001807057
+     ],
+     "dup": {
+      "brand": 1,
+      "flavor": 1
+     },
+     "regret": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "chosun_set": {
+     "products": [
+      "Volt Berry 250ml",
+      "Surge Berry 250ml",
+      "Surge Mango 250ml",
+      "Apex Citrus 250ml"
+     ],
+     "true_take": [
+      0.85344,
+      0.8518899832746158,
+      0.8549900167253841
+     ],
+     "dup": {
+      "brand": 1,
+      "flavor": 1
+     },
+     "regret": [
+      0.00252,
+      0.0014986921537237733,
+      0.0035413078462762267
+     ]
+    },
+    "chosun_topk": {
+     "products": [
+      "Surge Berry 250ml",
+      "Surge Mango 250ml",
+      "Volt Berry 250ml",
+      "Surge Berry 500ml"
+     ],
+     "true_take": [
+      0.84138,
+      0.8397789045466875,
+      0.8429810954533126
+     ],
+     "dup": {
+      "brand": 3,
+      "flavor": 3
+     },
+     "regret": [
+      0.01458,
+      0.013711080689814848,
+      0.01544891931018515
+     ]
+    },
+    "hb_set": {
+     "products": [
+      "Volt Berry 250ml",
+      "Surge Berry 250ml",
+      "Surge Mango 250ml",
+      "Apex Original 250ml"
+     ],
+     "true_take": [
+      0.854205,
+      0.8526583411570642,
+      0.8557516588429358
+     ],
+     "dup": {
+      "brand": 1,
+      "flavor": 1
+     },
+     "regret": [
+      0.001755,
+      0.0010389686023751388,
+      0.0024710313976248613
+     ]
+    },
+    "hb_topk": {
+     "products": [
+      "Surge Berry 250ml",
+      "Surge Mango 250ml",
+      "Volt Berry 250ml",
+      "Surge Berry 500ml"
+     ],
+     "true_take": [
+      0.84138,
+      0.8397789045466875,
+      0.8429810954533126
+     ],
+     "dup": {
+      "brand": 3,
+      "flavor": 3
+     },
+     "regret": [
+      0.01458,
+      0.013711080689814848,
+      0.01544891931018515
+     ]
+    }
+   },
+   "set_vs_topk_chosun": [
+    0.01206,
+    0.011172412517895339,
+    0.01294758748210466
+   ],
+   "set_vs_topk_hb": [
+    0.012825,
+    0.011936374767166144,
+    0.013713625232833855
+   ],
+   "chosun_vs_hb_set": [
+    -0.000765,
+    -0.001539938630891252,
+    9.938630891252135e-06
+   ]
+  },
+  {
+   "k": 5,
+   "arms": {
+    "truth_best": {
+     "products": [
+      "Volt Berry 250ml",
+      "Surge Berry 500ml",
+      "Surge Mango 250ml",
+      "Apex Citrus 250ml",
+      "Apex Original 250ml"
+     ],
+     "true_take": [
+      0.871615,
+      0.8701489065624716,
+      0.8730810934375285
+     ],
+     "dup": {
+      "brand": 2,
+      "flavor": 1
+     },
+     "regret": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "chosun_set": {
+     "products": [
+      "Volt Berry 250ml",
+      "Surge Berry 250ml",
+      "Surge Mango 250ml",
+      "Apex Citrus 250ml",
+      "Apex Mango 500ml"
+     ],
+     "true_take": [
+      0.8704,
+      0.8689280125705513,
+      0.8718719874294486
+     ],
+     "dup": {
+      "brand": 2,
+      "flavor": 2
+     },
+     "regret": [
+      0.001215,
+      0.0003387493031405801,
+      0.00209125069685942
+     ]
+    },
+    "chosun_topk": {
+     "products": [
+      "Surge Berry 250ml",
+      "Surge Mango 250ml",
+      "Volt Berry 250ml",
+      "Surge Berry 500ml",
+      "Apex Original 250ml"
+     ],
+     "true_take": [
+      0.86843,
+      0.8669485465643085,
+      0.8699114534356915
+     ],
+     "dup": {
+      "brand": 3,
+      "flavor": 3
+     },
+     "regret": [
+      0.003185,
+      0.0025109341712043934,
+      0.0038590658287956064
+     ]
+    },
+    "hb_set": {
+     "products": [
+      "Volt Berry 250ml",
+      "Surge Berry 250ml",
+      "Surge Berry 500ml",
+      "Surge Mango 250ml",
+      "Apex Original 250ml"
+     ],
+     "true_take": [
+      0.86843,
+      0.8669485465643085,
+      0.8699114534356915
+     ],
+     "dup": {
+      "brand": 3,
+      "flavor": 3
+     },
+     "regret": [
+      0.003185,
+      0.0025109341712043934,
+      0.0038590658287956064
+     ]
+    },
+    "hb_topk": {
+     "products": [
+      "Surge Berry 250ml",
+      "Surge Mango 250ml",
+      "Volt Berry 250ml",
+      "Surge Berry 500ml",
+      "Apex Original 250ml"
+     ],
+     "true_take": [
+      0.86843,
+      0.8669485465643085,
+      0.8699114534356915
+     ],
+     "dup": {
+      "brand": 3,
+      "flavor": 3
+     },
+     "regret": [
+      0.003185,
+      0.0025109341712043934,
+      0.0038590658287956064
+     ]
+    }
+   },
+   "set_vs_topk_chosun": [
+    0.00197,
+    0.0010595348000021075,
+    0.0028804651999978924
+   ],
+   "set_vs_topk_hb": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "chosun_vs_hb_set": [
+    0.00197,
+    0.0010595348000021075,
+    0.0028804651999978924
+   ]
+  },
+  {
+   "k": 6,
+   "arms": {
+    "truth_best": {
+     "products": [
+      "Volt Berry 250ml",
+      "Surge Berry 500ml",
+      "Surge Mango 250ml",
+      "Apex Citrus 250ml",
+      "Apex Original 250ml",
+      "Nova Mango 250ml"
+     ],
+     "true_take": [
+      0.88232,
+      0.880907766364485,
+      0.883732233635515
+     ],
+     "dup": {
+      "brand": 2,
+      "flavor": 2
+     },
+     "regret": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "chosun_set": {
+     "products": [
+      "Volt Berry 250ml",
+      "Surge Berry 250ml",
+      "Surge Mango 250ml",
+      "Surge Original 500ml",
+      "Apex Citrus 250ml",
+      "Nova Mango 250ml"
+     ],
+     "true_take": [
+      0.882055,
+      0.8806413895086662,
+      0.8834686104913339
+     ],
+     "dup": {
+      "brand": 3,
+      "flavor": 2
+     },
+     "regret": [
+      0.000265,
+      -0.0005130371442464616,
+      0.0010430371442464615
+     ]
+    },
+    "chosun_topk": {
+     "products": [
+      "Surge Berry 250ml",
+      "Surge Mango 250ml",
+      "Volt Berry 250ml",
+      "Surge Berry 500ml",
+      "Apex Original 250ml",
+      "Bolt Berry 250ml"
+     ],
+     "true_take": [
+      0.87592,
+      0.8744751416469332,
+      0.8773648583530669
+     ],
+     "dup": {
+      "brand": 3,
+      "flavor": 6
+     },
+     "regret": [
+      0.0064,
+      0.005579145829438721,
+      0.00722085417056128
+     ]
+    },
+    "hb_set": {
+     "products": [
+      "Volt Berry 250ml",
+      "Surge Berry 250ml",
+      "Surge Berry 500ml",
+      "Surge Mango 250ml",
+      "Apex Citrus 250ml",
+      "Apex Original 250ml"
+     ],
+     "true_take": [
+      0.881855,
+      0.880440351890915,
+      0.8832696481090851
+     ],
+     "dup": {
+      "brand": 4,
+      "flavor": 3
+     },
+     "regret": [
+      0.000465,
+      -0.00013887213055244565,
+      0.0010688721305524458
+     ]
+    },
+    "hb_topk": {
+     "products": [
+      "Surge Berry 250ml",
+      "Surge Mango 250ml",
+      "Volt Berry 250ml",
+      "Surge Berry 500ml",
+      "Apex Original 250ml",
+      "Apex Citrus 250ml"
+     ],
+     "true_take": [
+      0.881855,
+      0.880440351890915,
+      0.8832696481090851
+     ],
+     "dup": {
+      "brand": 4,
+      "flavor": 3
+     },
+     "regret": [
+      0.000465,
+      -0.00013887213055244565,
+      0.0010688721305524458
+     ]
+    }
+   },
+   "set_vs_topk_chosun": [
+    0.006135,
+    0.00518054239490651,
+    0.00708945760509349
+   ],
+   "set_vs_topk_hb": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "chosun_vs_hb_set": [
+    0.0002,
+    -0.000583756430946959,
+    0.000983756430946959
+   ]
+  }
+ ],
+ "q2_diag": {
+  "point": [
+   0.5491148768736088,
+   0.4658510036894083,
+   0.6262134083419905,
+   0.5259492487730534,
+   0.6790769840567248,
+   0.6049338505294863,
+   0.6411132962544704,
+   0.5294244362774301,
+   0.5521166265181999,
+   0.4730924871906137,
+   0.5750828564607111,
+   0.5308454848695606,
+   0.5484696026518668,
+   0.4701177688625188,
+   0.5115626739325413,
+   0.4905596221225808,
+   0.47633598093568424,
+   0.5553808923203136,
+   0.37931668554285086,
+   0.5137923408453535
+  ],
+  "post_sd": [
+   0.01239521893407389,
+   0.01396888202515051,
+   0.01171124165789674,
+   0.013365086025165692,
+   0.010134113475433314,
+   0.011974916809632724,
+   0.011155680624793263,
+   0.013042064269789391,
+   0.013036953153138901,
+   0.014078949222407612,
+   0.012758363764144085,
+   0.013560879320978596,
+   0.01248626340457924,
+   0.013695741252198714,
+   0.013772390802265755,
+   0.013327194388061975,
+   0.014448539040195595,
+   0.01404482651009079,
+   0.014899697575994051,
+   0.014476444558867043
+  ],
+  "truth": [
+   0.5700212977810898,
+   0.49005910299056915,
+   0.6430398745207101,
+   0.5486291838198257,
+   0.6909556735948342,
+   0.6200258471695389,
+   0.6567454678437598,
+   0.5481171502421119,
+   0.5659951112818206,
+   0.4906242259939057,
+   0.587047956130194,
+   0.5467754948999338,
+   0.5659951112818206,
+   0.4906242259939057,
+   0.5281066195848139,
+   0.5094703999159917,
+   0.49025092254355807,
+   0.5659951112818206,
+   0.3979946341551816,
+   0.5283898643820076
+  ],
+  "hb_point": [
+   0.4478208168923917,
+   0.3217677105452678,
+   0.5567777732922494,
+   0.4201428621325695,
+   0.6325964772569211,
+   0.5149573122675491,
+   0.5848023779572332,
+   0.4086975098843133,
+   0.4619512764174293,
+   0.34992128828883856,
+   0.49038886487648237,
+   0.4268808055305267,
+   0.4528051865929561,
+   0.3404770904613261,
+   0.3866248054114191,
+   0.37226071508760145,
+   0.3422285964459418,
+   0.447197480526157,
+   0.22797428043339354,
+   0.4013091884368377
+  ],
+  "hb_sd": [
+   0.014272094579430359,
+   0.015190470171590137,
+   0.012796143171204687,
+   0.01535841801765153,
+   0.01171528407816746,
+   0.014139030659689932,
+   0.011813208068473887,
+   0.015309039103128438,
+   0.014296743920097341,
+   0.014946466859395602,
+   0.01485359455745002,
+   0.014181322606254826,
+   0.013706459306072186,
+   0.014570081955557125,
+   0.015205890696082523,
+   0.01567326882571509,
+   0.015113452571788892,
+   0.014056993722376565,
+   0.014056722960771375,
+   0.01393790366559676
+  ],
+  "post_corr": {
+   "same_brand": 0.8334362202921013,
+   "same_flavor": 0.8107951922371667,
+   "neither": 0.6828106161096112
+  }
+ },
+ "q2": [
+  {
+   "control": "Nova Berry 500ml",
+   "delta": 0.0,
+   "k": 3,
+   "in_reach": 2,
+   "n_true_winners": 13,
+   "chance_joint": {
+    "chosun": 1.0,
+    "hb": 1.0
+   },
+   "arms": {
+    "chosun_joint": {
+     "products": [
+      "Volt Original 250ml",
+      "Volt Original 500ml",
+      "Volt Berry 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.11493325493589623,
+     "dup": {
+      "brand": 3,
+      "flavor": 1
+     }
+    },
+    "chosun_topk_own": {
+     "products": [
+      "Volt Original 250ml",
+      "Volt Berry 250ml",
+      "Surge Berry 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.16284905401002037,
+     "dup": {
+      "brand": 1,
+      "flavor": 1
+     }
+    },
+    "chosun_topk_point": {
+     "products": [
+      "Surge Berry 250ml",
+      "Surge Mango 250ml",
+      "Volt Berry 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.16284905401002037,
+     "dup": {
+      "brand": 1,
+      "flavor": 1
+     }
+    },
+    "hb_joint": {
+     "products": [
+      "Volt Original 250ml",
+      "Volt Original 500ml",
+      "Volt Berry 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.11493325493589623,
+     "dup": {
+      "brand": 3,
+      "flavor": 1
+     }
+    },
+    "hb_topk_point": {
+     "products": [
+      "Surge Berry 250ml",
+      "Surge Mango 250ml",
+      "Volt Berry 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.16284905401002037,
+     "dup": {
+      "brand": 1,
+      "flavor": 1
+     }
+    }
+   }
+  },
+  {
+   "control": "Nova Berry 500ml",
+   "delta": 0.0,
+   "k": 4,
+   "in_reach": 2,
+   "n_true_winners": 13,
+   "chance_joint": {
+    "chosun": 1.0,
+    "hb": 1.0
+   },
+   "arms": {
+    "chosun_joint": {
+     "products": [
+      "Volt Original 250ml",
+      "Volt Original 500ml",
+      "Volt Berry 250ml",
+      "Volt Citrus 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.11493325493589623,
+     "dup": {
+      "brand": 6,
+      "flavor": 1
+     }
+    },
+    "chosun_topk_own": {
+     "products": [
+      "Volt Original 250ml",
+      "Volt Berry 250ml",
+      "Surge Berry 250ml",
+      "Surge Berry 500ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.16284905401002037,
+     "dup": {
+      "brand": 2,
+      "flavor": 3
+     }
+    },
+    "chosun_topk_point": {
+     "products": [
+      "Surge Berry 250ml",
+      "Surge Mango 250ml",
+      "Volt Berry 250ml",
+      "Surge Berry 500ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.16284905401002037,
+     "dup": {
+      "brand": 3,
+      "flavor": 3
+     }
+    },
+    "hb_joint": {
+     "products": [
+      "Volt Original 250ml",
+      "Volt Original 500ml",
+      "Volt Berry 250ml",
+      "Volt Citrus 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.11493325493589623,
+     "dup": {
+      "brand": 6,
+      "flavor": 1
+     }
+    },
+    "hb_topk_point": {
+     "products": [
+      "Surge Berry 250ml",
+      "Surge Mango 250ml",
+      "Volt Berry 250ml",
+      "Surge Berry 500ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.16284905401002037,
+     "dup": {
+      "brand": 3,
+      "flavor": 3
+     }
+    }
+   }
+  },
+  {
+   "control": "Nova Berry 500ml",
+   "delta": 0.0,
+   "k": 5,
+   "in_reach": 2,
+   "n_true_winners": 13,
+   "chance_joint": {
+    "chosun": 1.0,
+    "hb": 1.0
+   },
+   "arms": {
+    "chosun_joint": {
+     "products": [
+      "Volt Original 250ml",
+      "Volt Original 500ml",
+      "Volt Berry 250ml",
+      "Volt Citrus 250ml",
+      "Surge Berry 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.16284905401002037,
+     "dup": {
+      "brand": 6,
+      "flavor": 2
+     }
+    },
+    "chosun_topk_own": {
+     "products": [
+      "Volt Original 250ml",
+      "Volt Berry 250ml",
+      "Surge Berry 250ml",
+      "Surge Berry 500ml",
+      "Surge Mango 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.16284905401002037,
+     "dup": {
+      "brand": 4,
+      "flavor": 3
+     }
+    },
+    "chosun_topk_point": {
+     "products": [
+      "Surge Berry 250ml",
+      "Surge Mango 250ml",
+      "Volt Berry 250ml",
+      "Surge Berry 500ml",
+      "Apex Original 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.16284905401002037,
+     "dup": {
+      "brand": 3,
+      "flavor": 3
+     }
+    },
+    "hb_joint": {
+     "products": [
+      "Volt Original 250ml",
+      "Volt Original 500ml",
+      "Volt Berry 250ml",
+      "Volt Citrus 250ml",
+      "Surge Berry 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.16284905401002037,
+     "dup": {
+      "brand": 6,
+      "flavor": 2
+     }
+    },
+    "hb_topk_point": {
+     "products": [
+      "Surge Berry 250ml",
+      "Surge Mango 250ml",
+      "Volt Berry 250ml",
+      "Surge Berry 500ml",
+      "Apex Original 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.16284905401002037,
+     "dup": {
+      "brand": 3,
+      "flavor": 3
+     }
+    }
+   }
+  },
+  {
+   "control": "Nova Berry 500ml",
+   "delta": 0.01,
+   "k": 3,
+   "in_reach": 4,
+   "n_true_winners": 12,
+   "chance_joint": {
+    "chosun": 1.0,
+    "hb": 1.0
+   },
+   "arms": {
+    "chosun_joint": {
+     "products": [
+      "Volt Original 250ml",
+      "Volt Original 500ml",
+      "Volt Berry 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.11493325493589623,
+     "dup": {
+      "brand": 3,
+      "flavor": 1
+     }
+    },
+    "chosun_topk_own": {
+     "products": [
+      "Volt Original 250ml",
+      "Volt Berry 250ml",
+      "Surge Berry 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.16284905401002037,
+     "dup": {
+      "brand": 1,
+      "flavor": 1
+     }
+    },
+    "chosun_topk_point": {
+     "products": [
+      "Surge Berry 250ml",
+      "Surge Mango 250ml",
+      "Volt Berry 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.16284905401002037,
+     "dup": {
+      "brand": 1,
+      "flavor": 1
+     }
+    },
+    "hb_joint": {
+     "products": [
+      "Volt Original 250ml",
+      "Volt Original 500ml",
+      "Volt Berry 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.11493325493589623,
+     "dup": {
+      "brand": 3,
+      "flavor": 1
+     }
+    },
+    "hb_topk_point": {
+     "products": [
+      "Surge Berry 250ml",
+      "Surge Mango 250ml",
+      "Volt Berry 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.16284905401002037,
+     "dup": {
+      "brand": 1,
+      "flavor": 1
+     }
+    }
+   }
+  },
+  {
+   "control": "Nova Berry 500ml",
+   "delta": 0.01,
+   "k": 4,
+   "in_reach": 4,
+   "n_true_winners": 12,
+   "chance_joint": {
+    "chosun": 1.0,
+    "hb": 1.0
+   },
+   "arms": {
+    "chosun_joint": {
+     "products": [
+      "Volt Original 250ml",
+      "Volt Original 500ml",
+      "Volt Berry 250ml",
+      "Volt Citrus 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.11493325493589623,
+     "dup": {
+      "brand": 6,
+      "flavor": 1
+     }
+    },
+    "chosun_topk_own": {
+     "products": [
+      "Volt Original 250ml",
+      "Volt Berry 250ml",
+      "Surge Berry 250ml",
+      "Surge Berry 500ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.16284905401002037,
+     "dup": {
+      "brand": 2,
+      "flavor": 3
+     }
+    },
+    "chosun_topk_point": {
+     "products": [
+      "Surge Berry 250ml",
+      "Surge Mango 250ml",
+      "Volt Berry 250ml",
+      "Surge Berry 500ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.16284905401002037,
+     "dup": {
+      "brand": 3,
+      "flavor": 3
+     }
+    },
+    "hb_joint": {
+     "products": [
+      "Volt Original 250ml",
+      "Volt Original 500ml",
+      "Volt Berry 250ml",
+      "Volt Citrus 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.11493325493589623,
+     "dup": {
+      "brand": 6,
+      "flavor": 1
+     }
+    },
+    "hb_topk_point": {
+     "products": [
+      "Surge Berry 250ml",
+      "Surge Mango 250ml",
+      "Volt Berry 250ml",
+      "Surge Berry 500ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.16284905401002037,
+     "dup": {
+      "brand": 3,
+      "flavor": 3
+     }
+    }
+   }
+  },
+  {
+   "control": "Nova Berry 500ml",
+   "delta": 0.01,
+   "k": 5,
+   "in_reach": 4,
+   "n_true_winners": 12,
+   "chance_joint": {
+    "chosun": 1.0,
+    "hb": 1.0
+   },
+   "arms": {
+    "chosun_joint": {
+     "products": [
+      "Volt Original 250ml",
+      "Volt Original 500ml",
+      "Volt Berry 250ml",
+      "Volt Citrus 250ml",
+      "Surge Berry 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.16284905401002037,
+     "dup": {
+      "brand": 6,
+      "flavor": 2
+     }
+    },
+    "chosun_topk_own": {
+     "products": [
+      "Volt Original 250ml",
+      "Volt Berry 250ml",
+      "Surge Berry 250ml",
+      "Surge Berry 500ml",
+      "Surge Mango 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.16284905401002037,
+     "dup": {
+      "brand": 4,
+      "flavor": 3
+     }
+    },
+    "chosun_topk_point": {
+     "products": [
+      "Surge Berry 250ml",
+      "Surge Mango 250ml",
+      "Volt Berry 250ml",
+      "Surge Berry 500ml",
+      "Apex Original 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.16284905401002037,
+     "dup": {
+      "brand": 3,
+      "flavor": 3
+     }
+    },
+    "hb_joint": {
+     "products": [
+      "Volt Original 250ml",
+      "Volt Original 500ml",
+      "Volt Berry 250ml",
+      "Volt Citrus 250ml",
+      "Surge Berry 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.16284905401002037,
+     "dup": {
+      "brand": 6,
+      "flavor": 2
+     }
+    },
+    "hb_topk_point": {
+     "products": [
+      "Surge Berry 250ml",
+      "Surge Mango 250ml",
+      "Volt Berry 250ml",
+      "Surge Berry 500ml",
+      "Apex Original 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.16284905401002037,
+     "dup": {
+      "brand": 3,
+      "flavor": 3
+     }
+    }
+   }
+  },
+  {
+   "control": "Volt Citrus 250ml",
+   "delta": 0.0,
+   "k": 3,
+   "in_reach": 4,
+   "n_true_winners": 9,
+   "chance_joint": {
+    "chosun": 1.0,
+    "hb": 1.0
+   },
+   "arms": {
+    "chosun_joint": {
+     "products": [
+      "Volt Original 250ml",
+      "Volt Original 500ml",
+      "Volt Berry 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.09441069070088437,
+     "dup": {
+      "brand": 3,
+      "flavor": 1
+     }
+    },
+    "chosun_topk_own": {
+     "products": [
+      "Volt Original 250ml",
+      "Volt Berry 250ml",
+      "Surge Berry 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.1423264897750085,
+     "dup": {
+      "brand": 1,
+      "flavor": 1
+     }
+    },
+    "chosun_topk_point": {
+     "products": [
+      "Surge Berry 250ml",
+      "Surge Mango 250ml",
+      "Volt Berry 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.1423264897750085,
+     "dup": {
+      "brand": 1,
+      "flavor": 1
+     }
+    },
+    "hb_joint": {
+     "products": [
+      "Volt Original 250ml",
+      "Volt Original 500ml",
+      "Volt Berry 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.09441069070088437,
+     "dup": {
+      "brand": 3,
+      "flavor": 1
+     }
+    },
+    "hb_topk_point": {
+     "products": [
+      "Surge Berry 250ml",
+      "Surge Mango 250ml",
+      "Volt Berry 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.1423264897750085,
+     "dup": {
+      "brand": 1,
+      "flavor": 1
+     }
+    }
+   }
+  },
+  {
+   "control": "Volt Citrus 250ml",
+   "delta": 0.0,
+   "k": 4,
+   "in_reach": 4,
+   "n_true_winners": 9,
+   "chance_joint": {
+    "chosun": 1.0,
+    "hb": 1.0
+   },
+   "arms": {
+    "chosun_joint": {
+     "products": [
+      "Volt Original 250ml",
+      "Volt Original 500ml",
+      "Volt Berry 250ml",
+      "Surge Berry 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.1423264897750085,
+     "dup": {
+      "brand": 3,
+      "flavor": 2
+     }
+    },
+    "chosun_topk_own": {
+     "products": [
+      "Volt Original 250ml",
+      "Volt Berry 250ml",
+      "Surge Berry 250ml",
+      "Surge Berry 500ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.1423264897750085,
+     "dup": {
+      "brand": 2,
+      "flavor": 3
+     }
+    },
+    "chosun_topk_point": {
+     "products": [
+      "Surge Berry 250ml",
+      "Surge Mango 250ml",
+      "Volt Berry 250ml",
+      "Surge Berry 500ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.1423264897750085,
+     "dup": {
+      "brand": 3,
+      "flavor": 3
+     }
+    },
+    "hb_joint": {
+     "products": [
+      "Volt Original 250ml",
+      "Volt Original 500ml",
+      "Volt Berry 250ml",
+      "Surge Berry 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.1423264897750085,
+     "dup": {
+      "brand": 3,
+      "flavor": 2
+     }
+    },
+    "hb_topk_point": {
+     "products": [
+      "Surge Berry 250ml",
+      "Surge Mango 250ml",
+      "Volt Berry 250ml",
+      "Surge Berry 500ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.1423264897750085,
+     "dup": {
+      "brand": 3,
+      "flavor": 3
+     }
+    }
+   }
+  },
+  {
+   "control": "Volt Citrus 250ml",
+   "delta": 0.0,
+   "k": 5,
+   "in_reach": 4,
+   "n_true_winners": 9,
+   "chance_joint": {
+    "chosun": 1.0,
+    "hb": 1.0
+   },
+   "arms": {
+    "chosun_joint": {
+     "products": [
+      "Volt Original 250ml",
+      "Volt Original 500ml",
+      "Volt Berry 250ml",
+      "Surge Berry 250ml",
+      "Surge Berry 500ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.1423264897750085,
+     "dup": {
+      "brand": 4,
+      "flavor": 4
+     }
+    },
+    "chosun_topk_own": {
+     "products": [
+      "Volt Original 250ml",
+      "Volt Berry 250ml",
+      "Surge Berry 250ml",
+      "Surge Berry 500ml",
+      "Surge Mango 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.1423264897750085,
+     "dup": {
+      "brand": 4,
+      "flavor": 3
+     }
+    },
+    "chosun_topk_point": {
+     "products": [
+      "Surge Berry 250ml",
+      "Surge Mango 250ml",
+      "Volt Berry 250ml",
+      "Surge Berry 500ml",
+      "Apex Original 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.1423264897750085,
+     "dup": {
+      "brand": 3,
+      "flavor": 3
+     }
+    },
+    "hb_joint": {
+     "products": [
+      "Volt Original 250ml",
+      "Volt Original 500ml",
+      "Volt Berry 250ml",
+      "Surge Berry 250ml",
+      "Surge Berry 500ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.1423264897750085,
+     "dup": {
+      "brand": 4,
+      "flavor": 4
+     }
+    },
+    "hb_topk_point": {
+     "products": [
+      "Surge Berry 250ml",
+      "Surge Mango 250ml",
+      "Volt Berry 250ml",
+      "Surge Berry 500ml",
+      "Apex Original 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.1423264897750085,
+     "dup": {
+      "brand": 3,
+      "flavor": 3
+     }
+    }
+   }
+  },
+  {
+   "control": "Volt Citrus 250ml",
+   "delta": 0.01,
+   "k": 3,
+   "in_reach": 3,
+   "n_true_winners": 9,
+   "chance_joint": {
+    "chosun": 1.0,
+    "hb": 1.0
+   },
+   "arms": {
+    "chosun_joint": {
+     "products": [
+      "Volt Original 250ml",
+      "Volt Original 500ml",
+      "Volt Berry 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.09441069070088437,
+     "dup": {
+      "brand": 3,
+      "flavor": 1
+     }
+    },
+    "chosun_topk_own": {
+     "products": [
+      "Volt Berry 250ml",
+      "Surge Berry 250ml",
+      "Surge Berry 500ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.1423264897750085,
+     "dup": {
+      "brand": 1,
+      "flavor": 3
+     }
+    },
+    "chosun_topk_point": {
+     "products": [
+      "Surge Berry 250ml",
+      "Surge Mango 250ml",
+      "Volt Berry 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.1423264897750085,
+     "dup": {
+      "brand": 1,
+      "flavor": 1
+     }
+    },
+    "hb_joint": {
+     "products": [
+      "Volt Original 250ml",
+      "Volt Original 500ml",
+      "Volt Berry 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.09441069070088437,
+     "dup": {
+      "brand": 3,
+      "flavor": 1
+     }
+    },
+    "hb_topk_point": {
+     "products": [
+      "Surge Berry 250ml",
+      "Surge Mango 250ml",
+      "Volt Berry 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.1423264897750085,
+     "dup": {
+      "brand": 1,
+      "flavor": 1
+     }
+    }
+   }
+  },
+  {
+   "control": "Volt Citrus 250ml",
+   "delta": 0.01,
+   "k": 4,
+   "in_reach": 3,
+   "n_true_winners": 9,
+   "chance_joint": {
+    "chosun": 1.0,
+    "hb": 1.0
+   },
+   "arms": {
+    "chosun_joint": {
+     "products": [
+      "Volt Original 250ml",
+      "Volt Original 500ml",
+      "Volt Berry 250ml",
+      "Surge Berry 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.1423264897750085,
+     "dup": {
+      "brand": 3,
+      "flavor": 2
+     }
+    },
+    "chosun_topk_own": {
+     "products": [
+      "Volt Berry 250ml",
+      "Surge Berry 250ml",
+      "Surge Berry 500ml",
+      "Surge Mango 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.1423264897750085,
+     "dup": {
+      "brand": 3,
+      "flavor": 3
+     }
+    },
+    "chosun_topk_point": {
+     "products": [
+      "Surge Berry 250ml",
+      "Surge Mango 250ml",
+      "Volt Berry 250ml",
+      "Surge Berry 500ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.1423264897750085,
+     "dup": {
+      "brand": 3,
+      "flavor": 3
+     }
+    },
+    "hb_joint": {
+     "products": [
+      "Volt Original 250ml",
+      "Volt Original 500ml",
+      "Volt Berry 250ml",
+      "Surge Berry 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.1423264897750085,
+     "dup": {
+      "brand": 3,
+      "flavor": 2
+     }
+    },
+    "hb_topk_point": {
+     "products": [
+      "Surge Berry 250ml",
+      "Surge Mango 250ml",
+      "Volt Berry 250ml",
+      "Surge Berry 500ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.1423264897750085,
+     "dup": {
+      "brand": 3,
+      "flavor": 3
+     }
+    }
+   }
+  },
+  {
+   "control": "Volt Citrus 250ml",
+   "delta": 0.01,
+   "k": 5,
+   "in_reach": 3,
+   "n_true_winners": 9,
+   "chance_joint": {
+    "chosun": 1.0,
+    "hb": 1.0
+   },
+   "arms": {
+    "chosun_joint": {
+     "products": [
+      "Volt Original 250ml",
+      "Volt Original 500ml",
+      "Volt Berry 250ml",
+      "Surge Berry 250ml",
+      "Surge Berry 500ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.1423264897750085,
+     "dup": {
+      "brand": 4,
+      "flavor": 4
+     }
+    },
+    "chosun_topk_own": {
+     "products": [
+      "Volt Berry 250ml",
+      "Surge Berry 250ml",
+      "Surge Berry 500ml",
+      "Surge Mango 250ml",
+      "Apex Original 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.1423264897750085,
+     "dup": {
+      "brand": 3,
+      "flavor": 3
+     }
+    },
+    "chosun_topk_point": {
+     "products": [
+      "Surge Berry 250ml",
+      "Surge Mango 250ml",
+      "Volt Berry 250ml",
+      "Surge Berry 500ml",
+      "Apex Original 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.1423264897750085,
+     "dup": {
+      "brand": 3,
+      "flavor": 3
+     }
+    },
+    "hb_joint": {
+     "products": [
+      "Volt Original 250ml",
+      "Volt Original 500ml",
+      "Volt Berry 250ml",
+      "Surge Berry 250ml",
+      "Surge Berry 500ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.1423264897750085,
+     "dup": {
+      "brand": 4,
+      "flavor": 4
+     }
+    },
+    "hb_topk_point": {
+     "products": [
+      "Surge Berry 250ml",
+      "Surge Mango 250ml",
+      "Volt Berry 250ml",
+      "Surge Berry 500ml",
+      "Apex Original 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.1423264897750085,
+     "dup": {
+      "brand": 3,
+      "flavor": 3
+     }
+    }
+   }
+  },
+  {
+   "control": "Apex Mango 500ml",
+   "delta": 0.0,
+   "k": 3,
+   "in_reach": 2,
+   "n_true_winners": 11,
+   "chance_joint": {
+    "chosun": 1.0,
+    "hb": 1.0
+   },
+   "arms": {
+    "chosun_joint": {
+     "products": [
+      "Volt Original 250ml",
+      "Volt Original 500ml",
+      "Volt Berry 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.09626437962077627,
+     "dup": {
+      "brand": 3,
+      "flavor": 1
+     }
+    },
+    "chosun_topk_own": {
+     "products": [
+      "Volt Berry 250ml",
+      "Surge Berry 250ml",
+      "Surge Berry 500ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.1441801786949004,
+     "dup": {
+      "brand": 1,
+      "flavor": 3
+     }
+    },
+    "chosun_topk_point": {
+     "products": [
+      "Surge Berry 250ml",
+      "Surge Mango 250ml",
+      "Volt Berry 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.1441801786949004,
+     "dup": {
+      "brand": 1,
+      "flavor": 1
+     }
+    },
+    "hb_joint": {
+     "products": [
+      "Volt Original 250ml",
+      "Volt Original 500ml",
+      "Volt Berry 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.09626437962077627,
+     "dup": {
+      "brand": 3,
+      "flavor": 1
+     }
+    },
+    "hb_topk_point": {
+     "products": [
+      "Surge Berry 250ml",
+      "Surge Mango 250ml",
+      "Volt Berry 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.1441801786949004,
+     "dup": {
+      "brand": 1,
+      "flavor": 1
+     }
+    }
+   }
+  },
+  {
+   "control": "Apex Mango 500ml",
+   "delta": 0.0,
+   "k": 4,
+   "in_reach": 2,
+   "n_true_winners": 11,
+   "chance_joint": {
+    "chosun": 1.0,
+    "hb": 1.0
+   },
+   "arms": {
+    "chosun_joint": {
+     "products": [
+      "Volt Original 250ml",
+      "Volt Original 500ml",
+      "Volt Berry 250ml",
+      "Volt Citrus 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.09626437962077627,
+     "dup": {
+      "brand": 6,
+      "flavor": 1
+     }
+    },
+    "chosun_topk_own": {
+     "products": [
+      "Volt Berry 250ml",
+      "Surge Berry 250ml",
+      "Surge Berry 500ml",
+      "Surge Mango 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.1441801786949004,
+     "dup": {
+      "brand": 3,
+      "flavor": 3
+     }
+    },
+    "chosun_topk_point": {
+     "products": [
+      "Surge Berry 250ml",
+      "Surge Mango 250ml",
+      "Volt Berry 250ml",
+      "Surge Berry 500ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.1441801786949004,
+     "dup": {
+      "brand": 3,
+      "flavor": 3
+     }
+    },
+    "hb_joint": {
+     "products": [
+      "Volt Original 250ml",
+      "Volt Original 500ml",
+      "Volt Berry 250ml",
+      "Volt Citrus 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.09626437962077627,
+     "dup": {
+      "brand": 6,
+      "flavor": 1
+     }
+    },
+    "hb_topk_point": {
+     "products": [
+      "Surge Berry 250ml",
+      "Surge Mango 250ml",
+      "Volt Berry 250ml",
+      "Surge Berry 500ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.1441801786949004,
+     "dup": {
+      "brand": 3,
+      "flavor": 3
+     }
+    }
+   }
+  },
+  {
+   "control": "Apex Mango 500ml",
+   "delta": 0.0,
+   "k": 5,
+   "in_reach": 2,
+   "n_true_winners": 11,
+   "chance_joint": {
+    "chosun": 1.0,
+    "hb": 1.0
+   },
+   "arms": {
+    "chosun_joint": {
+     "products": [
+      "Volt Original 250ml",
+      "Volt Original 500ml",
+      "Volt Berry 250ml",
+      "Volt Citrus 250ml",
+      "Surge Berry 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.1441801786949004,
+     "dup": {
+      "brand": 6,
+      "flavor": 2
+     }
+    },
+    "chosun_topk_own": {
+     "products": [
+      "Volt Berry 250ml",
+      "Surge Berry 250ml",
+      "Surge Berry 500ml",
+      "Surge Mango 250ml",
+      "Apex Original 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.1441801786949004,
+     "dup": {
+      "brand": 3,
+      "flavor": 3
+     }
+    },
+    "chosun_topk_point": {
+     "products": [
+      "Surge Berry 250ml",
+      "Surge Mango 250ml",
+      "Volt Berry 250ml",
+      "Surge Berry 500ml",
+      "Apex Original 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.1441801786949004,
+     "dup": {
+      "brand": 3,
+      "flavor": 3
+     }
+    },
+    "hb_joint": {
+     "products": [
+      "Volt Original 250ml",
+      "Volt Original 500ml",
+      "Volt Berry 250ml",
+      "Volt Citrus 250ml",
+      "Surge Berry 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.1441801786949004,
+     "dup": {
+      "brand": 6,
+      "flavor": 2
+     }
+    },
+    "hb_topk_point": {
+     "products": [
+      "Surge Berry 250ml",
+      "Surge Mango 250ml",
+      "Volt Berry 250ml",
+      "Surge Berry 500ml",
+      "Apex Original 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.1441801786949004,
+     "dup": {
+      "brand": 3,
+      "flavor": 3
+     }
+    }
+   }
+  },
+  {
+   "control": "Apex Mango 500ml",
+   "delta": 0.01,
+   "k": 3,
+   "in_reach": 6,
+   "n_true_winners": 9,
+   "chance_joint": {
+    "chosun": 1.0,
+    "hb": 1.0
+   },
+   "arms": {
+    "chosun_joint": {
+     "products": [
+      "Volt Original 250ml",
+      "Volt Original 500ml",
+      "Volt Berry 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.09626437962077627,
+     "dup": {
+      "brand": 3,
+      "flavor": 1
+     }
+    },
+    "chosun_topk_own": {
+     "products": [
+      "Volt Berry 250ml",
+      "Surge Berry 250ml",
+      "Surge Berry 500ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.1441801786949004,
+     "dup": {
+      "brand": 1,
+      "flavor": 3
+     }
+    },
+    "chosun_topk_point": {
+     "products": [
+      "Surge Berry 250ml",
+      "Surge Mango 250ml",
+      "Volt Berry 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.1441801786949004,
+     "dup": {
+      "brand": 1,
+      "flavor": 1
+     }
+    },
+    "hb_joint": {
+     "products": [
+      "Volt Original 250ml",
+      "Volt Original 500ml",
+      "Volt Berry 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.09626437962077627,
+     "dup": {
+      "brand": 3,
+      "flavor": 1
+     }
+    },
+    "hb_topk_point": {
+     "products": [
+      "Surge Berry 250ml",
+      "Surge Mango 250ml",
+      "Volt Berry 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.1441801786949004,
+     "dup": {
+      "brand": 1,
+      "flavor": 1
+     }
+    }
+   }
+  },
+  {
+   "control": "Apex Mango 500ml",
+   "delta": 0.01,
+   "k": 4,
+   "in_reach": 6,
+   "n_true_winners": 9,
+   "chance_joint": {
+    "chosun": 1.0,
+    "hb": 1.0
+   },
+   "arms": {
+    "chosun_joint": {
+     "products": [
+      "Volt Original 250ml",
+      "Volt Original 500ml",
+      "Volt Berry 250ml",
+      "Volt Citrus 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.09626437962077627,
+     "dup": {
+      "brand": 6,
+      "flavor": 1
+     }
+    },
+    "chosun_topk_own": {
+     "products": [
+      "Volt Berry 250ml",
+      "Surge Berry 250ml",
+      "Surge Berry 500ml",
+      "Surge Mango 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.1441801786949004,
+     "dup": {
+      "brand": 3,
+      "flavor": 3
+     }
+    },
+    "chosun_topk_point": {
+     "products": [
+      "Surge Berry 250ml",
+      "Surge Mango 250ml",
+      "Volt Berry 250ml",
+      "Surge Berry 500ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.1441801786949004,
+     "dup": {
+      "brand": 3,
+      "flavor": 3
+     }
+    },
+    "hb_joint": {
+     "products": [
+      "Volt Original 250ml",
+      "Volt Original 500ml",
+      "Volt Berry 250ml",
+      "Volt Citrus 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.09626437962077627,
+     "dup": {
+      "brand": 6,
+      "flavor": 1
+     }
+    },
+    "hb_topk_point": {
+     "products": [
+      "Surge Berry 250ml",
+      "Surge Mango 250ml",
+      "Volt Berry 250ml",
+      "Surge Berry 500ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.1441801786949004,
+     "dup": {
+      "brand": 3,
+      "flavor": 3
+     }
+    }
+   }
+  },
+  {
+   "control": "Apex Mango 500ml",
+   "delta": 0.01,
+   "k": 5,
+   "in_reach": 6,
+   "n_true_winners": 9,
+   "chance_joint": {
+    "chosun": 1.0,
+    "hb": 1.0
+   },
+   "arms": {
+    "chosun_joint": {
+     "products": [
+      "Volt Original 250ml",
+      "Volt Original 500ml",
+      "Volt Berry 250ml",
+      "Volt Citrus 250ml",
+      "Surge Berry 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.1441801786949004,
+     "dup": {
+      "brand": 6,
+      "flavor": 2
+     }
+    },
+    "chosun_topk_own": {
+     "products": [
+      "Volt Berry 250ml",
+      "Surge Berry 250ml",
+      "Surge Berry 500ml",
+      "Surge Mango 250ml",
+      "Apex Original 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.1441801786949004,
+     "dup": {
+      "brand": 3,
+      "flavor": 3
+     }
+    },
+    "chosun_topk_point": {
+     "products": [
+      "Surge Berry 250ml",
+      "Surge Mango 250ml",
+      "Volt Berry 250ml",
+      "Surge Berry 500ml",
+      "Apex Original 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.1441801786949004,
+     "dup": {
+      "brand": 3,
+      "flavor": 3
+     }
+    },
+    "hb_joint": {
+     "products": [
+      "Volt Original 250ml",
+      "Volt Original 500ml",
+      "Volt Berry 250ml",
+      "Volt Citrus 250ml",
+      "Surge Berry 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.1441801786949004,
+     "dup": {
+      "brand": 6,
+      "flavor": 2
+     }
+    },
+    "hb_topk_point": {
+     "products": [
+      "Surge Berry 250ml",
+      "Surge Mango 250ml",
+      "Volt Berry 250ml",
+      "Surge Berry 500ml",
+      "Apex Original 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.1441801786949004,
+     "dup": {
+      "brand": 3,
+      "flavor": 3
+     }
+    }
+   }
+  },
+  {
+   "control": "Volt Original 250ml",
+   "delta": 0.0,
+   "k": 3,
+   "in_reach": 3,
+   "n_true_winners": 5,
+   "chance_joint": {
+    "chosun": 1.0,
+    "hb": 1.0
+   },
+   "arms": {
+    "chosun_joint": {
+     "products": [
+      "Volt Original 500ml",
+      "Volt Berry 250ml",
+      "Volt Citrus 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.07301857673962031,
+     "dup": {
+      "brand": 3,
+      "flavor": 0
+     }
+    },
+    "chosun_topk_own": {
+     "products": [
+      "Volt Berry 250ml",
+      "Surge Berry 250ml",
+      "Surge Berry 500ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.12093437581374444,
+     "dup": {
+      "brand": 1,
+      "flavor": 3
+     }
+    },
+    "chosun_topk_point": {
+     "products": [
+      "Surge Berry 250ml",
+      "Surge Mango 250ml",
+      "Volt Berry 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.12093437581374444,
+     "dup": {
+      "brand": 1,
+      "flavor": 1
+     }
+    },
+    "hb_joint": {
+     "products": [
+      "Volt Original 500ml",
+      "Volt Berry 250ml",
+      "Volt Citrus 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.07301857673962031,
+     "dup": {
+      "brand": 3,
+      "flavor": 0
+     }
+    },
+    "hb_topk_point": {
+     "products": [
+      "Surge Berry 250ml",
+      "Surge Mango 250ml",
+      "Volt Berry 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.12093437581374444,
+     "dup": {
+      "brand": 1,
+      "flavor": 1
+     }
+    }
+   }
+  },
+  {
+   "control": "Volt Original 250ml",
+   "delta": 0.0,
+   "k": 4,
+   "in_reach": 3,
+   "n_true_winners": 5,
+   "chance_joint": {
+    "chosun": 1.0,
+    "hb": 1.0
+   },
+   "arms": {
+    "chosun_joint": {
+     "products": [
+      "Volt Original 500ml",
+      "Volt Berry 250ml",
+      "Volt Citrus 250ml",
+      "Surge Berry 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.12093437581374444,
+     "dup": {
+      "brand": 3,
+      "flavor": 1
+     }
+    },
+    "chosun_topk_own": {
+     "products": [
+      "Volt Berry 250ml",
+      "Surge Berry 250ml",
+      "Surge Berry 500ml",
+      "Surge Mango 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.12093437581374444,
+     "dup": {
+      "brand": 3,
+      "flavor": 3
+     }
+    },
+    "chosun_topk_point": {
+     "products": [
+      "Surge Berry 250ml",
+      "Surge Mango 250ml",
+      "Volt Berry 250ml",
+      "Surge Berry 500ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.12093437581374444,
+     "dup": {
+      "brand": 3,
+      "flavor": 3
+     }
+    },
+    "hb_joint": {
+     "products": [
+      "Volt Original 500ml",
+      "Volt Berry 250ml",
+      "Volt Citrus 250ml",
+      "Surge Berry 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.12093437581374444,
+     "dup": {
+      "brand": 3,
+      "flavor": 1
+     }
+    },
+    "hb_topk_point": {
+     "products": [
+      "Surge Berry 250ml",
+      "Surge Mango 250ml",
+      "Volt Berry 250ml",
+      "Surge Berry 500ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.12093437581374444,
+     "dup": {
+      "brand": 3,
+      "flavor": 3
+     }
+    }
+   }
+  },
+  {
+   "control": "Volt Original 250ml",
+   "delta": 0.0,
+   "k": 5,
+   "in_reach": 3,
+   "n_true_winners": 5,
+   "chance_joint": {
+    "chosun": 1.0,
+    "hb": 1.0
+   },
+   "arms": {
+    "chosun_joint": {
+     "products": [
+      "Volt Original 500ml",
+      "Volt Berry 250ml",
+      "Volt Citrus 250ml",
+      "Surge Berry 250ml",
+      "Surge Berry 500ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.12093437581374444,
+     "dup": {
+      "brand": 4,
+      "flavor": 3
+     }
+    },
+    "chosun_topk_own": {
+     "products": [
+      "Volt Berry 250ml",
+      "Surge Berry 250ml",
+      "Surge Berry 500ml",
+      "Surge Mango 250ml",
+      "Apex Original 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.12093437581374444,
+     "dup": {
+      "brand": 3,
+      "flavor": 3
+     }
+    },
+    "chosun_topk_point": {
+     "products": [
+      "Surge Berry 250ml",
+      "Surge Mango 250ml",
+      "Volt Berry 250ml",
+      "Surge Berry 500ml",
+      "Apex Original 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.12093437581374444,
+     "dup": {
+      "brand": 3,
+      "flavor": 3
+     }
+    },
+    "hb_joint": {
+     "products": [
+      "Volt Original 500ml",
+      "Volt Berry 250ml",
+      "Volt Citrus 250ml",
+      "Surge Berry 250ml",
+      "Surge Berry 500ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.12093437581374444,
+     "dup": {
+      "brand": 4,
+      "flavor": 3
+     }
+    },
+    "hb_topk_point": {
+     "products": [
+      "Surge Berry 250ml",
+      "Surge Mango 250ml",
+      "Volt Berry 250ml",
+      "Surge Berry 500ml",
+      "Apex Original 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.12093437581374444,
+     "dup": {
+      "brand": 3,
+      "flavor": 3
+     }
+    }
+   }
+  },
+  {
+   "control": "Volt Original 250ml",
+   "delta": 0.01,
+   "k": 3,
+   "in_reach": 3,
+   "n_true_winners": 5,
+   "chance_joint": {
+    "chosun": 1.0,
+    "hb": 1.0
+   },
+   "arms": {
+    "chosun_joint": {
+     "products": [
+      "Volt Original 500ml",
+      "Volt Berry 250ml",
+      "Volt Citrus 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.07301857673962031,
+     "dup": {
+      "brand": 3,
+      "flavor": 0
+     }
+    },
+    "chosun_topk_own": {
+     "products": [
+      "Volt Berry 250ml",
+      "Surge Berry 250ml",
+      "Surge Berry 500ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.12093437581374444,
+     "dup": {
+      "brand": 1,
+      "flavor": 3
+     }
+    },
+    "chosun_topk_point": {
+     "products": [
+      "Surge Berry 250ml",
+      "Surge Mango 250ml",
+      "Volt Berry 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.12093437581374444,
+     "dup": {
+      "brand": 1,
+      "flavor": 1
+     }
+    },
+    "hb_joint": {
+     "products": [
+      "Volt Original 500ml",
+      "Volt Berry 250ml",
+      "Volt Citrus 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.07301857673962031,
+     "dup": {
+      "brand": 3,
+      "flavor": 0
+     }
+    },
+    "hb_topk_point": {
+     "products": [
+      "Surge Berry 250ml",
+      "Surge Mango 250ml",
+      "Volt Berry 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.12093437581374444,
+     "dup": {
+      "brand": 1,
+      "flavor": 1
+     }
+    }
+   }
+  },
+  {
+   "control": "Volt Original 250ml",
+   "delta": 0.01,
+   "k": 4,
+   "in_reach": 3,
+   "n_true_winners": 5,
+   "chance_joint": {
+    "chosun": 1.0,
+    "hb": 1.0
+   },
+   "arms": {
+    "chosun_joint": {
+     "products": [
+      "Volt Original 500ml",
+      "Volt Berry 250ml",
+      "Volt Citrus 250ml",
+      "Surge Berry 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.12093437581374444,
+     "dup": {
+      "brand": 3,
+      "flavor": 1
+     }
+    },
+    "chosun_topk_own": {
+     "products": [
+      "Volt Berry 250ml",
+      "Surge Berry 250ml",
+      "Surge Berry 500ml",
+      "Surge Mango 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.12093437581374444,
+     "dup": {
+      "brand": 3,
+      "flavor": 3
+     }
+    },
+    "chosun_topk_point": {
+     "products": [
+      "Surge Berry 250ml",
+      "Surge Mango 250ml",
+      "Volt Berry 250ml",
+      "Surge Berry 500ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.12093437581374444,
+     "dup": {
+      "brand": 3,
+      "flavor": 3
+     }
+    },
+    "hb_joint": {
+     "products": [
+      "Volt Original 500ml",
+      "Volt Berry 250ml",
+      "Volt Citrus 250ml",
+      "Surge Berry 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.12093437581374444,
+     "dup": {
+      "brand": 3,
+      "flavor": 1
+     }
+    },
+    "hb_topk_point": {
+     "products": [
+      "Surge Berry 250ml",
+      "Surge Mango 250ml",
+      "Volt Berry 250ml",
+      "Surge Berry 500ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.12093437581374444,
+     "dup": {
+      "brand": 3,
+      "flavor": 3
+     }
+    }
+   }
+  },
+  {
+   "control": "Volt Original 250ml",
+   "delta": 0.01,
+   "k": 5,
+   "in_reach": 3,
+   "n_true_winners": 5,
+   "chance_joint": {
+    "chosun": 1.0,
+    "hb": 1.0
+   },
+   "arms": {
+    "chosun_joint": {
+     "products": [
+      "Volt Original 500ml",
+      "Volt Berry 250ml",
+      "Volt Citrus 250ml",
+      "Surge Berry 250ml",
+      "Surge Berry 500ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.12093437581374444,
+     "dup": {
+      "brand": 4,
+      "flavor": 3
+     }
+    },
+    "chosun_topk_own": {
+     "products": [
+      "Volt Berry 250ml",
+      "Surge Berry 250ml",
+      "Surge Berry 500ml",
+      "Surge Mango 250ml",
+      "Apex Original 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.12093437581374444,
+     "dup": {
+      "brand": 3,
+      "flavor": 3
+     }
+    },
+    "chosun_topk_point": {
+     "products": [
+      "Surge Berry 250ml",
+      "Surge Mango 250ml",
+      "Volt Berry 250ml",
+      "Surge Berry 500ml",
+      "Apex Original 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.12093437581374444,
+     "dup": {
+      "brand": 3,
+      "flavor": 3
+     }
+    },
+    "hb_joint": {
+     "products": [
+      "Volt Original 500ml",
+      "Volt Berry 250ml",
+      "Volt Citrus 250ml",
+      "Surge Berry 250ml",
+      "Surge Berry 500ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.12093437581374444,
+     "dup": {
+      "brand": 4,
+      "flavor": 3
+     }
+    },
+    "hb_topk_point": {
+     "products": [
+      "Surge Berry 250ml",
+      "Surge Mango 250ml",
+      "Volt Berry 250ml",
+      "Surge Berry 500ml",
+      "Apex Original 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.12093437581374444,
+     "dup": {
+      "brand": 3,
+      "flavor": 3
+     }
+    }
+   }
+  },
+  {
+   "control": "Bolt Berry 250ml",
+   "delta": 0.0,
+   "k": 3,
+   "in_reach": 3,
+   "n_true_winners": 6,
+   "chance_joint": {
+    "chosun": 1.0,
+    "hb": 1.0
+   },
+   "arms": {
+    "chosun_joint": {
+     "products": [
+      "Volt Original 250ml",
+      "Volt Original 500ml",
+      "Volt Berry 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.07704476323888954,
+     "dup": {
+      "brand": 3,
+      "flavor": 1
+     }
+    },
+    "chosun_topk_own": {
+     "products": [
+      "Volt Berry 250ml",
+      "Surge Berry 250ml",
+      "Surge Berry 500ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.12496056231301367,
+     "dup": {
+      "brand": 1,
+      "flavor": 3
+     }
+    },
+    "chosun_topk_point": {
+     "products": [
+      "Surge Berry 250ml",
+      "Surge Mango 250ml",
+      "Volt Berry 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.12496056231301367,
+     "dup": {
+      "brand": 1,
+      "flavor": 1
+     }
+    },
+    "hb_joint": {
+     "products": [
+      "Volt Original 250ml",
+      "Volt Original 500ml",
+      "Volt Berry 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.07704476323888954,
+     "dup": {
+      "brand": 3,
+      "flavor": 1
+     }
+    },
+    "hb_topk_point": {
+     "products": [
+      "Surge Berry 250ml",
+      "Surge Mango 250ml",
+      "Volt Berry 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.12496056231301367,
+     "dup": {
+      "brand": 1,
+      "flavor": 1
+     }
+    }
+   }
+  },
+  {
+   "control": "Bolt Berry 250ml",
+   "delta": 0.0,
+   "k": 4,
+   "in_reach": 3,
+   "n_true_winners": 6,
+   "chance_joint": {
+    "chosun": 1.0,
+    "hb": 1.0
+   },
+   "arms": {
+    "chosun_joint": {
+     "products": [
+      "Volt Original 250ml",
+      "Volt Original 500ml",
+      "Volt Berry 250ml",
+      "Volt Citrus 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.07704476323888954,
+     "dup": {
+      "brand": 6,
+      "flavor": 1
+     }
+    },
+    "chosun_topk_own": {
+     "products": [
+      "Volt Berry 250ml",
+      "Surge Berry 250ml",
+      "Surge Berry 500ml",
+      "Surge Mango 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.12496056231301367,
+     "dup": {
+      "brand": 3,
+      "flavor": 3
+     }
+    },
+    "chosun_topk_point": {
+     "products": [
+      "Surge Berry 250ml",
+      "Surge Mango 250ml",
+      "Volt Berry 250ml",
+      "Surge Berry 500ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.12496056231301367,
+     "dup": {
+      "brand": 3,
+      "flavor": 3
+     }
+    },
+    "hb_joint": {
+     "products": [
+      "Volt Original 250ml",
+      "Volt Original 500ml",
+      "Volt Berry 250ml",
+      "Volt Citrus 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.07704476323888954,
+     "dup": {
+      "brand": 6,
+      "flavor": 1
+     }
+    },
+    "hb_topk_point": {
+     "products": [
+      "Surge Berry 250ml",
+      "Surge Mango 250ml",
+      "Volt Berry 250ml",
+      "Surge Berry 500ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.12496056231301367,
+     "dup": {
+      "brand": 3,
+      "flavor": 3
+     }
+    }
+   }
+  },
+  {
+   "control": "Bolt Berry 250ml",
+   "delta": 0.0,
+   "k": 5,
+   "in_reach": 3,
+   "n_true_winners": 6,
+   "chance_joint": {
+    "chosun": 1.0,
+    "hb": 1.0
+   },
+   "arms": {
+    "chosun_joint": {
+     "products": [
+      "Volt Original 250ml",
+      "Volt Original 500ml",
+      "Volt Berry 250ml",
+      "Volt Citrus 250ml",
+      "Surge Berry 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.12496056231301367,
+     "dup": {
+      "brand": 6,
+      "flavor": 2
+     }
+    },
+    "chosun_topk_own": {
+     "products": [
+      "Volt Berry 250ml",
+      "Surge Berry 250ml",
+      "Surge Berry 500ml",
+      "Surge Mango 250ml",
+      "Apex Original 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.12496056231301367,
+     "dup": {
+      "brand": 3,
+      "flavor": 3
+     }
+    },
+    "chosun_topk_point": {
+     "products": [
+      "Surge Berry 250ml",
+      "Surge Mango 250ml",
+      "Volt Berry 250ml",
+      "Surge Berry 500ml",
+      "Apex Original 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.12496056231301367,
+     "dup": {
+      "brand": 3,
+      "flavor": 3
+     }
+    },
+    "hb_joint": {
+     "products": [
+      "Volt Original 250ml",
+      "Volt Original 500ml",
+      "Volt Berry 250ml",
+      "Volt Citrus 250ml",
+      "Surge Berry 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.12496056231301367,
+     "dup": {
+      "brand": 6,
+      "flavor": 2
+     }
+    },
+    "hb_topk_point": {
+     "products": [
+      "Surge Berry 250ml",
+      "Surge Mango 250ml",
+      "Volt Berry 250ml",
+      "Surge Berry 500ml",
+      "Apex Original 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.12496056231301367,
+     "dup": {
+      "brand": 3,
+      "flavor": 3
+     }
+    }
+   }
+  },
+  {
+   "control": "Bolt Berry 250ml",
+   "delta": 0.01,
+   "k": 3,
+   "in_reach": 4,
+   "n_true_winners": 5,
+   "chance_joint": {
+    "chosun": 1.0,
+    "hb": 1.0
+   },
+   "arms": {
+    "chosun_joint": {
+     "products": [
+      "Volt Original 250ml",
+      "Volt Original 500ml",
+      "Volt Berry 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.07704476323888954,
+     "dup": {
+      "brand": 3,
+      "flavor": 1
+     }
+    },
+    "chosun_topk_own": {
+     "products": [
+      "Volt Berry 250ml",
+      "Surge Berry 250ml",
+      "Surge Berry 500ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.12496056231301367,
+     "dup": {
+      "brand": 1,
+      "flavor": 3
+     }
+    },
+    "chosun_topk_point": {
+     "products": [
+      "Surge Berry 250ml",
+      "Surge Mango 250ml",
+      "Volt Berry 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.12496056231301367,
+     "dup": {
+      "brand": 1,
+      "flavor": 1
+     }
+    },
+    "hb_joint": {
+     "products": [
+      "Volt Original 250ml",
+      "Volt Original 500ml",
+      "Volt Berry 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.07704476323888954,
+     "dup": {
+      "brand": 3,
+      "flavor": 1
+     }
+    },
+    "hb_topk_point": {
+     "products": [
+      "Surge Berry 250ml",
+      "Surge Mango 250ml",
+      "Volt Berry 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.12496056231301367,
+     "dup": {
+      "brand": 1,
+      "flavor": 1
+     }
+    }
+   }
+  },
+  {
+   "control": "Bolt Berry 250ml",
+   "delta": 0.01,
+   "k": 4,
+   "in_reach": 4,
+   "n_true_winners": 5,
+   "chance_joint": {
+    "chosun": 1.0,
+    "hb": 1.0
+   },
+   "arms": {
+    "chosun_joint": {
+     "products": [
+      "Volt Original 250ml",
+      "Volt Original 500ml",
+      "Volt Berry 250ml",
+      "Volt Citrus 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.07704476323888954,
+     "dup": {
+      "brand": 6,
+      "flavor": 1
+     }
+    },
+    "chosun_topk_own": {
+     "products": [
+      "Volt Berry 250ml",
+      "Surge Berry 250ml",
+      "Surge Berry 500ml",
+      "Surge Mango 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.12496056231301367,
+     "dup": {
+      "brand": 3,
+      "flavor": 3
+     }
+    },
+    "chosun_topk_point": {
+     "products": [
+      "Surge Berry 250ml",
+      "Surge Mango 250ml",
+      "Volt Berry 250ml",
+      "Surge Berry 500ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.12496056231301367,
+     "dup": {
+      "brand": 3,
+      "flavor": 3
+     }
+    },
+    "hb_joint": {
+     "products": [
+      "Volt Original 250ml",
+      "Volt Original 500ml",
+      "Volt Berry 250ml",
+      "Volt Citrus 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.07704476323888954,
+     "dup": {
+      "brand": 6,
+      "flavor": 1
+     }
+    },
+    "hb_topk_point": {
+     "products": [
+      "Surge Berry 250ml",
+      "Surge Mango 250ml",
+      "Volt Berry 250ml",
+      "Surge Berry 500ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.12496056231301367,
+     "dup": {
+      "brand": 3,
+      "flavor": 3
+     }
+    }
+   }
+  },
+  {
+   "control": "Bolt Berry 250ml",
+   "delta": 0.01,
+   "k": 5,
+   "in_reach": 4,
+   "n_true_winners": 5,
+   "chance_joint": {
+    "chosun": 1.0,
+    "hb": 1.0
+   },
+   "arms": {
+    "chosun_joint": {
+     "products": [
+      "Volt Original 250ml",
+      "Volt Original 500ml",
+      "Volt Berry 250ml",
+      "Volt Citrus 250ml",
+      "Surge Berry 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.12496056231301367,
+     "dup": {
+      "brand": 6,
+      "flavor": 2
+     }
+    },
+    "chosun_topk_own": {
+     "products": [
+      "Volt Berry 250ml",
+      "Surge Berry 250ml",
+      "Surge Berry 500ml",
+      "Surge Mango 250ml",
+      "Apex Original 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.12496056231301367,
+     "dup": {
+      "brand": 3,
+      "flavor": 3
+     }
+    },
+    "chosun_topk_point": {
+     "products": [
+      "Surge Berry 250ml",
+      "Surge Mango 250ml",
+      "Volt Berry 250ml",
+      "Surge Berry 500ml",
+      "Apex Original 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.12496056231301367,
+     "dup": {
+      "brand": 3,
+      "flavor": 3
+     }
+    },
+    "hb_joint": {
+     "products": [
+      "Volt Original 250ml",
+      "Volt Original 500ml",
+      "Volt Berry 250ml",
+      "Volt Citrus 250ml",
+      "Surge Berry 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.12496056231301367,
+     "dup": {
+      "brand": 6,
+      "flavor": 2
+     }
+    },
+    "hb_topk_point": {
+     "products": [
+      "Surge Berry 250ml",
+      "Surge Mango 250ml",
+      "Volt Berry 250ml",
+      "Surge Berry 500ml",
+      "Apex Original 250ml"
+     ],
+     "p_any_model": 1.0,
+     "holds_true_winner": true,
+     "best_true_lift": 0.12496056231301367,
+     "dup": {
+      "brand": 3,
+      "flavor": 3
+     }
+    }
+   }
+  }
+ ],
+ "seconds": 5.980263710021973
+}

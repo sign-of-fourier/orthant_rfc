@@ -1,0 +1,452 @@
+[
+ {
+  "control": "Surge Berry 250ml",
+  "rank": 0,
+  "delta": 0.0,
+  "k": 2,
+  "in_reach": 0,
+  "true_winners": 0,
+  "joint": [
+   "Volt Original 250ml",
+   "Volt Original 500ml"
+  ],
+  "joint_p": 0.0,
+  "topk": [
+   "Volt Original 250ml",
+   "Volt Original 500ml"
+  ],
+  "topk_p": 0.0,
+  "joint_holds": false,
+  "topk_holds": false,
+  "own": []
+ },
+ {
+  "control": "Surge Berry 250ml",
+  "rank": 0,
+  "delta": 0.0,
+  "k": 3,
+  "in_reach": 0,
+  "true_winners": 0,
+  "joint": [
+   "Volt Original 250ml",
+   "Volt Original 500ml",
+   "Volt Berry 250ml"
+  ],
+  "joint_p": 0.0,
+  "topk": [
+   "Volt Original 250ml",
+   "Volt Original 500ml",
+   "Volt Berry 250ml"
+  ],
+  "topk_p": 0.0,
+  "joint_holds": false,
+  "topk_holds": false,
+  "own": []
+ },
+ {
+  "control": "Surge Berry 250ml",
+  "rank": 0,
+  "delta": 0.0,
+  "k": 4,
+  "in_reach": 0,
+  "true_winners": 0,
+  "joint": [
+   "Volt Original 250ml",
+   "Volt Original 500ml",
+   "Volt Berry 250ml",
+   "Volt Citrus 250ml"
+  ],
+  "joint_p": 0.0,
+  "topk": [
+   "Volt Original 250ml",
+   "Volt Original 500ml",
+   "Volt Berry 250ml",
+   "Volt Citrus 250ml"
+  ],
+  "topk_p": 0.0,
+  "joint_holds": false,
+  "topk_holds": false,
+  "own": []
+ },
+ {
+  "control": "Surge Berry 250ml",
+  "rank": 0,
+  "delta": 0.005,
+  "k": 2,
+  "in_reach": 0,
+  "true_winners": 0,
+  "joint": [
+   "Volt Original 250ml",
+   "Volt Original 500ml"
+  ],
+  "joint_p": 0.0,
+  "topk": [
+   "Volt Original 250ml",
+   "Volt Original 500ml"
+  ],
+  "topk_p": 0.0,
+  "joint_holds": false,
+  "topk_holds": false,
+  "own": []
+ },
+ {
+  "control": "Surge Berry 250ml",
+  "rank": 0,
+  "delta": 0.005,
+  "k": 3,
+  "in_reach": 0,
+  "true_winners": 0,
+  "joint": [
+   "Volt Original 250ml",
+   "Volt Original 500ml",
+   "Volt Berry 250ml"
+  ],
+  "joint_p": 0.0,
+  "topk": [
+   "Volt Original 250ml",
+   "Volt Original 500ml",
+   "Volt Berry 250ml"
+  ],
+  "topk_p": 0.0,
+  "joint_holds": false,
+  "topk_holds": false,
+  "own": []
+ },
+ {
+  "control": "Surge Berry 250ml",
+  "rank": 0,
+  "delta": 0.005,
+  "k": 4,
+  "in_reach": 0,
+  "true_winners": 0,
+  "joint": [
+   "Volt Original 250ml",
+   "Volt Original 500ml",
+   "Volt Berry 250ml",
+   "Volt Citrus 250ml"
+  ],
+  "joint_p": 0.0,
+  "topk": [
+   "Volt Original 250ml",
+   "Volt Original 500ml",
+   "Volt Berry 250ml",
+   "Volt Citrus 250ml"
+  ],
+  "topk_p": 0.0,
+  "joint_holds": false,
+  "topk_holds": false,
+  "own": []
+ },
+ {
+  "control": "Surge Mango 250ml",
+  "rank": 1,
+  "delta": 0.0,
+  "k": 2,
+  "in_reach": 1,
+  "true_winners": 1,
+  "joint": [
+   "Volt Original 250ml",
+   "Surge Berry 250ml"
+  ],
+  "joint_p": 1.0,
+  "topk": [
+   "Surge Berry 250ml",
+   "Volt Berry 250ml"
+  ],
+  "topk_p": 1.0,
+  "joint_holds": true,
+  "topk_holds": true,
+  "own": [
+   1.0,
+   0.09
+  ]
+ },
+ {
+  "control": "Surge Mango 250ml",
+  "rank": 1,
+  "delta": 0.0,
+  "k": 3,
+  "in_reach": 1,
+  "true_winners": 1,
+  "joint": [
+   "Volt Original 250ml",
+   "Volt Original 500ml",
+   "Surge Berry 250ml"
+  ],
+  "joint_p": 1.0,
+  "topk": [
+   "Surge Berry 250ml",
+   "Volt Berry 250ml",
+   "Volt Original 250ml"
+  ],
+  "topk_p": 1.0,
+  "joint_holds": true,
+  "topk_holds": true,
+  "own": [
+   1.0,
+   0.09
+  ]
+ },
+ {
+  "control": "Surge Mango 250ml",
+  "rank": 1,
+  "delta": 0.0,
+  "k": 4,
+  "in_reach": 1,
+  "true_winners": 1,
+  "joint": [
+   "Volt Original 250ml",
+   "Volt Original 500ml",
+   "Volt Berry 250ml",
+   "Surge Berry 250ml"
+  ],
+  "joint_p": 1.0,
+  "topk": [
+   "Surge Berry 250ml",
+   "Volt Berry 250ml",
+   "Volt Original 250ml",
+   "Volt Original 500ml"
+  ],
+  "topk_p": 1.0,
+  "joint_holds": true,
+  "topk_holds": true,
+  "own": [
+   1.0,
+   0.09
+  ]
+ },
+ {
+  "control": "Surge Mango 250ml",
+  "rank": 1,
+  "delta": 0.005,
+  "k": 2,
+  "in_reach": 0,
+  "true_winners": 1,
+  "joint": [
+   "Volt Original 250ml",
+   "Surge Berry 250ml"
+  ],
+  "joint_p": 1.0,
+  "topk": [
+   "Surge Berry 250ml",
+   "Volt Berry 250ml"
+  ],
+  "topk_p": 1.0,
+  "joint_holds": true,
+  "topk_holds": true,
+  "own": [
+   1.0,
+   0.015
+  ]
+ },
+ {
+  "control": "Surge Mango 250ml",
+  "rank": 1,
+  "delta": 0.005,
+  "k": 3,
+  "in_reach": 0,
+  "true_winners": 1,
+  "joint": [
+   "Volt Original 250ml",
+   "Volt Original 500ml",
+   "Surge Berry 250ml"
+  ],
+  "joint_p": 1.0,
+  "topk": [
+   "Surge Berry 250ml",
+   "Volt Berry 250ml",
+   "Volt Original 250ml"
+  ],
+  "topk_p": 1.0,
+  "joint_holds": true,
+  "topk_holds": true,
+  "own": [
+   1.0,
+   0.015
+  ]
+ },
+ {
+  "control": "Surge Mango 250ml",
+  "rank": 1,
+  "delta": 0.005,
+  "k": 4,
+  "in_reach": 0,
+  "true_winners": 1,
+  "joint": [
+   "Volt Original 250ml",
+   "Volt Original 500ml",
+   "Volt Berry 250ml",
+   "Surge Berry 250ml"
+  ],
+  "joint_p": 1.0,
+  "topk": [
+   "Surge Berry 250ml",
+   "Volt Berry 250ml",
+   "Volt Original 250ml",
+   "Volt Original 500ml"
+  ],
+  "topk_p": 1.0,
+  "joint_holds": true,
+  "topk_holds": true,
+  "own": [
+   1.0,
+   0.015
+  ]
+ },
+ {
+  "control": "Volt Berry 250ml",
+  "rank": 2,
+  "delta": 0.0,
+  "k": 2,
+  "in_reach": 1,
+  "true_winners": 2,
+  "joint": [
+   "Volt Original 250ml",
+   "Surge Berry 250ml"
+  ],
+  "joint_p": 1.0,
+  "topk": [
+   "Surge Berry 250ml",
+   "Surge Mango 250ml"
+  ],
+  "topk_p": 1.0,
+  "joint_holds": true,
+  "topk_holds": true,
+  "own": [
+   1.0,
+   0.91
+  ]
+ },
+ {
+  "control": "Volt Berry 250ml",
+  "rank": 2,
+  "delta": 0.0,
+  "k": 3,
+  "in_reach": 1,
+  "true_winners": 2,
+  "joint": [
+   "Volt Original 250ml",
+   "Volt Original 500ml",
+   "Surge Berry 250ml"
+  ],
+  "joint_p": 1.0,
+  "topk": [
+   "Surge Berry 250ml",
+   "Surge Mango 250ml",
+   "Volt Original 250ml"
+  ],
+  "topk_p": 1.0,
+  "joint_holds": true,
+  "topk_holds": true,
+  "own": [
+   1.0,
+   0.91
+  ]
+ },
+ {
+  "control": "Volt Berry 250ml",
+  "rank": 2,
+  "delta": 0.0,
+  "k": 4,
+  "in_reach": 1,
+  "true_winners": 2,
+  "joint": [
+   "Volt Original 250ml",
+   "Volt Original 500ml",
+   "Volt Citrus 250ml",
+   "Surge Berry 250ml"
+  ],
+  "joint_p": 1.0,
+  "topk": [
+   "Surge Berry 250ml",
+   "Surge Mango 250ml",
+   "Volt Original 250ml",
+   "Volt Original 500ml"
+  ],
+  "topk_p": 1.0,
+  "joint_holds": true,
+  "topk_holds": true,
+  "own": [
+   1.0,
+   0.91
+  ]
+ },
+ {
+  "control": "Volt Berry 250ml",
+  "rank": 2,
+  "delta": 0.005,
+  "k": 2,
+  "in_reach": 1,
+  "true_winners": 2,
+  "joint": [
+   "Volt Original 250ml",
+   "Surge Berry 250ml"
+  ],
+  "joint_p": 1.0,
+  "topk": [
+   "Surge Berry 250ml",
+   "Surge Mango 250ml"
+  ],
+  "topk_p": 1.0,
+  "joint_holds": true,
+  "topk_holds": true,
+  "own": [
+   1.0,
+   0.845
+  ]
+ },
+ {
+  "control": "Volt Berry 250ml",
+  "rank": 2,
+  "delta": 0.005,
+  "k": 3,
+  "in_reach": 1,
+  "true_winners": 2,
+  "joint": [
+   "Volt Original 250ml",
+   "Volt Original 500ml",
+   "Surge Berry 250ml"
+  ],
+  "joint_p": 1.0,
+  "topk": [
+   "Surge Berry 250ml",
+   "Surge Mango 250ml",
+   "Volt Original 250ml"
+  ],
+  "topk_p": 1.0,
+  "joint_holds": true,
+  "topk_holds": true,
+  "own": [
+   1.0,
+   0.845
+  ]
+ },
+ {
+  "control": "Volt Berry 250ml",
+  "rank": 2,
+  "delta": 0.005,
+  "k": 4,
+  "in_reach": 1,
+  "true_winners": 2,
+  "joint": [
+   "Volt Original 250ml",
+   "Volt Original 500ml",
+   "Volt Citrus 250ml",
+   "Surge Berry 250ml"
+  ],
+  "joint_p": 1.0,
+  "topk": [
+   "Surge Berry 250ml",
+   "Surge Mango 250ml",
+   "Volt Original 250ml",
+   "Volt Original 500ml"
+  ],
+  "topk_p": 1.0,
+  "joint_holds": true,
+  "topk_holds": true,
+  "own": [
+   1.0,
+   0.845
+  ]
+ }
+]

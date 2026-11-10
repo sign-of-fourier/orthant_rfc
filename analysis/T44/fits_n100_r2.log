@@ -1,0 +1,3 @@
+logit: LL -1873.9 (0.03s)
+MNP: LL -1818.0, 272 iterations, 3 order rounds, CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL (331s)
+HB logit: acceptance 0.25 (19s)

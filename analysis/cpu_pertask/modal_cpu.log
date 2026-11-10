@@ -1,0 +1,188 @@
+✓ Initialized. View run at 
+https://modal.com/apps/info-29741/main/ap-nvp19K7Ca7sGoyCUCfLZX7
+✓ Created objects.
+├── 🔨 Created mount 
+│   /home/ubuntu/projects/orthant_rfc/analysis/cpu_pertask/modal_cpu.py
+├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/cpu_pertask
+├── 🔨 Created mount PythonPackage:conjoint
+├── 🔨 Created function cpu2.
+└── 🔨 Created function cpu8.
+N=1000: one eval 2.60 s
+N=1000: one eval 4.55 s
+  eval 20 ll -18673.63 54s
+  eval 20 ll -18673.63 61s
+{
+ "shelf_mae_pts": {
+  "gpu": 0.12707761382897534,
+  "cpu": 0.09682052827402435,
+  "cpu_vs_gpu": 0.05991691998218654
+ },
+ "diversion_tv_pts": {
+  "gpu": 4.474185738801789,
+  "cpu": 2.907027838902907,
+  "cpu_vs_gpu": 3.0352594374096826
+ },
+ "launch_from_volt_berry_250_gpu": {
+  "est": 0.18858243318487228,
+  "lo": 0.15495441621512035,
+  "hi": 0.2233019832196685
+ },
+ "launch_from_volt_berry_250_truth": 0.20914542232154698,
+ "launch_from_volt_berry_250_cpu": {
+  "est": 0.20356215622294138,
+  "lo": 0.10816931751671388,
+  "hi": 0.3250730919896735
+ },
+ "fit": {
+  "N": 1000,
+  "eval_s": 4.552073955535889,
+  "fit_s": 61.0493438243866,
+  "se_s": 118.601247549057,
+  "n_iter": 16,
+  "n_eval": 20
+ }
+}
+{'name': 'brand=Surge', 'cpu': np.float64(0.328), 'gpu': np.float64(0.326), 'cpu_se': np.float64(0.089), 'gpu_se': np.float64(0.033)}
+{'name': 'brand=Apex', 'cpu': np.float64(0.142), 'gpu': np.float64(0.142), 'cpu_se': np.float64(0.093), 'gpu_se': np.float64(0.035)}
+{'name': 'brand=Nova', 'cpu': np.float64(-0.168), 'gpu': np.float64(-0.183), 'cpu_se': np.float64(0.08), 'gpu_se': np.float64(0.038)}
+{'name': 'brand=Bolt', 'cpu': np.float64(-0.342), 'gpu': np.float64(-0.368), 'cpu_se': np.float64(0.079), 'gpu_se': np.float64(0.039)}
+{'name': 'flavor=Berry', 'cpu': np.float64(0.396), 'gpu': np.float64(0.417), 'cpu_se': np.float64(0.062), 'gpu_se': np.float64(0.033)}
+{'name': 'flavor=Citrus', 'cpu': np.float64(-0.146), 'gpu': np.float64(-0.113), 'cpu_se': np.float64(0.122), 'gpu_se': np.float64(0.036)}
+{'name': 'flavor=Mango', 'cpu': np.float64(0.197), 'gpu': np.float64(0.195), 'cpu_se': np.float64(0.043), 'gpu_se': np.float64(0.034)}
+{'name': 'pack=500ml can', 'cpu': np.float64(0.304), 'gpu': np.float64(0.307), 'cpu_se': np.float64(0.031), 'gpu_se': np.float64(0.022)}
+{'name': 'price', 'cpu': np.float64(-1.452), 'gpu': np.float64(-1.451), 'cpu_se': np.float64(0.113), 'gpu_se': np.float64(0.033)}
+{'name': 'none', 'cpu': np.float64(0.262), 'gpu': np.float64(0.117), 'cpu_se': np.float64(0.483), 'gpu_se': np.float64(0.072)}
+{'name': 'logsd[brand=Surge]', 'cpu': np.float64(-0.597), 'gpu': np.float64(-0.645), 'cpu_se': np.float64(0.673), 'gpu_se': np.float64(0.067)}
+{'name': 'logsd[brand=Apex]', 'cpu': np.float64(-0.666), 'gpu': np.float64(-0.733), 'cpu_se': np.float64(0.62), 'gpu_se': np.float64(0.085)}
+{'name': 'logsd[brand=Nova]', 'cpu': np.float64(-0.751), 'gpu': np.float64(-0.671), 'cpu_se': np.float64(0.464), 'gpu_se': np.float64(0.08)}
+{'name': 'logsd[brand=Bolt]', 'cpu': np.float64(-0.828), 'gpu': np.float64(-0.684), 'cpu_se': np.float64(0.461), 'gpu_se': np.float64(0.09)}
+{'name': 'logsd[flavor=Berry]', 'cpu': np.float64(-0.464), 'gpu': np.float64(-0.636), 'cpu_se': np.float64(0.375), 'gpu_se': np.float64(0.068)}
+{'name': 'logsd[flavor=Citrus]', 'cpu': np.float64(-0.53), 'gpu': np.float64(-0.771), 'cpu_se': np.float64(0.608), 'gpu_se': np.float64(0.099)}
+{'name': 'logsd[flavor=Mango]', 'cpu': np.float64(-0.686), 'gpu': np.float64(-0.675), 'cpu_se': np.float64(0.252), 'gpu_se': np.float64(0.079)}
+{'name': 'logsd[pack=500ml can]', 'cpu': np.float64(-0.902), 'gpu': np.float64(-1.268), 'cpu_se': np.float64(0.677), 'gpu_se': np.float64(0.129)}
+{'name': 'logsd[price]', 'cpu': np.float64(-1.166), 'gpu': np.float64(-1.159), 'cpu_se': np.float64(0.224), 'gpu_se': np.float64(0.105)}
+{'name': 'logsd[none]', 'cpu': np.float64(-0.626), 'gpu': np.float64(-0.201), 'cpu_se': np.float64(2.263), 'gpu_se': np.float64(0.076)}
+{'name': 'u[brand]', 'cpu': np.float64(0.024), 'gpu': np.float64(-0.219), 'cpu_se': np.float64(0.623), 'gpu_se': np.float64(0.266)}
+{'name': 'u[flavor]', 'cpu': np.float64(0.42), 'gpu': np.float64(0.274), 'cpu_se': np.float64(0.338), 'gpu_se': np.float64(0.207)}
+{'name': 'u[pack]', 'cpu': np.float64(-0.335), 'gpu': np.float64(-0.434), 'cpu_se': np.float64(0.501), 'gpu_se': np.float64(0.294)}
+{
+ "shelf_mae_pts": {
+  "gpu": 0.12707761382897534,
+  "cpu": 0.09682052827402435,
+  "cpu_vs_gpu": 0.05991691998218654
+ },
+ "diversion_tv_pts": {
+  "gpu": 4.474185738801789,
+  "cpu": 2.907027838902907,
+  "cpu_vs_gpu": 3.0352594374096826
+ },
+ "launch_from_volt_berry_250_gpu": {
+  "est": 0.18858243318487228,
+  "lo": 0.15495441621512035,
+  "hi": 0.2233019832196685
+ },
+ "launch_from_volt_berry_250_truth": 0.20914542232154698,
+ "launch_from_volt_berry_250_cpu": {
+  "est": 0.20356215622294138,
+  "lo": 0.10816931751671388,
+  "hi": 0.3250730919896735
+ },
+ "fit": {
+  "N": 1000,
+  "eval_s": 2.596062660217285,
+  "fit_s": 54.27717185020447,
+  "se_s": 128.6136040687561,
+  "n_iter": 16,
+  "n_eval": 20
+ }
+}
+{'name': 'brand=Surge', 'cpu': np.float64(0.328), 'gpu': np.float64(0.326), 'cpu_se': np.float64(0.089), 'gpu_se': np.float64(0.033)}
+{'name': 'brand=Apex', 'cpu': np.float64(0.142), 'gpu': np.float64(0.142), 'cpu_se': np.float64(0.093), 'gpu_se': np.float64(0.035)}
+{'name': 'brand=Nova', 'cpu': np.float64(-0.168), 'gpu': np.float64(-0.183), 'cpu_se': np.float64(0.08), 'gpu_se': np.float64(0.038)}
+{'name': 'brand=Bolt', 'cpu': np.float64(-0.342), 'gpu': np.float64(-0.368), 'cpu_se': np.float64(0.079), 'gpu_se': np.float64(0.039)}
+{'name': 'flavor=Berry', 'cpu': np.float64(0.396), 'gpu': np.float64(0.417), 'cpu_se': np.float64(0.062), 'gpu_se': np.float64(0.033)}
+{'name': 'flavor=Citrus', 'cpu': np.float64(-0.146), 'gpu': np.float64(-0.113), 'cpu_se': np.float64(0.122), 'gpu_se': np.float64(0.036)}
+{'name': 'flavor=Mango', 'cpu': np.float64(0.197), 'gpu': np.float64(0.195), 'cpu_se': np.float64(0.043), 'gpu_se': np.float64(0.034)}
+{'name': 'pack=500ml can', 'cpu': np.float64(0.304), 'gpu': np.float64(0.307), 'cpu_se': np.float64(0.031), 'gpu_se': np.float64(0.022)}
+{'name': 'price', 'cpu': np.float64(-1.452), 'gpu': np.float64(-1.451), 'cpu_se': np.float64(0.113), 'gpu_se': np.float64(0.033)}
+{'name': 'none', 'cpu': np.float64(0.262), 'gpu': np.float64(0.117), 'cpu_se': np.float64(0.483), 'gpu_se': np.float64(0.072)}
+{'name': 'logsd[brand=Surge]', 'cpu': np.float64(-0.597), 'gpu': np.float64(-0.645), 'cpu_se': np.float64(0.673), 'gpu_se': np.float64(0.067)}
+{'name': 'logsd[brand=Apex]', 'cpu': np.float64(-0.666), 'gpu': np.float64(-0.733), 'cpu_se': np.float64(0.62), 'gpu_se': np.float64(0.085)}
+{'name': 'logsd[brand=Nova]', 'cpu': np.float64(-0.751), 'gpu': np.float64(-0.671), 'cpu_se': np.float64(0.464), 'gpu_se': np.float64(0.08)}
+{'name': 'logsd[brand=Bolt]', 'cpu': np.float64(-0.828), 'gpu': np.float64(-0.684), 'cpu_se': np.float64(0.461), 'gpu_se': np.float64(0.09)}
+{'name': 'logsd[flavor=Berry]', 'cpu': np.float64(-0.464), 'gpu': np.float64(-0.636), 'cpu_se': np.float64(0.375), 'gpu_se': np.float64(0.068)}
+{'name': 'logsd[flavor=Citrus]', 'cpu': np.float64(-0.53), 'gpu': np.float64(-0.771), 'cpu_se': np.float64(0.608), 'gpu_se': np.float64(0.099)}
+{'name': 'logsd[flavor=Mango]', 'cpu': np.float64(-0.686), 'gpu': np.float64(-0.675), 'cpu_se': np.float64(0.252), 'gpu_se': np.float64(0.079)}
+{'name': 'logsd[pack=500ml can]', 'cpu': np.float64(-0.902), 'gpu': np.float64(-1.268), 'cpu_se': np.float64(0.677), 'gpu_se': np.float64(0.129)}
+{'name': 'logsd[price]', 'cpu': np.float64(-1.166), 'gpu': np.float64(-1.159), 'cpu_se': np.float64(0.224), 'gpu_se': np.float64(0.105)}
+{'name': 'logsd[none]', 'cpu': np.float64(-0.626), 'gpu': np.float64(-0.201), 'cpu_se': np.float64(2.263), 'gpu_se': np.float64(0.076)}
+{'name': 'u[brand]', 'cpu': np.float64(0.024), 'gpu': np.float64(-0.219), 'cpu_se': np.float64(0.623), 'gpu_se': np.float64(0.266)}
+{'name': 'u[flavor]', 'cpu': np.float64(0.42), 'gpu': np.float64(0.274), 'cpu_se': np.float64(0.338), 'gpu_se': np.float64(0.207)}
+{'name': 'u[pack]', 'cpu': np.float64(-0.335), 'gpu': np.float64(-0.434), 'cpu_se': np.float64(0.501), 'gpu_se': np.float64(0.294)}
+2 cores: total 186 s; {'eval_s': 2.596062660217285, 'fit_s': 54.27717185020447, 'se_s': 128.6136040687561, 'n_iter': 16, 'n_eval': 20}
+{
+ "shelf_mae_pts": {
+  "gpu": 0.12707761382897534,
+  "cpu": 0.09682052827402435,
+  "cpu_vs_gpu": 0.05991691998218654
+ },
+ "diversion_tv_pts": {
+  "gpu": 4.474185738801789,
+  "cpu": 2.907027838902907,
+  "cpu_vs_gpu": 3.0352594374096826
+ },
+ "launch_from_volt_berry_250_gpu": {
+  "est": 0.18858243318487228,
+  "lo": 0.15495441621512035,
+  "hi": 0.2233019832196685
+ },
+ "launch_from_volt_berry_250_truth": 0.20914542232154698,
+ "launch_from_volt_berry_250_cpu": {
+  "est": 0.20356215622294138,
+  "lo": 0.10816931751671388,
+  "hi": 0.3250730919896735
+ },
+ "fit": {
+  "N": 1000,
+  "eval_s": 2.596062660217285,
+  "fit_s": 54.27717185020447,
+  "se_s": 128.6136040687561,
+  "n_iter": 16,
+  "n_eval": 20
+ }
+}
+8 cores: total 185 s; {'eval_s': 4.552073955535889, 'fit_s': 61.0493438243866, 'se_s': 118.601247549057, 'n_iter': 16, 'n_eval': 20}
+{
+ "shelf_mae_pts": {
+  "gpu": 0.12707761382897534,
+  "cpu": 0.09682052827402435,
+  "cpu_vs_gpu": 0.05991691998218654
+ },
+ "diversion_tv_pts": {
+  "gpu": 4.474185738801789,
+  "cpu": 2.907027838902907,
+  "cpu_vs_gpu": 3.0352594374096826
+ },
+ "launch_from_volt_berry_250_gpu": {
+  "est": 0.18858243318487228,
+  "lo": 0.15495441621512035,
+  "hi": 0.2233019832196685
+ },
+ "launch_from_volt_berry_250_truth": 0.20914542232154698,
+ "launch_from_volt_berry_250_cpu": {
+  "est": 0.20356215622294138,
+  "lo": 0.10816931751671388,
+  "hi": 0.3250730919896735
+ },
+ "fit": {
+  "N": 1000,
+  "eval_s": 4.552073955535889,
+  "fit_s": 61.0493438243866,
+  "se_s": 118.601247549057,
+  "n_iter": 16,
+  "n_eval": 20
+ }
+}
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/info-29741/main/ap-nvp19K7Ca7sGoyCUCfLZX7
