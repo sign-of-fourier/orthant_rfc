@@ -31,3 +31,52 @@ far off on mixed-sign structure (each outcome pattern flips signs, so most rows 
 dup_corr 0 vs default made no difference here. The user's result (engine better than OVUS at larger d on a 350K
 holdout) is consistent with a near-equicorrelated fitted correlation; it is not reproduced on this structure. Next:
 rerun on the user's fitted correlation matrix (T51b). Cost: 8 containers, ~$0.60.
+
+## T51b · The user's task: AUC of P(any) (2026-11-11, `any_auc.py`, `out_t51b.json`)
+
+Score per row = 1 - P(all n outcomes 0), one orthant with limits -eta and the model's correlation (no sign flips);
+AUC against any(Y) over 350K rows; paired bootstrap (200) vs GHK M = 1,024. Modal CPU 4 cores. Bar (pre-registered):
+as good as GHK if the AUC difference CI contains 0 or is within 0.0005.
+
+| structure, d | engine "highest" dup 0: s, dAUC [CI], rows at 0 | OVUS: s, dAUC | GHK M = 256: s, dAUC | library GHK s |
+|---|---|---|---|---|
+| one factor, 8 | 23, -0.00001 [-0.00002, +0.00001], 0 | 2.5, +0.00003 | 20, -0.00001 | 78 |
+| one factor, 12 | 46, +0.00006 [-0.00016, +0.00033], 3 | 3.9, +0.00022 | 28, -0.00008 | 126 |
+| one factor, 16 | 67, +0.00007 [-0.00077, +0.00081], 9 | 5.9, -0.00006 | 41, +0.00016 | 163 |
+| one factor, 24 | 112, -0.0060 [-0.0141, +0.0015], 139,630 | 13.7, -0.00011 | 76, -0.00002 | 290 |
+| two factors, 8 | 23, -0.00002 [-0.00015, +0.00010], 40 | 2.3, -0.00012 | 14, -0.00002 | 83 |
+| two factors, 12 | 37, -0.00004 [-0.00103, +0.00091], 7,130 | 4.6, +0.00011 | 33, -0.00001 | 127 |
+| two factors, 16 | 72, +0.00068 [-0.00161, +0.00329], 111 | 6.9, -0.00083 | 49, +0.00015 | 183 |
+| two factors, 24 | 99, -0.0046 [-0.0086, -0.0008], 69,749 | 12.9, +0.00004 | 75, -0.00021 | 324 |
+
+Library scipy (timed on 300 rows): 41 min to 6.7 h for 350K. Absolute probability error vs GHK M = 65,536: engine
+median 1-5e-5 (2e-4 at two factors, d = 8), OVUS 2-5e-5, GHK M = 256 1e-6 to 3e-5.
+
+- All arms tie on AUC at d <= 16 (both structures). At d = 24 the engine returns 0 for 20-40% of rows (P(all 0) is
+  tiny there); those rows tie at score 1 and the AUC drops 0.005-0.006 (CI excludes 0 for two factors). OVUS and GHK
+  hold. Engine "high" also returns zeros (up to 8,143 rows at d = 12).
+- OVUS is the fastest arm at every d (2-14 s) and ties GHK on AUC everywhere.
+- **Design flaw found after the run:** P(any) is 0.98-0.999 (betas N(0, 0.5), intercept near 0), so at d >= 12 only
+  ~350 rows are negatives and the AUC rests on them. Not the user's regime; T51c reruns at a realistic base rate.
+Cost: 8 containers, ~$0.70.
+
+## T51c · AUC of P(any) at a balanced base rate: engine vs OVUS (2026-11-11, `any_auc.py --balanced`, `out_t51c.json`)
+
+As T51b, intercepts set so P(any) is 0.34-0.45; engine ("highest", dup_corr 0) and OVUS only (user: no GHK / scipy
+rerun). Paired bootstrap (200) of the AUC difference, 350K rows, Modal CPU 4 cores.
+
+| structure, d | P(any) | engine s | OVUS s | AUC (engine / OVUS) | engine - OVUS [95% CI] | engine rows at 0 |
+|---|---|---|---|---|---|---|
+| one factor, 8 | 0.450 | 22.0 | 2.0 | 0.70944 / 0.70944 | +0.00000 [-0.00000, +0.00000] | 0 |
+| one factor, 12 | 0.425 | 52.6 | 5.3 | 0.71817 / 0.71816 | +0.00000 [-0.00000, +0.00001] | 0 |
+| one factor, 16 | 0.418 | 54.8 | 5.9 | 0.65452 / 0.65452 | -0.00000 [-0.00001, +0.00000] | 0 |
+| one factor, 24 | 0.366 | 100.2 | 11.6 | 0.72304 / 0.72304 | +0.00000 [-0.00000, +0.00001] | 0 |
+| two factors, 8 | 0.422 | 30.5 | 2.7 | 0.70827 / 0.70827 | +0.00000 [-0.00001, +0.00001] | 0 |
+| two factors, 12 | 0.424 | 44.4 | 4.4 | 0.72004 / 0.72004 | +0.00000 [-0.00001, +0.00002] | 0 |
+| two factors, 16 | 0.410 | 53.2 | 6.0 | 0.65412 / 0.65412 | -0.00000 [-0.00002, +0.00002] | 0 |
+| two factors, 24 | 0.343 | 98.5 | 11.2 | 0.72446 / 0.72451 | -0.00005 [-0.00012, +0.00002] | 38 |
+
+At a realistic base rate the engine and OVUS give the same AUC to 4-5 decimals at every d and both structures;
+OVUS is 8-11x faster. The engine's times (22-100 s) match the user's "a minute or two". The user's "engine better than
+OVUS at larger d" is not reproduced on these structures; it may depend on the fitted correlation (T51d: run on it).
+Cost: 8 containers, ~$0.20.

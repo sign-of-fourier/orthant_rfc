@@ -89,6 +89,9 @@ T38 open.
   user's timeout). After the run (local): the engine is near-exact on equicorrelated and matches OVUS on one positive
   factor, so the result depends on structure; the user's holdout likely differs. Next: T51b on the user's fitted
   correlation. ~$0.60. [Write-up](analysis/T51/TEST.md).
+  T51b (the user's task: AUC of P(any) = 1 - P(all 0)): every arm ties at d <= 16; engine zeros cost 0.005 AUC at d =
+  24, but P(any) was 0.98-0.999 (design flaw). T51c (P(any) 0.34-0.45, engine vs OVUS only): same AUC to 4-5 decimals
+  at every d; OVUS 8-11x faster. Open: the user's fitted correlation (T51d).
 - **T49 · Exact Hessian by autograd for the per-task fit (2026-11-11).** torch.func jacrev(grad) over small
   respondent chunks vs the FD Hessian (44 gradients). Exact (9e-10 from FD) but on Modal 4 cores at N = 1,000 only
   1.1-1.4x at J = 12 and 0.9-1.3x at J = 20 (local 2-core probe at N = 100: 1.5x). **KILL (marginal)**, under the
