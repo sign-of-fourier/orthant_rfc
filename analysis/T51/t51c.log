@@ -1,0 +1,28 @@
+✓ Initialized. View run at 
+https://modal.com/apps/info-29741/main/ap-O7DrzKVzNc4MoLYeqai8My
+✓ Created objects.
+├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T51/any_auc.py
+├── 🔨 Created mount PythonPackage:evaluate
+├── 🔨 Created mount 
+│   /home/ubuntu/projects/multivariate_probit/src/multivariate_probit
+├── 🔨 Created mount PythonPackage:conjoint
+└── 🔨 Created function run.
+8 one_factor engine_highest {'seconds': 21.962092876434326, 'auc': 0.7094438316391453, 'at_or_below_0': 0}
+8 one_factor ovus {'seconds': 2.0466907024383545, 'auc': 0.7094437272315237, 'at_or_below_0': 0}
+8 two_factor engine_highest {'seconds': 30.450186491012573, 'auc': 0.7082689106920282, 'at_or_below_0': 0}
+8 two_factor ovus {'seconds': 2.6988749504089355, 'auc': 0.7082681640220995, 'at_or_below_0': 0}
+12 two_factor engine_highest {'seconds': 44.40790367126465, 'auc': 0.7200402468151393, 'at_or_below_0': 0}
+12 two_factor ovus {'seconds': 4.44369101524353, 'auc': 0.7200366734615556, 'at_or_below_0': 0}
+16 two_factor engine_highest {'seconds': 53.216609954833984, 'auc': 0.6541237638815854, 'at_or_below_0': 0}
+12 one_factor engine_highest {'seconds': 52.603957414627075, 'auc': 0.7181666444897635, 'at_or_below_0': 0}
+16 one_factor engine_highest {'seconds': 54.765105962753296, 'auc': 0.6545200882469929, 'at_or_below_0': 0}
+16 two_factor ovus {'seconds': 5.965918779373169, 'auc': 0.6541247379024002, 'at_or_below_0': 0}
+12 one_factor ovus {'seconds': 5.282060623168945, 'auc': 0.71816386638302, 'at_or_below_0': 0}
+16 one_factor ovus {'seconds': 5.9311418533325195, 'auc': 0.6545207948006381, 'at_or_below_0': 0}
+24 two_factor engine_highest {'seconds': 98.46679472923279, 'auc': 0.7244577618136262, 'at_or_below_0': 38}
+24 one_factor engine_highest {'seconds': 100.16982865333557, 'auc': 0.7230441292324231, 'at_or_below_0': 0}
+24 two_factor ovus {'seconds': 11.229400396347046, 'auc': 0.7245088843835323, 'at_or_below_0': 0}
+24 one_factor ovus {'seconds': 11.590408325195312, 'auc': 0.7230414624340834, 'at_or_below_0': 0}
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/info-29741/main/ap-O7DrzKVzNc4MoLYeqai8My

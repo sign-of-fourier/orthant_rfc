@@ -80,3 +80,28 @@ At a realistic base rate the engine and OVUS give the same AUC to 4-5 decimals a
 OVUS is 8-11x faster. The engine's times (22-100 s) match the user's "a minute or two". The user's "engine better than
 OVUS at larger d" is not reproduced on these structures; it may depend on the fitted correlation (T51d: run on it).
 Cost: 8 containers, ~$0.20.
+
+## T51d · the user's pipeline: pairwise IFM fit, then P(any) on a 350K holdout (2026-11-11, `ifm_any.py`, `out_t51d.json`)
+
+multivariate-probit `MultivariateProbit(dependence="pairwise")` (linear probit margins, 5-fold OOF, one rho per pair,
+nearest-correlation projection) fitted on 20,000 rows; holdout 350,000; score 1 - P(all 0) with the fitted margins and
+R; AUC against any(Y). Engine "highest" dup_corr 0 vs OVUS (no GHK / scipy, per user). Oracle = engine at the true
+parameters. Paired bootstrap (200). The library's own `predict_proba(X).any()` matched the direct engine call exactly.
+
+| d, true R | fitted R min eig (raw -> used), cond | AUC engine / OVUS / oracle | engine - OVUS [95% CI] | max per-row |dP| | s engine / OVUS |
+|---|---|---|---|---|---|
+| 4, two factors | 0.45 -> 0.45 (not projected), 5 | 0.67451 / 0.67450 / 0.67461 | +0.000003 [-0.000003, +0.000009] | 0.002 | 13 / 0.9 |
+| 4, strong (true min eig 0.08) | 0.06 -> 0.06 (not projected), 41 | 0.74889 / 0.74888 / 0.74891 | +0.000005 [-0.000041, +0.000044] | 0.015 | 12 / 1.1 |
+| 9, two factors | 0.29 -> 0.29 (not projected), 9 | 0.71395 / 0.71396 / 0.71407 | -0.000005 [-0.000011, +0.000001] | 0.002 | 27 / 2.8 |
+| 9, strong (true min eig 0.04) | **-0.079 -> 1e-8 (projected), 5.5e8** | 0.77434 / 0.77416 / 0.77471 | **+0.00019 [+0.00011, +0.00027]** | 0.033 | 25 / 3.0 |
+
+- Reproduces the user's finding. When the pairwise estimates are not jointly valid (d = 9, strong correlations), the
+  projection floors the smallest eigenvalue at 1e-8: R is singular to working precision (condition 5.5e8). There the
+  engine beats OVUS on AUC (CI excludes 0) and closes about a third of OVUS's gap to the oracle (0.00052 -> 0.00037);
+  per-row probabilities differ by up to 0.033. On well-conditioned fitted R (the other three cells, and all of T51c)
+  the two tie.
+- The singular R is also the likely reason the other evaluators failed in the user's run (GHK needs a Cholesky of R;
+  scipy's adaptive QMC is slow per row and worse on a singular R). Not rerun here, per user.
+- The effect is small in AUC (2e-4) but real, and it shows up exactly where pairwise IFM produces a projected R, which
+  becomes more likely as d grows (36 pairs at d = 9 vs 6 at d = 4).
+Cost: 4 containers, ~$0.05.

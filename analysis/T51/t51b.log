@@ -1,0 +1,60 @@
+✓ Initialized. View run at 
+https://modal.com/apps/info-29741/main/ap-qyF89riW46Dr0FOmfhWNPd
+✓ Created objects.
+├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T51/any_auc.py
+├── 🔨 Created mount PythonPackage:evaluate
+├── 🔨 Created mount 
+│   /home/ubuntu/projects/multivariate_probit/src/multivariate_probit
+├── 🔨 Created mount PythonPackage:conjoint
+└── 🔨 Created function run.
+8 two_factor engine_highest {'seconds': 23.015348434448242, 'auc': 0.741893902844873, 'abs_err_median': 0.00020076568209982486, 'abs_err_p99': 0.0012707731942675536, 'abs_err_mean': 0.00034631620800628304, 'at_or_below_0': 40}
+8 two_factor engine_high {'seconds': 6.889904260635376, 'auc': 0.7415645612185773, 'abs_err_median': 0.0015762331936622835, 'abs_err_p99': 0.00723432302133964, 'abs_err_mean': 0.0022987646938808677, 'at_or_below_0': 1003}
+8 two_factor ovus {'seconds': 2.311943531036377, 'auc': 0.7417926349900796, 'abs_err_median': 0.00016083473696432496, 'abs_err_p99': 0.0016240486897844424, 'abs_err_mean': 0.0002664259334921692, 'at_or_below_0': 0}
+8 two_factor ghk_sota_256 {'seconds': 14.430132627487183, 'auc': 0.7418955446186624, 'abs_err_median': 2.9103546813897922e-05, 'abs_err_p99': 0.0004253462478461576, 'abs_err_mean': 6.430071263911867e-05, 'at_or_below_0': 0}
+8 one_factor engine_highest {'seconds': 23.33180332183838, 'auc': 0.7600541090459481, 'abs_err_median': 2.286555414896148e-05, 'abs_err_p99': 8.039113507824129e-05, 'abs_err_mean': 2.8022176767372384e-05, 'at_or_below_0': 0}
+8 one_factor engine_high {'seconds': 7.206081390380859, 'auc': 0.7600200524308902, 'abs_err_median': 0.0003805837437979029, 'abs_err_p99': 0.0015358971602602608, 'abs_err_mean': 0.0005148844103750372, 'at_or_below_0': 2}
+8 one_factor ovus {'seconds': 2.4557220935821533, 'auc': 0.7600864511622248, 'abs_err_median': 3.1596363246936925e-05, 'abs_err_p99': 0.00021645924640244867, 'abs_err_mean': 4.930976246022656e-05, 'at_or_below_0': 0}
+8 one_factor ghk_sota_256 {'seconds': 20.42223072052002, 'auc': 0.7600500118465554, 'abs_err_median': 1.3450966439670833e-05, 'abs_err_p99': 0.00023937827067003876, 'abs_err_mean': 3.180349744300333e-05, 'at_or_below_0': 0}
+12 two_factor engine_highest {'seconds': 37.449944496154785, 'auc': 0.8149518657946819, 'abs_err_median': 3.197411835033885e-05, 'abs_err_p99': 0.00047611486390757756, 'abs_err_mean': 8.810596381615735e-05, 'at_or_below_0': 7130}
+12 two_factor engine_high {'seconds': 11.407535552978516, 'auc': 0.8147197516196962, 'abs_err_median': 3.2214485569952126e-05, 'abs_err_p99': 0.0005423923206618862, 'abs_err_mean': 8.935722825287892e-05, 'at_or_below_0': 8143}
+12 two_factor ovus {'seconds': 4.640584468841553, 'auc': 0.8150984227185627, 'abs_err_median': 1.80995024313001e-05, 'abs_err_p99': 0.00010474079949926565, 'abs_err_mean': 2.4061648008117403e-05, 'at_or_below_0': 0}
+8 two_factor ghk_sota_1024 {'seconds': 57.98019814491272, 'auc': 0.7419127366964576, 'abs_err_median': 8.180967127008679e-06, 'abs_err_p99': 0.00010916886231881092, 'abs_err_mean': 1.726711463303994e-05, 'at_or_below_0': 0}
+12 one_factor engine_highest {'seconds': 45.7703914642334, 'auc': 0.7871542527679509, 'abs_err_median': 1.3879924816809051e-05, 'abs_err_p99': 0.00010956333997175598, 'abs_err_mean': 2.690176925925649e-05, 'at_or_below_0': 3}
+12 one_factor engine_high {'seconds': 10.475580930709839, 'auc': 0.7867011954057357, 'abs_err_median': 7.768437268313266e-05, 'abs_err_p99': 0.0006233408517169638, 'abs_err_mean': 0.00015088600990691132, 'at_or_below_0': 362}
+12 one_factor ovus {'seconds': 3.9135425090789795, 'auc': 0.7873135196246924, 'abs_err_median': 4.4809529468808624e-05, 'abs_err_p99': 0.00026267465663525416, 'abs_err_mean': 6.205460261553381e-05, 'at_or_below_0': 0}
+12 two_factor ghk_sota_256 {'seconds': 32.53512644767761, 'auc': 0.8149741647517013, 'abs_err_median': 1.471877545859262e-06, 'abs_err_p99': 4.774360510766489e-05, 'abs_err_mean': 5.720086346378032e-06, 'at_or_below_0': 0}
+12 one_factor ghk_sota_256 {'seconds': 27.706459045410156, 'auc': 0.7870201368274005, 'abs_err_median': 1.9337204675400348e-06, 'abs_err_p99': 4.7681089178858315e-05, 'abs_err_mean': 6.291409110959078e-06, 'at_or_below_0': 0}
+8 one_factor ghk_sota_1024 {'seconds': 74.10879850387573, 'auc': 0.7600591441507728, 'abs_err_median': 3.8741303445091226e-06, 'abs_err_p99': 6.041936435452848e-05, 'abs_err_mean': 8.917446943875643e-06, 'at_or_below_0': 0}
+8 two_factor ghk_lib {'seconds': 82.45474672317505, 'auc': 0.7419087993259984, 'abs_err_median': 1.6631995315803325e-06, 'abs_err_p99': 2.193574212970645e-05, 'abs_err_mean': 3.73270747115617e-06, 'at_or_below_0': 0}
+16 one_factor engine_highest {'seconds': 66.67113423347473, 'auc': 0.7445453776768779, 'abs_err_median': 3.1706367979223126e-05, 'abs_err_p99': 0.00015539239318214187, 'abs_err_mean': 4.43609190393786e-05, 'at_or_below_0': 9}
+16 two_factor engine_highest {'seconds': 71.73672032356262, 'auc': 0.743020859865162, 'abs_err_median': 2.5249117995959983e-05, 'abs_err_p99': 0.00027024543455447504, 'abs_err_mean': 5.573860141384941e-05, 'at_or_below_0': 111}
+16 one_factor engine_high {'seconds': 14.688834428787231, 'auc': 0.7445228444035645, 'abs_err_median': 0.00017503674517047312, 'abs_err_p99': 0.0005443400763285457, 'abs_err_mean': 0.0002002163549569195, 'at_or_below_0': 0}
+16 two_factor engine_high {'seconds': 16.090874671936035, 'auc': 0.7424377270907947, 'abs_err_median': 7.843143899032002e-05, 'abs_err_p99': 0.00024568202879808566, 'abs_err_mean': 8.57641830005316e-05, 'at_or_below_0': 0}
+16 one_factor ovus {'seconds': 5.885239362716675, 'auc': 0.7444173961838314, 'abs_err_median': 3.6277186349852804e-05, 'abs_err_p99': 0.00014164848363478085, 'abs_err_mean': 4.4096815538460385e-05, 'at_or_below_0': 0}
+16 two_factor ovus {'seconds': 6.8638036251068115, 'auc': 0.7415047770286778, 'abs_err_median': 1.668238214671428e-05, 'abs_err_p99': 9.315025637536755e-05, 'abs_err_mean': 2.0495498648862276e-05, 'at_or_below_0': 0}
+8 one_factor ghk_lib {'seconds': 77.84741377830505, 'auc': 0.7600551865851597, 'abs_err_median': 1.2915947351023645e-06, 'abs_err_p99': 1.0175297365639137e-05, 'abs_err_mean': 2.2590847125430994e-06, 'at_or_below_0': 0}
+12 two_factor ghk_sota_1024 {'seconds': 112.70925784111023, 'auc': 0.8149881051201334, 'abs_err_median': 3.770125750196117e-07, 'abs_err_p99': 1.4065807095619343e-05, 'abs_err_mean': 1.6293963405140938e-06, 'at_or_below_0': 0}
+12 one_factor ghk_sota_1024 {'seconds': 106.84005403518677, 'auc': 0.7870963181037084, 'abs_err_median': 5.295051822705086e-07, 'abs_err_p99': 1.538454456839928e-05, 'abs_err_mean': 1.8581167455913333e-06, 'at_or_below_0': 0}
+16 one_factor ghk_sota_256 {'seconds': 41.01793599128723, 'auc': 0.7446320891810478, 'abs_err_median': 2.9527081632284378e-06, 'abs_err_p99': 3.435826413170717e-05, 'abs_err_mean': 6.000500275131772e-06, 'at_or_below_0': 0}
+16 two_factor ghk_sota_256 {'seconds': 49.4246826171875, 'auc': 0.7424852114835819, 'abs_err_median': 2.256446275743641e-06, 'abs_err_p99': 4.255755783163366e-05, 'abs_err_mean': 5.949221235992933e-06, 'at_or_below_0': 0}
+24 two_factor engine_highest {'seconds': 98.6627938747406, 'auc': 0.8698179845360157, 'abs_err_median': 4.386791394267827e-05, 'abs_err_p99': 0.0009940185966408233, 'abs_err_mean': 0.00012931801416289412, 'at_or_below_0': 69749}
+24 two_factor engine_high {'seconds': 40.07731556892395, 'auc': 0.873047037864788, 'abs_err_median': 6.491435469976938e-05, 'abs_err_p99': 0.0018021133569319585, 'abs_err_mean': 0.0002536398889050658, 'at_or_below_0': 65756}
+24 two_factor ovus {'seconds': 12.90735149383545, 'auc': 0.8744539220271854, 'abs_err_median': 3.0952035321632335e-05, 'abs_err_p99': 0.0003656918290786688, 'abs_err_mean': 5.6684303659213376e-05, 'at_or_below_0': 0}
+24 one_factor engine_highest {'seconds': 111.57222580909729, 'auc': 0.8594773133938873, 'abs_err_median': 4.6451253617943724e-05, 'abs_err_p99': 0.0005962282634187953, 'abs_err_mean': 0.00011961674301685857, 'at_or_below_0': 139630}
+12 two_factor ghk_lib {'seconds': 126.84976530075073, 'auc': 0.814963581336637, 'abs_err_median': 1.8943187037674843e-07, 'abs_err_p99': 6.675563693918726e-06, 'abs_err_mean': 8.625752714897015e-07, 'at_or_below_0': 0}
+12 one_factor ghk_lib {'seconds': 125.49952435493469, 'auc': 0.7870783121063076, 'abs_err_median': 2.0316239361464636e-07, 'abs_err_p99': 3.1721896397859798e-06, 'abs_err_mean': 4.842943026661702e-07, 'at_or_below_0': 0}
+24 two_factor ghk_sota_256 {'seconds': 75.38033270835876, 'auc': 0.8742052642969053, 'abs_err_median': 7.899227547815158e-07, 'abs_err_p99': 7.406251976305929e-05, 'abs_err_mean': 6.918146967078961e-06, 'at_or_below_0': 0}
+24 one_factor engine_high {'seconds': 42.50046133995056, 'auc': 0.8649140095400304, 'abs_err_median': 0.00010844022727066286, 'abs_err_p99': 0.0018259162964101132, 'abs_err_mean': 0.00031636107163446065, 'at_or_below_0': 4369}
+24 one_factor ovus {'seconds': 13.676775217056274, 'auc': 0.8653296676861815, 'abs_err_median': 3.688233271247852e-05, 'abs_err_p99': 0.0003521695692812288, 'abs_err_mean': 7.056287069627706e-05, 'at_or_below_0': 0}
+16 one_factor ghk_sota_1024 {'seconds': 170.31452560424805, 'auc': 0.7444741453479794, 'abs_err_median': 9.775902347937128e-07, 'abs_err_p99': 1.2546722274979932e-05, 'abs_err_mean': 2.0647695174451827e-06, 'at_or_below_0': 0}
+24 one_factor ghk_sota_256 {'seconds': 76.34813690185547, 'auc': 0.8654209971657822, 'abs_err_median': 1.2330368051698872e-06, 'abs_err_p99': 8.15370017208691e-05, 'abs_err_mean': 7.38580971847781e-06, 'at_or_below_0': 0}
+16 two_factor ghk_sota_1024 {'seconds': 242.80890798568726, 'auc': 0.7423378591218376, 'abs_err_median': 7.646607666451569e-07, 'abs_err_p99': 1.68209352471511e-05, 'abs_err_mean': 2.098184359776681e-06, 'at_or_below_0': 0}
+16 one_factor ghk_lib {'seconds': 162.87149906158447, 'auc': 0.7445151341103559, 'abs_err_median': 4.279721192648343e-07, 'abs_err_p99': 4.760440713491529e-06, 'abs_err_mean': 7.993855811628731e-07, 'at_or_below_0': 0}
+24 two_factor ghk_sota_1024 {'seconds': 244.98927116394043, 'auc': 0.8744098683875909, 'abs_err_median': 2.8283812385454907e-07, 'abs_err_p99': 2.463031013577319e-05, 'abs_err_mean': 2.2194537933830733e-06, 'at_or_below_0': 0}
+16 two_factor ghk_lib {'seconds': 182.66361498832703, 'auc': 0.7423283206586998, 'abs_err_median': 5.265323488676667e-07, 'abs_err_p99': 1.0813899819020767e-05, 'abs_err_mean': 1.3345494323649355e-06, 'at_or_below_0': 0}
+24 one_factor ghk_sota_1024 {'seconds': 241.40829348564148, 'auc': 0.8654409588345331, 'abs_err_median': 4.538793958721118e-07, 'abs_err_p99': 2.2263520535888685e-05, 'abs_err_mean': 2.349268013677411e-06, 'at_or_below_0': 0}
+24 two_factor ghk_lib {'seconds': 323.6801800727844, 'auc': 0.8744618338640581, 'abs_err_median': 2.4692380659941163e-07, 'abs_err_p99': 2.4286127738046006e-05, 'abs_err_mean': 2.113956623629655e-06, 'at_or_below_0': 0}
+24 one_factor ghk_lib {'seconds': 290.0382344722748, 'auc': 0.8655085797949378, 'abs_err_median': 6.582269803192204e-07, 'abs_err_p99': 1.8124287254262512e-05, 'abs_err_mean': 2.5161239488710264e-06, 'at_or_below_0': 0}
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/info-29741/main/ap-qyF89riW46Dr0FOmfhWNPd

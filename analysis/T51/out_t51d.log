@@ -1,0 +1,32 @@
+✓ Initialized. View run at 
+https://modal.com/apps/info-29741/main/ap-pFnspGtN3bGoyn3vpQTNMO
+✓ Created objects.
+├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T51/ifm_any.py
+├── 🔨 Created mount PythonPackage:evaluate
+├── 🔨 Created mount 
+│   /home/ubuntu/projects/multivariate_probit/src/multivariate_probit
+├── 🔨 Created mount PythonPackage:conjoint
+└── 🔨 Created function run.
+4 two_factor engine_highest {'seconds': 12.668883085250854, 'auc': 0.6745075966885473, 'at_or_below_0': 0}
+4 strong engine_highest {'seconds': 12.333494424819946, 'auc': 0.7488876970411762, 'at_or_below_0': 0}
+4 two_factor ovus {'seconds': 0.8895862102508545, 'auc': 0.6745046921341601, 'at_or_below_0': 0}
+4 strong ovus {'seconds': 1.1002678871154785, 'auc': 0.7488830945226518, 'at_or_below_0': 0}
+4 two_factor library_any {'seconds': 12.664996862411499, 'auc': 0.6745075966885473, 'at_or_below_0': 0}
+4 strong library_any {'seconds': 12.761038303375244, 'auc': 0.7488876970411762, 'at_or_below_0': 0}
+9 strong engine_highest {'seconds': 25.331329584121704, 'auc': 0.7743442277970225, 'at_or_below_0': 0}
+9 two_factor engine_highest {'seconds': 26.743787050247192, 'auc': 0.7139520067702477, 'at_or_below_0': 0}
+4 two_factor oracle {'seconds': 12.55083966255188, 'auc': 0.6746079699416148, 'at_or_below_0': 0}
+9 strong ovus {'seconds': 2.9961955547332764, 'auc': 0.7741580782507598, 'at_or_below_0': 0}
+4 strong oracle 9 two_factor ovus{'seconds': 12.38351035118103, 'auc': 0.7489089058485933, 'at_or_below_0': 0}
+ {'seconds': 2.7666938304901123, 'auc': 0.7139568047675124, 'at_or_below_0': 0}
+9 strong library_any {'seconds': 26.636780977249146, 'auc': 0.7743442277970225, 'at_or_below_0': 0}
+{"d": 4, "structure": "two_factor", "n_train": 20000, "n_hold": 350000, "any_rate": 0.3404371428571429, "true_min_eig": 0.4584929477816331, "fit_s": 1.156790018081665, "raw_min_eig": 0.4522274632884268, "fit_min_eig": 0.4522274632884268, "projected": false, "max_abs_R_err": 0.03657620451869792, "fit_cond": 5.121469284313467, "library_vs_direct_max_abs": 0.0, "engine_vs_ovus_p_max_abs": 0.002345423220429965}9 {'est': 2.904554387228586e-06, 'ci': [-3.1912644299553205e-06, 8.964729483901261e-06]}
+ two_factor library_any {'seconds': 27.55140781402588, 'auc': 0.7139520067702477, 'at_or_below_0': 0}
+{"d": 4, "structure": "strong", "n_train": 20000, "n_hold": 350000, "any_rate": 0.40117714285714284, "true_min_eig": 0.07671351084344455, "fit_s": 1.2519440650939941, "raw_min_eig": 0.061720164223968074, "fit_min_eig": 0.061720164223968074, "projected": false, "max_abs_R_err": 0.03759621438751087, "fit_cond": 41.46571861351825, "library_vs_direct_max_abs": 0.0, "engine_vs_ovus_p_max_abs": 0.015307347799733861} {'est': 4.602518524410293e-06, 'ci': [-4.089428354219215e-05, 4.395328703255821e-05]}
+9 strong oracle {'seconds': 25.537718057632446, 'auc': 0.7747101562418236, 'at_or_below_0': 0}
+9 two_factor oracle {'seconds': 26.03161358833313, 'auc': 0.7140683264510987, 'at_or_below_0': 0}
+{"d": 9, "structure": "strong", "n_train": 20000, "n_hold": 350000, "any_rate": 0.3076857142857143, "true_min_eig": 0.04299070858588639, "fit_s": 6.632518529891968, "raw_min_eig": -0.07912347630335112, "fit_min_eig": 1.0000000082367944e-08, "projected": true, "max_abs_R_err": 0.158816337299171, "fit_cond": 552267517.7319478, "library_vs_direct_max_abs": 0.0, "engine_vs_ovus_p_max_abs": 0.0330135311617179} {'est': 0.00018614954626272606, 'ci': [0.00011080277441116726, 0.0002676763070489724]}
+{"d": 9, "structure": "two_factor", "n_train": 20000, "n_hold": 350000, "any_rate": 0.3535457142857143, "true_min_eig": 0.3579125698326875, "fit_s": 6.452789306640625, "raw_min_eig": 0.293580946362976, "fit_min_eig": 0.293580946362976, "projected": false, "max_abs_R_err": 0.10697305154437878, "fit_cond": 9.129103958875127, "library_vs_direct_max_abs": 0.0, "engine_vs_ovus_p_max_abs": 0.0021313739647406127} {'est': -4.797997264716081e-06, 'ci': [-1.083904957872861e-05, 1.3435952423673813e-06]}
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/info-29741/main/ap-pFnspGtN3bGoyn3vpQTNMO

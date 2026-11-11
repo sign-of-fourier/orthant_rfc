@@ -1,0 +1,47 @@
+✓ Initialized. View run at 
+https://modal.com/apps/info-29741/main/ap-5g6J3xZHtnixScAs9QA3Tn
+✓ Created objects.
+├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T51/evaluate.py
+├── 🔨 Created mount 
+│   /home/ubuntu/projects/multivariate_probit/src/multivariate_probit
+├── 🔨 Created mount PythonPackage:conjoint
+└── 🔨 Created function run.
+orthant: key found but the paid binary could not be decrypted (No module named 'cryptography') -- running in FREE mode (n<=3, resolution='low').
+         pip install cryptography
+8 engine_highest {'error': "ValueError: resolution='highest' requires a license (free mode is 'low' only). https://quantecarlo.com/orthant_key"}
+8 engine_high {'error': "ValueError: resolution='high' requires a license (free mode is 'low' only). https://quantecarlo.com/orthant_key"}
+8 ovus {'error': "ValueError: resolution='ovus' requires a license (free mode is 'low' only). https://quantecarlo.com/orthant_key"}
+8 ghk_sota_256 {'seconds_350k': 14.63887095451355, 'extrapolated': False, 'n_timed': None, 'median_abs': 0.0017013046580918179, 'p99_abs': 0.008807111210356442, 'sum_err': -17.91323865354224, 'sum_err_ci': [-63.951094842142574, 28.124617535058086], 'nonfinite': 0, 'rss_mb': 4537.59765625}
+orthant: key found but the paid binary could not be decrypted (No module named 'cryptography') -- running in FREE mode (n<=3, resolution='low').
+         pip install cryptography
+12 engine_highest {'error': "ValueError: resolution='highest' requires a license (free mode is 'low' only). https://quantecarlo.com/orthant_key"}
+12 engine_high {'error': "ValueError: resolution='high' requires a license (free mode is 'low' only). https://quantecarlo.com/orthant_key"}
+12 ovus {'error': "ValueError: resolution='ovus' requires a license (free mode is 'low' only). https://quantecarlo.com/orthant_key"}
+12 ghk_sota_256 {'seconds_350k': 24.24761462211609, 'extrapolated': False, 'n_timed': None, 'median_abs': 0.002717966533029692, 'p99_abs': 0.013547032233379778, 'sum_err': -17.460718316654688, 'sum_err_ci': [-86.75016892618477, 51.82873229287541], 'nonfinite': 0, 'rss_mb': 4575.9140625}
+8 ghk_sota_1024 {'seconds_350k': 54.80371594429016, 'extrapolated': False, 'n_timed': None, 'median_abs': 0.0005015893300948093, 'p99_abs': 0.0025838541880565773, 'sum_err': -11.860910384339828, 'sum_err_ci': [-25.7980417009987, 2.076220932319045], 'nonfinite': 0, 'rss_mb': 4864.06640625}
+8 ghk_lib {'seconds_350k': 75.50033032894135, 'extrapolated': True, 'n_timed': 20000, 'median_abs': 0.00020679173978166432, 'p99_abs': 0.001821113636168383, 'sum_err': 4.1285336549780505, 'sum_err_ci': [-3.3904789713476253, 11.647546281303725], 'nonfinite': 0, 'rss_mb': 4864.06640625}
+8 scipy_lib {'seconds_350k': 3401.438275973002, 'extrapolated': True, 'n_timed': 300, 'accuracy': "not scored (Genz QMC, scipy's own error control)"}
+orthant: key found but the paid binary could not be decrypted (No module named 'cryptography') -- running in FREE mode (n<=3, resolution='low').
+         pip install cryptography
+16 engine_highest {'error': "ValueError: resolution='highest' requires a license (free mode is 'low' only). https://quantecarlo.com/orthant_key"}
+16 engine_high {'error': "ValueError: resolution='high' requires a license (free mode is 'low' only). https://quantecarlo.com/orthant_key"}
+16 ovus {'error': "ValueError: resolution='ovus' requires a license (free mode is 'low' only). https://quantecarlo.com/orthant_key"}
+16 ghk_sota_256 {'seconds_350k': 40.68718194961548, 'extrapolated': False, 'n_timed': None, 'median_abs': 0.004342617801421866, 'p99_abs': 0.018377524574726287, 'sum_err': -73.36003232865006, 'sum_err_ci': [-178.61781822823417, 31.89775357093404], 'nonfinite': 0, 'rss_mb': 4608.09375}
+orthant: key found but the paid binary could not be decrypted (No module named 'cryptography') -- running in FREE mode (n<=3, resolution='low').
+         pip install cryptography
+24 engine_highest {'error': "ValueError: resolution='highest' requires a license (free mode is 'low' only). https://quantecarlo.com/orthant_key"}
+24 engine_high {'error': "ValueError: resolution='high' requires a license (free mode is 'low' only). https://quantecarlo.com/orthant_key"}
+24 ovus {'error': "ValueError: resolution='ovus' requires a license (free mode is 'low' only). https://quantecarlo.com/orthant_key"}
+12 ghk_sota_1024 {'seconds_350k': 98.85507297515869, 'extrapolated': False, 'n_timed': None, 'median_abs': 0.0007726764337252501, 'p99_abs': 0.004194718548981795, 'sum_err': -13.051327302694991, 'sum_err_ci': [-33.94877651906323, 7.846121913673245], 'nonfinite': 0, 'rss_mb': 5625.359375}
+12 ghk_lib {'seconds_350k': 126.76085770130157, 'extrapolated': True, 'n_timed': 20000, 'median_abs': 0.0004341668149043798, 'p99_abs': 0.002728900029515397, 'sum_err': -25.135754234467548, 'sum_err_ci': [-38.1531364840882, -12.118371984846897], 'nonfinite': 0, 'rss_mb': 5625.359375}
+12 scipy_lib {'seconds_350k': 5856.98123772939, 'extrapolated': True, 'n_timed': 300, 'accuracy': "not scored (Genz QMC, scipy's own error control)"}
+24 ghk_sota_256 {'seconds_350k': 60.66384482383728, 'extrapolated': False, 'n_timed': None, 'median_abs': 0.006985440871193127, 'p99_abs': 0.036846890917109354, 'sum_err': 35.04061561125231, 'sum_err_ci': [-153.07295558675165, 223.15418680925626], 'nonfinite': 0, 'rss_mb': 4583.46484375}
+16 ghk_sota_1024 {'seconds_350k': 146.83665442466736, 'extrapolated': False, 'n_timed': None, 'median_abs': 0.0013072340671604898, 'p99_abs': 0.006054988339810058, 'sum_err': 4.717312212290947, 'sum_err_ci': [-28.379688928102663, 37.814313352684565], 'nonfinite': 0, 'rss_mb': 6114.83984375}
+16 ghk_lib {'seconds_350k': 159.91036474704742, 'extrapolated': True, 'n_timed': 20000, 'median_abs': 0.0010690449009085334, 'p99_abs': 0.006752252976406145, 'sum_err': 54.48340172299104, 'sum_err_ci': [22.85071494233342, 86.11608850364867], 'nonfinite': 0, 'rss_mb': 6114.83984375}
+16 scipy_lib {'seconds_350k': 8927.713791529337, 'extrapolated': True, 'n_timed': 300, 'accuracy': "not scored (Genz QMC, scipy's own error control)"}
+24 ghk_sota_1024 {'seconds_350k': 251.057767868042, 'extrapolated': False, 'n_timed': None, 'median_abs': 0.0023639858901747246, 'p99_abs': 0.011934846062127118, 'sum_err': 20.40726730627468, 'sum_err_ci': [-42.1130500404503, 82.92758465299966], 'nonfinite': 0, 'rss_mb': 5818.1796875}
+24 ghk_lib {'seconds_350k': 260.85710525512695, 'extrapolated': True, 'n_timed': 20000, 'median_abs': 0.003453231041250504, 'p99_abs': 0.02448896974581453, 'sum_err': -118.23628974989809, 'sum_err_ci': [-236.21228120991103, -0.2602982898851515], 'nonfinite': 0, 'rss_mb': 5818.1796875}
+24 scipy_lib {'seconds_350k': 21316.7401154836, 'extrapolated': True, 'n_timed': 300, 'accuracy': "not scored (Genz QMC, scipy's own error control)"}
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/info-29741/main/ap-5g6J3xZHtnixScAs9QA3Tn
