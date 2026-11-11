@@ -153,3 +153,113 @@ Analytic engine score (considered 2026-11-10, not run): d threshold sub-calls at
 sub-calls at d−2 per gradient, i.e. ~80-210 engine calls at 12-20 per task, against 45 for central differences
 over the fit's 22 free parameters. It pays only at small d (J = 4-6, where it was prototyped); here it would cost
 more than the finite differences that already lose, and GHK is faster on values alone at matched accuracy.
+
+## T47 · Warm start for the per-task fit (2026-11-10, `warm_start.py`, `out_warm_start.json`)
+
+Question: does a cheap start cut the GHK work? Truth A (showcase), 1,000 x 12, T = 10 (9 fitted), 3 data seeds,
+the product's stages (loose L-BFGS-B with none's spread held at 0, FD Hessian, Newton finish, Hessian again), Modal
+CPU 4 cores, all arms on one likelihood object (same draws). Kill rule (set before the run): stop unless B and C cut
+GHK iterations by about 30%.
+
+- A0: utilities 0, taste SDs 0.5, equal shares (cold). A: the product's start, MNL utilities as they are (run.py
+  already does this). B: MNL x 1.153 (probit errors already have the logit variance pi^2/6; the factor undoes
+  attenuation by taste spread at the 0.5 start). C: engine at resolution "low" (order 0), utilities + one common
+  brand / flavor / pack share logit, forward differences on 4 processes, from B; then GHK from there.
+
+Means over 3 seeds, 95% t-intervals (2 df, wide); paired differences vs A.
+
+| | A0 | A (product) | B | C |
+|---|---|---|---|---|
+| GHK evaluations, L-BFGS + finish | 41.7 [24.8, 58.6] | 43.0 [31.6, 54.4] | 43.7 [24.7, 62.6] | 58.7 [41.8, 75.6] |
+| vs A, paired | -1.3 [-10.1, +7.4] | | +0.7 [-6.9, +8.3] | +15.7 [+6.9, +24.4] |
+| GHK evaluations incl. 2 Hessians (88) | 130 | 131 | 132 | 147 |
+| warm stage | 0 s | 0.2 s | 0.2 s | 22.2 s [18.6, 25.9] |
+| wall, vs A, paired | +6.8 s [-2.7, +16.3] | 167 s | -3.5 s [-9.7, +2.8] | +43.4 s [+23.6, +63.1] |
+| LL at a common Genz order (truth), nats below the best arm, per seed | 0.07 / 0 / 0 | 0 / 0.01 / 0 | 0 / 0.03 / 0.01 | 0 / 0 / 0 |
+| max abs. shelf share error vs truth | 0.78 pts | 0.79 pts | 0.78 pts | 0.77 pts |
+| mean abs. utility error vs truth | 0.077 | 0.076 | 0.076 | 0.076 |
+
+- Same optimum: every arm within 0.07 nats of the best on the common yardstick; shares and utilities identical to
+  0.02 pts / 0.002. (C on seed 3 has Mango's taste spread 0.88 lower on the log scale at the same LL: the flat
+  spread-vs-share ridge from "Curvature warning", not a different optimum.)
+- **KILL.** B does nothing: A is already an MNL start on nearly the probit scale, and the 1.153 rescale lowers the
+  start LL (-19.5k vs -19.1k). C is worse: its start LL is better (-18.7k) but order 0 collapses each task's
+  covariance to one correlation and puts the common share logit at -1.7 to -2.0 (product share ~0.8; truth 0.2,
+  fitted u = 0.3 to 1.1), so GHK travels further on the shares: +16 GHK evaluations, +22 s engine stage.
+- Even a perfect start could not save much: the two Hessians are 88 of ~130 GHK evaluations and fixed; L-BFGS +
+  finish is ~43. Cutting time means cutting the Hessians (e.g. reuse the finish's BFGS curvature for the first),
+  not the start. Not scaled to 1,000 x 20. Cost: 3 containers, ~10 container-min, ~$0.05.
+
+## T48 · Drop the first Hessian from the finish (2026-11-10, `finish_h1.py`, `out_finish_h1.json`)
+
+Question: the first finite-difference Hessian (44 gradient evaluations) only seeds the Newton finish. Can L-BFGS-B's
+own curvature estimate (inverse of its last round's inverse-Hessian product with stored pairs, free) seed it instead,
+leaving one Hessian at the end plus a check finish on it (a second Hessian only if the check moves)? Ran against an
+uncommitted patch (`mnp.lbfgs_curvature`, a `hess_inv` entry in `mnp.fit`'s return), reverted after; the script needs
+it back to rerun. Old and new finish from the same loose fit, likelihood, draws and order. Modal CPU 4 cores, N = 1,000.
+
+| truth, seed, J | old: evals / Hessians / s | new: finish evals on the estimate | check gain (nats) | new: evals / Hessians / s |
+|---|---|---|---|---|
+| A 1 12 | 104 / 2 / 132 | 1 | 1.38 | 105 / 2 / 123 |
+| A 2 12 | 99 / 2 / 126 | 2 | 0.93 | 100 / 2 / 122 |
+| A 3 12 | 106 / 2 / 163 | 1 | 1.14 | 107 / 2 / 138 |
+| B 1 12 | 101 / 2 / 124 | 8 | 0.38 | 104 / 2 / 129 |
+| B 2 12 | 103 / 2 / 135 | 3 | 1.26 | 110 / 2 / 150 |
+| A 1 20 | 100 / 2 / 198 | 6 | 0.45 | 105 / 2 / 195 |
+
+**KILL.** The check fired every time (6 / 6), so every case still took two Hessians; evaluations +1 to +7. L-BFGS-B's
+curvature agrees with its own stop by construction: on it the predicted gain is already < 0.01 nats, so the finish
+stops at once (1-8 evaluations) and the true H then finds the 0.4-1.4 nats left on the spread-vs-share ridges.
+Time differences (-25 to +15 s) are container noise.
+
+Side finding: where the two finishes stopped apart (3 / 6), they agree within 0.014 nats but curvature-based SEs
+differ by a factor 0.72-1.80 on single entries (median 1.00), theta by up to 0.15: ranges on the ridge entries
+depend on where along a flat ridge the finish stops. Most moved: 500ml / Mango / Citrus spreads, pack share, none's
+mean (1.39x on A 2); other mean tastes within 1.14x. Shelf shares do not move (T46); their ranges were not compared.
+Cost: 6 containers, ~$0.10.
+
+## T49 · Exact Hessian by autograd (2026-11-11, `hess_autograd_probe.py`, `hess_autograd.py`, `out_hess_autograd.json`)
+
+Question: the two FD Hessians (44 gradients each) are 60-75% of the per-task fit. Is torch.func `jacrev(grad)`
+over small chunks of respondents (exact H) faster? Bar set before the Modal run: build it only at >= 1.4x.
+Local probe (N = 100, J = 12, 2 cores, alternated, 2 reps): FD 19.2 / 19.3 s, chunk 6 12.8 / 12.7 s (~1.5x); one
+HVP at a time loses (reverse-over-reverse 2.2x a gradient each, forward-over-reverse 3.6x); larger chunks slower.
+Modal CPU 4 cores, truth A, N = 1,000, at the truth's theta, alternated, 2 reps (s):
+
+| | FD | gradient | AD chunk 4 | AD chunk 8 | AD chunk 16 |
+|---|---|---|---|---|---|
+| J = 12 | 58.4 / 55.4 | 1.3 / 1.2 | 50.0 / 40.2 | 45.4 / 39.6 | 49.2 / 48.5 |
+| J = 20 | 137.8 / 126.5 | 3.2 / 2.7 | 129.2 / 97.7 | 148.6 / 122.9 | 134.7 / 134.9 |
+
+Agreement with FD: 7e-10 / 9e-10 relative. **KILL (marginal)**: best case 1.4x (J = 12, chunk 8, second rep),
+typical 1.1-1.3x, none at J = 20 chunk 8-16. On 4 cores FD's gradients run in large chunks that use the threads well;
+the small chunks autograd needs to fit in memory do not. At 1.2x it would save ~20 s of a 3.4 min fit at 1,000 x 12.
+The per-task fit's time stays with the FD Hessians. Cost: 2 containers, ~$0.05.
+
+## T50 · Range coverage of the paid-tier CPU fit (2026-11-11, `coverage.py`, `out_coverage.json`)
+
+Pre-registered in `coverage.py` before the run. Truth A (showcase), 20 surveys (seeds 101-120), N = 1,000, 12 per
+task, T = 10 (9 fitted), the product's run() (per-task fit, Newton finish, sandwich ranges), Modal CPU 4 cores, fit
+186 s mean. Parameter ranges: est ± 1.96 SE. Simulator ranges: 2.5-97.5 percentiles of 200 parameter draws, as users
+see them. Coverage with exact 95% CIs (Clopper-Pearson; ignores correlation within a survey, so optimistic).
+
+| group | covered | reading |
+|---|---|---|
+| shelf shares (20 SKUs + none) | 405 / 420 = 96.4% [94.2, 98.0] | **pass** |
+| diversion (3 SKUs removed, 20 destinations each) | 1,171 / 1,200 = 97.6% [96.5, 98.4] | **pass** (slightly wide) |
+| mean tastes (8 levels + price) | 167 / 180 = 92.8% [88.0, 96.1] | **pass** |
+| error shares (brand / flavor / pack) | 60 / 60 = 100% [94.0, 100] | pass (wide) |
+| taste spreads (9; none's held at 0, excluded) | 158 / 180 = 87.8% [82.1, 92.2] | **fail low**: too narrow |
+| none's mean | 3 / 20 = 15% [3.2, 37.9] | **fail**: biased |
+
+- None's mean is biased +0.32 (truth 0; SE 0.11): holding none's taste spread at zero (truth 0.8; not identified one
+  task at a time) shifts its mean to compensate. The none share: 16 / 20 inside its range, 0.15 pts low on average
+  (truth 7.11%). The product's note "shares and forecasts are unaffected" is close in size but not exact.
+- Spreads: estimates scatter more than their SEs say (price spread: SD of estimates 0.83, mean SE 0.35, on the log
+  scale) and run low (bias -0.1 to -0.6 on the log scale for 8 of 9). Misses concentrate in a few surveys (5-6 of 9
+  in seeds 102, 103, 106, 108).
+- The "cannot pin down every quantity" warning came back on 1 of 20 fits (seed 102), after the Newton finish.
+- Max |share error| per survey 0.32-0.82 pts.
+
+So the CPU fit's ranges on shares, diversion and mean tastes hold; ranges on taste spreads and on none's mean
+must not be shown as they are. Cost: 20 containers, ~70 container-min, ~$0.30.

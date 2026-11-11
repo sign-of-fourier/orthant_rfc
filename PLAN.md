@@ -77,6 +77,34 @@ T38 open.
 
 ### Open
 
+- **T50 · Range coverage of the paid-tier CPU fit (2026-11-11).** 20 surveys, truth A, 1,000 x 12, product run().
+  Pass: shelf shares 96.4% [94.2, 98.0], diversion 97.6% [96.5, 98.4], mean tastes 92.8% [88.0, 96.1], error shares
+  100%. Fail: taste spreads 87.8% [82.1, 92.2] (too narrow), none's mean 15% (biased +0.32 by holding none's spread
+  at 0; none share 80% covered, 0.15 pts low). Curvature warning back on 1 / 20. ~$0.30.
+  [Write-up](analysis/cpu_pertask/TEST.md#t50--range-coverage-of-the-paid-tier-cpu-fit-2026-11-11-coveragepy-out_coveragejson).
+- **T51 · Evaluation-only MVP scoring at 350K rows (pre-registered 2026-11-11).** d = 8-24, 2-factor correlation
+  with mixed signs, P(y | x) at the truth. **Bar not met**: the engine ("highest", dup_corr 0) has median log error
+  0.08-0.65 at d >= 12 and rows at p <= 0 that swamp the 350K sum; OVUS fastest (2-12 s) with summed error
+  indistinguishable from 0; state-of-the-art GHK most accurate (12-60 s at M = 256). Library scipy 1-6 h (the
+  user's timeout). After the run (local): the engine is near-exact on equicorrelated and matches OVUS on one positive
+  factor, so the result depends on structure; the user's holdout likely differs. Next: T51b on the user's fitted
+  correlation. ~$0.60. [Write-up](analysis/T51/TEST.md).
+- **T49 · Exact Hessian by autograd for the per-task fit (2026-11-11).** torch.func jacrev(grad) over small
+  respondent chunks vs the FD Hessian (44 gradients). Exact (9e-10 from FD) but on Modal 4 cores at N = 1,000 only
+  1.1-1.4x at J = 12 and 0.9-1.3x at J = 20 (local 2-core probe at N = 100: 1.5x). **KILL (marginal)**, under the
+  1.4x bar. ~$0.05. [Write-up](analysis/cpu_pertask/TEST.md#t49--exact-hessian-by-autograd-2026-11-11-hess_autograd_probepy-hess_autogradpy-out_hess_autogradjson).
+- **T48 · Drop the first Hessian from the per-task finish (2026-11-10).** Seed the Newton finish with L-BFGS-B's
+  curvature estimate instead of a finite-difference Hessian (44 evaluations). **KILL**: 6 / 6 cases (truths A / B,
+  12 and 20 per task) still needed the second Hessian: the estimate agrees with L-BFGS-B's own stop, so the finish
+  stops at once and the true H finds 0.4-1.4 nats left. Side finding: within 0.014 nats, SEs on ridge entries
+  (taste spreads, error shares, none's mean) move by 0.72-1.80x with where the finish stops. ~$0.10.
+  [Write-up](analysis/cpu_pertask/TEST.md#t48--drop-the-first-hessian-from-the-finish-2026-11-10-finish_h1py-out_finish_h1json).
+- **T47 · Warm start for the per-task CPU fit (2026-11-10).** Does an MNL start on the probit scale (B) or the
+  engine at resolution "low" with one common share level (C) cut GHK work vs the product's start (A, already MNL)?
+  1,000 x 12, 3 seeds, same optimum in every arm (within 0.07 nats at a common order). **KILL**: GHK evaluations
+  vs A, paired, B +0.7 [-6.9, +8.3], C +15.7 [+6.9, +24.4]; C wall +43 s [+24, +63] (order 0 puts the shared
+  error share near 0.2 of its true level). The two fixed Hessians are 88 of ~130 evaluations: time is there, not in
+  the start. Not scaled up. ~$0.05. [Write-up](analysis/cpu_pertask/TEST.md#t47--warm-start-for-the-per-task-fit-2026-11-10-warm_startpy-out_warm_startjson).
 - **T46 · Paid-tier CPU CBC fit: per-task likelihood (2026-11-10).** One (J−1)-dim GHK orthant per task, tastes
   folded into its covariance (composite likelihood, sandwich ranges), on Modal CPU (4 cores). 1,000 x 12 per task
   in 3.4 min, 1,000 x 20 in 8.1 min; shelf shares 0.08-0.17 pts from truth (2 truths). The "cannot pin down every
