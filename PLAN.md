@@ -82,6 +82,9 @@ T38 open.
   100%. Fail: taste spreads 87.8% [82.1, 92.2] (too narrow), none's mean 15% (biased +0.32 by holding none's spread
   at 0; none share 80% covered, 0.15 pts low). Curvature warning back on 1 / 20. ~$0.30.
   [Write-up](analysis/cpu_pertask/TEST.md#t50--range-coverage-of-the-paid-tier-cpu-fit-2026-11-11-coveragepy-out_coveragejson).
+- **T55 · Claims / concept tests: ordered-probit model vs raw top box (draft 2026-11-12).** Tutorial truth, 20
+  surveys x 3 conditions (random 4 of 8, uneven assignment by scale use, full); top-box error, coverage, width,
+  pairwise calls, leader. Kill rule as T52 (CI excludes 0). Local, ~45 min, $0. [Design](analysis/T55/TEST.md).
 - **T52 · CBC forecast vs HB logit: go / no-go, where the volume comes from, near-duplicates, 60-product scale
   (2026-11-12): PASS on every measure (CI excludes 0) except right calls and taken-from-competitors for distinct
   launches at N = 100 / 200.** Showcase N = 1,000: right calls 100% vs 79% (+21 [13, 30]), added-profit error 4.3% vs
