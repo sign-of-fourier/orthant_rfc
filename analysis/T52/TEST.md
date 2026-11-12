@@ -110,3 +110,24 @@ near-duplicate and distinct launches; at N = 100 / 200 passes on all but right c
 distinct launches. Claimable: on launches, our forecast's go / no-go calls, stated
 chances, added profit, ranges and source of volume are closer to the truth than HB logit's, most of all for line
 extensions and full shelves.
+
+## Note: logit truths (2026-11-12; `t52b.py`, `out/rows_b.json`, `out/summary_b.json`, `t52b.log`)
+
+User 2026-11-12: run it since it's free, keep as a note. Tutorial design, 5 surveys per truth at N = 300 (12 tasks of
+4 + none), fitted as production (diagonal tastes, brand / flavor / pack shares, 256 draws, HB logit 20,000 iterations;
+about 3 min per fit on the box). 8-product shelf with 3 line-extension pairs; each product in turn the launch, ours
+= its brand; hurdles as above; truth by 400,000 shoppers. 70 min, $0.
+
+- **ec**: error-component mixed logit (T37's kind; component SDs from T37's EC fit: brand 0.19, flavor 1.36, pack
+  1.43, none 1.69; Gumbel kernel). A market that switches by level, but not by our model's errors.
+- **s0**: mixed logit without error components: no switching beyond tastes; HB logit's own model.
+
+| truth | right calls | Brier | added-profit error % | truth in 95% range | cannibalization error, pts | all sources, pts |
+|---|---|---|---|---|---|---|
+| ec (n = 40) | 93% vs 94%: -0.6 [-6.9, +6.3] | 0.046 vs 0.043 | 8.2 vs 10.6: -2.4 [-5.7, +0.9] | 90% vs 63%: **+28 [5, 50]** | 2.7 vs 4.6: **-1.9 [-3.5, -0.2]** | 3.2 vs 4.4: **-1.2 [-2.3, -0.2]** |
+| s0 (n = 40) | 94% vs 98%: **-4.4 [-8.8, -0.6]** | 0.042 vs 0.017 | 8.3 vs 6.4: +1.9 [-1.2, +4.8] | 90% vs 78%: +13 [-5, 30] | 2.9 vs 2.4: +0.5 [-0.7, +1.7] | 3.3 vs 2.7: +0.6 [-0.2, +1.3] |
+
+Bold: CI excludes 0. Read: in a market that switches by level through a logit, our ranges hold far more often
+and cannibalization is closer; go / no-go calls and added profit tie. In a market with no switching (HB logit's
+own model), HB logit's calls are right a little more often (98% vs 94%) and the rest ties: the cost of
+estimating switching that isn't there, at N = 300.
