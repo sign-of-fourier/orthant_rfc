@@ -20,7 +20,7 @@ expect it, nothing measures it yet.
 |---|---|---|
 | [Learns how shoppers switch](#learns-how-shoppers-switch) | switching measured from the survey, no decision tree drawn up front | **shown** |
 | [Better at near-duplicates](#better-at-near-duplicates) | variants of the same product split share instead of stacking it | **shown** |
-| [Forecasts you can take to a hurdle](#forecasts-you-can-take-to-a-hurdle) | the volume or profit level is right, not just the ranking | **shown** on forecast error; hurdle flips untested |
+| [Forecasts you can take to a hurdle](#forecasts-you-can-take-to-a-hurdle) | the volume or profit level is right, and launch go / no-go calls with it | **shown** (T52: model-family truth) |
 | [Full-shelf studies](#full-shelf-studies) | 20–60 SKUs at once, estimates in minutes | **shown** at 20, partial at 60, untested at 100+ |
 | [Fewer respondents for small studies](#fewer-respondents-for-small-studies) | right answer at 50 respondents where the alternative plateaus | **partial** |
 | [One menu model at every size](#one-menu-model-at-every-size) | 6–30 linked menu items in one model, no switch point to get wrong | **partial**: shown against coded subsets, tie against serial cross-effects at 20–30, untested between |
@@ -61,8 +61,11 @@ Our profit and volume forecasts land within about 3% of the truth.
 **Sawtooth today.** Simulation over posterior draws forecasts 11–20% low on the range test (T34) and 7–9% low under
 correlated switching at 60 SKUs (T31). The usual remedy is calibrating to sales, which a new launch doesn't have.
 
-**Evidence.** T31, T34; the fitted logits that tie us on picks miss the level (−8 to +18%, T37). Open: no test yet
-shows a hurdle decision flipping.
+**Evidence.** T31, T34; the fitted logits that tie us on picks miss the level (−8 to +18%, T37). T52 (launch
+forecasts against hurdles 15-30% from the truth): go / no-go right 100% vs HB logit's 79% at N = 1,000 and 93% vs
+54% at 60 products; HB logit overstates a launch's added profit by 21-47% because it understates cannibalization of
+the brand's own products; HB's 95% ranges held 0-57% of the time, ours 93-100%. Truth from our model family;
+distinct launches at N = 100-200 tie on right calls.
 
 ## Full-shelf studies
 
