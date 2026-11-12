@@ -87,7 +87,7 @@ T38 open.
   launches at N = 100 / 200.** Showcase N = 1,000: right calls 100% vs 79% (+21 [13, 30]), added-profit error 4.3% vs
   21.6%, truth in range 100% vs 25%, source-of-volume error 1.8 vs 8.7 pts. 60 products (T41 fits, all line
   extensions): right calls 93% vs 54%, profit error 5.9% vs 47.2%, range 93% vs 0%. HB logit overstates added profit
-  (+21% / +47%) by understating cannibalization. Truth from our model family (caveat). Local, 46 min, $0.
+  (+21% / +47%) by understating cannibalization. Logit-truth note: `t52b.py`. Local, 46 min, $0.
   [Write-up](analysis/T52/TEST.md).
 - **T51 · Evaluation-only MVP scoring at 350K rows (pre-registered 2026-11-11).** d = 8-24, 2-factor correlation
   with mixed signs, P(y | x) at the truth. **Bar not met**: the engine ("highest", dup_corr 0) has median log error

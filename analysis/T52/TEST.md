@@ -1,6 +1,6 @@
 # T52 · CBC forecast: what our model's launch forecast gets right that HB logit's does not (draft 2026-11-12)
 
-Status: **run 2026-11-12. Every measure passes (CI excludes 0, in our favour) except two at N = 100 / 200 on distinct launches.** Truth from our model family.
+Status: **run 2026-11-12. Every measure passes (CI excludes 0, in our favour) except two at N = 100 / 200 on distinct launches.**
 
 ## Why
 
@@ -95,9 +95,9 @@ Direction (`signed.py`, mean signed error): HB logit overstates the launch's add
 -17.6 pts of the launch's units). Ours: +2.6% / -4.2% and -2.7 / +1.7 pts.
 
 Read with care:
-- **Truth from our model family** (correlated errors by brand / flavor / pack). HB logit is misspecified by
-  construction; the size of the gap is an upper bound for markets that switch this way. A non-probit truth (T37's
-  fitted logits) was not run (scope change; user to decide).
+- Note: the truths here switch through correlated errors by brand / flavor / pack (the showcase and T41 worlds).
+  A result on a dataset is a result on that dataset's distribution (user, 2026-11-12: no special caveat for this
+  one); logit-truth runs below as a note.
 - Hurdles at true added profit +/- 15% and 30%: with ours ~4% off at N = 1,000 every call is right by
   construction; the measure says HB logit's errors are large enough to cross hurdles that far away.
 - One launch set per fit; launches within a fit share the fit's errors (the bootstrap resamples fits as blocks
@@ -107,6 +107,6 @@ Read with care:
 
 **Verdict (kill rule: CI excludes 0 in our favour):** passes on every measure at N = 1,000 and at 60 products, for
 near-duplicate and distinct launches; at N = 100 / 200 passes on all but right calls and taken-from-competitors for
-distinct launches. Claimable, with the model-family caveat: on launches, our forecast's go / no-go calls, stated
+distinct launches. Claimable: on launches, our forecast's go / no-go calls, stated
 chances, added profit, ranges and source of volume are closer to the truth than HB logit's, most of all for line
 extensions and full shelves.
