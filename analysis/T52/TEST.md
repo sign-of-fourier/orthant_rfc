@@ -1,6 +1,6 @@
 # T52 · CBC forecast: what our model's launch forecast gets right that HB logit's does not (draft 2026-11-12)
 
-Status: **draft. Kill criteria to be set by the user; nothing runs until they are.**
+Status: **run 2026-11-12. Every measure passes (CI excludes 0, in our favour) except two at N = 100 / 200 on distinct launches.** Truth from our model family.
 
 ## Why
 
@@ -65,3 +65,48 @@ Reported separately at N = 1,000 (1 fit) and N = 100 / 200 (10 fits).
 
 Local, CPU, no new fits: 11 fits x 20 launches x 2 forecast calls (base and scenario share all three models) at
 ~0.4 s (GHK at J = 20) to a few seconds each: minutes. $0.
+
+## Results (2026-11-12; `t52.py`, `signed.py`, `out/rows.json`, `out/summary.json`, `out/signed.json`, `t52.log`)
+
+Ran as designed: 11 showcase fits x 20 launches x 4 hurdles, 5 T41 fits x 6 launches x 4 hurdles; 46 min on the
+CPU box, $0. Card check: the shipped forecast card's hurdle chance equals the script's (0.19 = 0.19). Every T41
+launch has a same brand-flavor product on the shelf (the other pack), so world B is near-duplicates only. A
+simulator bug surfaced on the N = 100 refits (a parameter draw with near-zero own-product variance could not be
+factored); fixed in conjoint 379b497 (jitter only for draws that fail), then the run resumed.
+
+Mean, 95% CI by bootstrap (fits resampled, launches within). Ours vs HB logit; diff = ours - HB.
+
+| group | n | right calls | Brier | added-profit error, % of truth | truth in 95% range | source-of-volume error, pts of launch units |
+|---|---|---|---|---|---|---|
+| showcase N = 1,000, all | 20 | 100% vs 79% [70, 88]: +21 [13, 30] | 0.003 vs 0.20 | 4.3 vs 21.6: -17 [-24, -11] | 100% vs 25% | 1.8 vs 8.7: -6.9 [-8.4, -5.4] |
+| ... near-duplicate | 8 | 100% vs 69%: +31 [16, 44] | 0.002 vs 0.31 | 4.7 vs 31.5: -27 [-36, -18] | 100% vs 0% | 1.9 vs 11.7: -9.9 [-11.2, -8.8] |
+| ... distinct | 12 | 100% vs 85%: +15 [4, 25] | 0.003 vs 0.13 | 4.0 vs 14.9: -11 [-18, -4] | 100% vs 42% | 1.8 vs 6.7: -4.9 [-6.5, -3.4] |
+| showcase N = 100 / 200, all | 200 | 88% vs 77%: +11 [5, 17] | 0.09 vs 0.17 | 14.3 vs 23.2: -8.9 [-12.0, -5.6] | 93% vs 57% | 5.0 vs 8.9: -3.8 [-4.6, -3.0] |
+| ... near-duplicate | 80 | 90% vs 72%: +18 [10, 25] | 0.08 vs 0.24 | 14.0 vs 29.7: -16 [-21, -10] | 95% vs 45% | 4.8 vs 10.9: -6.0 [-7.0, -5.0] |
+| ... distinct | 120 | 87% vs 81%: +6 [-0.4, 13] **(fails)** | 0.09 vs 0.13 | 14.5 vs 18.9: -4.4 [-7.8, -0.9] | 91% vs 64% | 5.2 vs 7.5: -2.4 [-3.3, -1.3] |
+| T41 60 products (all near-duplicate) | 30 | 93% vs 54%: +38 [32, 44] | 0.05 vs 0.45 | 5.9 vs 47.2: -41 [-48, -34] | 93% vs 0% | 2.2 vs 15.4: -13 [-15, -11] |
+
+Source of volume split (diff, pts): cannibalization of our own products -9.3 (N = 1,000), -6.5 (N = 100 / 200),
+-14.9 (60 products); taken from competitors -8.6, -3.4, -20.3; new to the category -2.9, -1.6, -4.2. One more
+failure: taken from competitors on distinct launches at N = 100 / 200, -1.5 [-3.7, +0.8].
+
+Direction (`signed.py`, mean signed error): HB logit overstates the launch's added profit (+20.6% showcase N =
+1,000, +46.7% at 60 products) because it understates the cannibalization of the brand's own products (-12.0 and
+-17.6 pts of the launch's units). Ours: +2.6% / -4.2% and -2.7 / +1.7 pts.
+
+Read with care:
+- **Truth from our model family** (correlated errors by brand / flavor / pack). HB logit is misspecified by
+  construction; the size of the gap is an upper bound for markets that switch this way. A non-probit truth (T37's
+  fitted logits) was not run (scope change; user to decide).
+- Hurdles at true added profit +/- 15% and 30%: with ours ~4% off at N = 1,000 every call is right by
+  construction; the measure says HB logit's errors are large enough to cross hurdles that far away.
+- One launch set per fit; launches within a fit share the fit's errors (the bootstrap resamples fits as blocks
+  where there are several; N = 1,000 is one fit, so its CI is over launches only).
+- Time: forecast shares 8.5 s per launch at 20 products on this box (both models, base and scenario, 201 rows),
+  18 s at 60 products (simulated shoppers).
+
+**Verdict (kill rule: CI excludes 0 in our favour):** passes on every measure at N = 1,000 and at 60 products, for
+near-duplicate and distinct launches; at N = 100 / 200 passes on all but right calls and taken-from-competitors for
+distinct launches. Claimable, with the model-family caveat: on launches, our forecast's go / no-go calls, stated
+chances, added profit, ranges and source of volume are closer to the truth than HB logit's, most of all for line
+extensions and full shelves.

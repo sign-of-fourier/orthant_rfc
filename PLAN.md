@@ -82,11 +82,13 @@ T38 open.
   100%. Fail: taste spreads 87.8% [82.1, 92.2] (too narrow), none's mean 15% (biased +0.32 by holding none's spread
   at 0; none share 80% covered, 0.15 pts low). Curvature warning back on 1 / 20. ~$0.30.
   [Write-up](analysis/cpu_pertask/TEST.md#t50--range-coverage-of-the-paid-tier-cpu-fit-2026-11-11-coveragepy-out_coveragejson).
-- **T52 · CBC forecast vs HB logit: go / no-go, where the volume comes from, near-duplicates, 60-product scale (draft 2026-11-12).** Showcase fit (N = 1,000)
-  and T44's N = 100 / 200 refits, no new fits; each of 20 products as the launch, ours = its brand, hurdles at true
-  added profit x 0.7 / 0.85 / 1.15 / 1.3; go if the stated chance >= 50%. Right calls, Brier, added-profit error,
-  coverage, cannibalization / source-of-volume error by launch type, T41 60-product fits as the scale arm. Kill: CI
-  excludes 0 (user). Local, $0. [Design](analysis/T52/TEST.md).
+- **T52 · CBC forecast vs HB logit: go / no-go, where the volume comes from, near-duplicates, 60-product scale
+  (2026-11-12): PASS on every measure (CI excludes 0) except right calls and taken-from-competitors for distinct
+  launches at N = 100 / 200.** Showcase N = 1,000: right calls 100% vs 79% (+21 [13, 30]), added-profit error 4.3% vs
+  21.6%, truth in range 100% vs 25%, source-of-volume error 1.8 vs 8.7 pts. 60 products (T41 fits, all line
+  extensions): right calls 93% vs 54%, profit error 5.9% vs 47.2%, range 93% vs 0%. HB logit overstates added profit
+  (+21% / +47%) by understating cannibalization. Truth from our model family (caveat). Local, 46 min, $0.
+  [Write-up](analysis/T52/TEST.md).
 - **T51 · Evaluation-only MVP scoring at 350K rows (pre-registered 2026-11-11).** d = 8-24, 2-factor correlation
   with mixed signs, P(y | x) at the truth. **Bar not met**: the engine ("highest", dup_corr 0) has median log error
   0.08-0.65 at d >= 12 and rows at p <= 0 that swamp the 350K sum; OVUS fastest (2-12 s) with summed error
