@@ -82,6 +82,12 @@ T38 open.
   100%. Fail: taste spreads 87.8% [82.1, 92.2] (too narrow), none's mean 15% (biased +0.32 by holding none's spread
   at 0; none share 80% covered, 0.15 pts low). Curvature warning back on 1 / 20. ~$0.30.
   [Write-up](analysis/cpu_pertask/TEST.md#t50--range-coverage-of-the-paid-tier-cpu-fit-2026-11-11-coveragepy-out_coveragejson).
+- **T56 · CBC respondent covariates (C4): recovery, and group shares vs HB logit filtered to the group (2026-11-12):
+  PASS after a registered rerun; ranges ahead, error a tie.** First run (chi-square joint test): no-effect region
+  flagged in 3 of 20 (limit 10%). Rerun with the test read as F, fresh seeds: 0 of 20; power 100% (age) / 90% (user);
+  non-zero effects covered 94.5%. Group-share ranges hold the truth 97% vs 89% (+8 [5, 12]); heavy-minus-light ranges
+  95% / 89% vs 53% / 60% (+29 [17, 41] on the rerun). Error ties on both. Modal CPU, 2 x 20 surveys.
+  [Write-up](analysis/T56/TEST.md).
 - **T55 · Claims / concept tests: ordered-probit model vs raw top box (2026-11-12): model ahead on error, width and
   pairs told apart in every condition.** Random 4 of 8: error 2.4 vs 3.0 pts, ranges 21% narrower and holding 96%,
   pairs called right 67% vs 55%. Uneven assignment: error 3.4 vs 6.7, ranges hold 84% vs 57%, wrong calls 0.8% vs

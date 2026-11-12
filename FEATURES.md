@@ -21,6 +21,7 @@ expect it, nothing measures it yet.
 | [Learns how shoppers switch](#learns-how-shoppers-switch) | switching measured from the survey, no decision tree drawn up front | **shown** |
 | [Better at near-duplicates](#better-at-near-duplicates) | variants of the same product split share instead of stacking it | **shown** |
 | [Forecasts you can take to a hurdle](#forecasts-you-can-take-to-a-hurdle) | the volume or profit level is right, and launch go / no-go calls with it | **shown** (T52) |
+| [Group readouts you can trust](#group-readouts-you-can-trust) | shares and differences for groups (age, heavy users) with ranges that hold the truth | **shown** on ranges, tie on error (T56) |
 | [Full-shelf studies](#full-shelf-studies) | 20–60 SKUs at once, estimates in minutes | **shown** at 20, partial at 60, untested at 100+ |
 | [Fewer respondents for small studies](#fewer-respondents-for-small-studies) | right answer at 50 respondents where the alternative plateaus | **partial** |
 | [One menu model at every size](#one-menu-model-at-every-size) | 6–30 linked menu items in one model, no switch point to get wrong | **partial**: shown against coded subsets, tie against serial cross-effects at 20–30, untested between |
@@ -65,6 +66,21 @@ correlated switching at 60 SKUs (T31). The usual remedy is calibrating to sales,
 forecasts against hurdles 15-30% from the truth): go / no-go right 100% vs HB logit's 79% at N = 1,000 and 93% vs
 54% at 60 products; HB logit overstates a launch's added profit by 21-47% because it understates cannibalization of
 the brand's own products; HB's 95% ranges held 0-57% of the time, ours 93-100%. Distinct launches at N = 100-200 tie on right calls.
+
+## Group readouts you can trust
+
+**What you get.** Respondent covariates (age, usage, region) go into the model itself, so each group's shares, and
+the difference between two groups, come with ranges that account for the group being a sample. A joint test says
+whether each covariate moves tastes at all.
+
+**Sawtooth today.** HB can take covariates in the upper level; the usual group readout filters respondent utilities
+to the group and averages them, with ranges from the posterior draws.
+
+**Evidence.** T56 (two runs of 20 surveys, N = 300, a known truth with age and heavy-user effects and a no-effect
+region): against HB logit utilities filtered to the group, group-share ranges hold the truth 97% vs 89% (+8 pts
+[5, 12]) and heavy-minus-light ranges 89% vs 60% (+29 [17, 41]); the filtered ranges are too narrow. Share error ties.
+Joint test: power 100% / 90%, no-effect covariate flagged 0 of 20 (F version; the plain chi-square flagged 3 of 20).
+HB with covariates in its upper level (Sawtooth's option) is not tested; the comparison is the filtered readout.
 
 ## Full-shelf studies
 
