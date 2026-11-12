@@ -1,4 +1,4 @@
-# T52 · Does the forecast's go / no-go call differ from HB logit's, and which is right? (draft 2026-11-12)
+# T52 · CBC forecast: what our model's launch forecast gets right that HB logit's does not (draft 2026-11-12)
 
 Status: **draft. Kill criteria to be set by the user; nothing runs until they are.**
 
@@ -10,6 +10,11 @@ it. The level edge is already shown (E4: our forecast within ~3%, HB logit over 
 Untested: whether that edge changes a launch decision. This test answers: when a brand asks "does this launch add
 at least $X profit a year?", how often is each model's call right?
 
+Scope (user, 2026-11-12): not only accuracy. The question is what the forecast tells a brand that HB logit's does
+not: where the launch's volume comes from (switching, cannibalization of our own products), whether near-duplicates
+(line extensions) are handled, and whether it runs at shelf scale. Module: CBC (the forecast card in the CBC
+simulator).
+
 ## World (no new fits)
 
 - Showcase fit (20 products, N = 1,000, H100) and T44 Step 1's refits at N = 100 and N = 200 (5 each, CPU), all with
@@ -17,6 +22,10 @@ at least $X profit a year?", how often is each model's call right?
 - Launches: each of the 20 showcase products in turn is the launch; base = the other 19; ours = the launch's brand
   (portfolio view), so added profit nets out cannibalization of our own products. Unit cost: one per-unit cost for
   all (0.8), price as on the showcase shelf. Market: 1,000,000 shoppers x 12 purchases a year.
+- Launch types, reported apart: near-duplicate (another product of the same brand and flavor is on the base shelf,
+  e.g. a new pack) and distinct (no same brand-flavor product on the base).
+- Scale arm: T41's 60-product fits (5 `uneven` surveys, N = 1,000, H100, with HB logit; saved in
+  `analysis/T41/out/`), the same launches and hurdles on a 60-product shelf (simulated shoppers, not GHK).
 - Hurdles per launch: true added profit x 0.7, 0.85, 1.15, 1.3 (each decision has a right answer; at x 1.0 there
   is none). 20 launches x 4 hurdles = 80 decisions per fit; 11 fits.
 
@@ -32,15 +41,18 @@ at least $X profit a year?", how often is each model's call right?
 2. Stated chance vs outcome: Brier score of the chance (lower is better).
 3. Added profit error: absolute error in $ and as % of the truth, per launch.
 4. Range coverage: share of launches whose true added profit lies inside each model's 95% range.
+5. Where the volume comes from (the information measures): per launch, absolute error in units lost by our existing
+   products (cannibalization), taken from competitors, and new to the category, each as points of the launch's
+   true units; near-duplicate and distinct launches apart. This is where switching should show.
+6. Scale: forecast time per scenario at 20 and 60 products; measures 1-5 on the 60-product arm.
 
 Reported separately at N = 1,000 (1 fit) and N = 100 / 200 (10 fits).
 
-## Kill criteria (user to set)
+## Kill criteria (user, 2026-11-12: statistical significance)
 
-Proposed, for the user to accept or change:
-- Claim "right go / no-go more often than HB logit" only if (1) Chosŏn minus HB logit >= ___ points with the CI
-  excluding 0, at N = 1,000 and pooled N = 100 / 200 reported apart.
-- If (1) fails, the level claim (E4) stands alone and the screen makes no decision claim.
+- Each measure (1, 2, 3, 5; per launch type and per size) supports a claim only if Chosŏn minus HB logit is in our
+  favour with its 95% CI excluding 0. No minimum size; the size is reported with the claim.
+- A measure that fails gets no claim; the others stand on their own. The level claim (E4) stands regardless.
 
 ## Known risks
 
