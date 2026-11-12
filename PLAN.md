@@ -82,6 +82,10 @@ T38 open.
   100%. Fail: taste spreads 87.8% [82.1, 92.2] (too narrow), none's mean 15% (biased +0.32 by holding none's spread
   at 0; none share 80% covered, 0.15 pts low). Curvature warning back on 1 / 20. ~$0.30.
   [Write-up](analysis/cpu_pertask/TEST.md#t50--range-coverage-of-the-paid-tier-cpu-fit-2026-11-11-coveragepy-out_coveragejson).
+- **T52 · Forecast go / no-go: Chosŏn vs HB logit against a hurdle (draft 2026-11-12).** Showcase fit (N = 1,000)
+  and T44's N = 100 / 200 refits, no new fits; each of 20 products as the launch, ours = its brand, hurdles at true
+  added profit x 0.7 / 0.85 / 1.15 / 1.3; go if the stated chance >= 50%. Right calls, Brier, added-profit error,
+  coverage. Kill criteria pending (user). Local, $0. [Design](analysis/T52/TEST.md).
 - **T51 · Evaluation-only MVP scoring at 350K rows (pre-registered 2026-11-11).** d = 8-24, 2-factor correlation
   with mixed signs, P(y | x) at the truth. **Bar not met**: the engine ("highest", dup_corr 0) has median log error
   0.08-0.65 at d >= 12 and rows at p <= 0 that swamp the 350K sum; OVUS fastest (2-12 s) with summed error
@@ -96,6 +100,8 @@ T38 open.
   strong correlations) the projection leaves R singular (min eig 1e-8, cond 5.5e8) and the engine beats OVUS, AUC
   +0.00019 [+0.00011, +0.00027], a third of OVUS's gap to the oracle; ties on well-conditioned R. Reproduces the
   user's finding; the engine's evaluation edge is on projected / near-singular fitted correlations.
+  **Inconclusive (user, 2026-11-12):** parts look right but something in T51b-d is wrong, not yet found. Not
+  written into FEATURES.md / MODELS.md; not pursued further for now.
 - **T49 · Exact Hessian by autograd for the per-task fit (2026-11-11).** torch.func jacrev(grad) over small
   respondent chunks vs the FD Hessian (44 gradients). Exact (9e-10 from FD) but on Modal 4 cores at N = 1,000 only
   1.1-1.4x at J = 12 and 0.9-1.3x at J = 20 (local 2-core probe at N = 100: 1.5x). **KILL (marginal)**, under the
