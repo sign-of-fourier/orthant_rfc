@@ -22,6 +22,7 @@ expect it, nothing measures it yet.
 | [Better at near-duplicates](#better-at-near-duplicates) | variants of the same product split share instead of stacking it | **shown** |
 | [Forecasts you can take to a hurdle](#forecasts-you-can-take-to-a-hurdle) | the volume or profit level is right, and launch go / no-go calls with it | **shown** (T52) |
 | [Group readouts you can trust](#group-readouts-you-can-trust) | shares and differences for groups (age, heavy users) with ranges that hold the truth | **shown** on ranges, tie on error (T56) |
+| [Volume that moves with price](#volume-that-moves-with-price) | volumetric CBC with budgets: how much a price change or launch grows the category, not only who takes share | **shown** (T54) |
 | [Segments that predict](#segments-that-predict) | groups at the level of detail you choose, fitted on our model: held-out choices closer than latent class logit in T53; where groups were not clearly separated, no harm (ties HB logit) while latent class logit fell behind | **shown** (T53) |
 | [Full-shelf studies](#full-shelf-studies) | 20–60 SKUs at once, estimates in minutes | **shown** at 20, partial at 60, untested at 100+ |
 | [Fewer respondents for small studies](#fewer-respondents-for-small-studies) | right answer at 50 respondents where the alternative plateaus | **partial** |
@@ -82,6 +83,19 @@ region): against HB logit utilities filtered to the group, group-share ranges ho
 [5, 12]) and heavy-minus-light ranges 89% vs 60% (+29 [17, 41]); the filtered ranges are too narrow. Share error ties.
 Joint test: power 100% / 90%, no-effect covariate flagged 0 of 20 (F version; the plain chi-square flagged 3 of 20).
 HB with covariates in its upper level (Sawtooth's option) is not tested; the comparison is the filtered readout.
+
+## Volume that moves with price
+
+**What you get.** Volumetric CBC fitted with each respondent's budget: unspent money is the option to buy nothing
+more, extra units lose appeal, and switching between similar products is learned. Scenarios show units, revenue,
+the category total and how a price change or a launch moves it, with ranges.
+
+**Sawtooth today.** Their documented approach: HB logit on the allocations with a None row (max volume minus units
+bought), volume = share x max volume.
+
+**Evidence.** T54 (20 surveys, a budget truth with satiation and switching), units per respondent, truth / ours /
+Sawtooth's approach: price cut +0.257 / +0.259 / +0.142; every price +20% -0.498 / -0.506 / -0.341; launch incremental
++0.111 / +0.108 / +0.180. Units per product closer than both Sawtooth's approach and MDCEV. Ranges cover 85-100%.
 
 ## Segments that predict
 
