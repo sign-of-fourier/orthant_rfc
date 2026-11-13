@@ -22,7 +22,7 @@ expect it, nothing measures it yet.
 | [Better at near-duplicates](#better-at-near-duplicates) | variants of the same product split share instead of stacking it | **shown** |
 | [Forecasts you can take to a hurdle](#forecasts-you-can-take-to-a-hurdle) | the volume or profit level is right, and launch go / no-go calls with it | **shown** (T52) |
 | [Group readouts you can trust](#group-readouts-you-can-trust) | shares and differences for groups (age, heavy users) with ranges that hold the truth | **shown** on ranges, tie on error (T56) |
-| [Segments that predict](#segments-that-predict) | latent classes fitted on our model: held-out choices and class shares closer than latent class logit | **shown** (T53) |
+| [Segments that predict](#segments-that-predict) | groups at the level of detail you choose, fitted on our model: held-out choices closer than latent class logit, more so when people within a group differ | **shown** (T53) |
 | [Full-shelf studies](#full-shelf-studies) | 20–60 SKUs at once, estimates in minutes | **shown** at 20, partial at 60, untested at 100+ |
 | [Fewer respondents for small studies](#fewer-respondents-for-small-studies) | right answer at 50 respondents where the alternative plateaus | **partial** |
 | [One menu model at every size](#one-menu-model-at-every-size) | 6–30 linked menu items in one model, no switch point to get wrong | **partial**: shown against coded subsets, tie against serial cross-effects at 20–30, untested between |
@@ -85,7 +85,8 @@ HB with covariates in its upper level (Sawtooth's option) is not tested; the com
 
 ## Segments that predict
 
-**What you get.** Latent classes fitted on our model: each class has its own tastes, and the spread within a class
+**What you get.** The market summarised as the number of groups you choose (a resolution, not a count of real
+segments: tastes blend between groups), fitted on our model: each class has its own tastes, and the spread within a class
 and how shoppers switch carry over. Each class's size comes with a range, each respondent gets their chance of
 being in each class, and the simulator shows shares per class.
 
