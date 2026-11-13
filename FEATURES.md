@@ -22,6 +22,7 @@ expect it, nothing measures it yet.
 | [Better at near-duplicates](#better-at-near-duplicates) | variants of the same product split share instead of stacking it | **shown** |
 | [Forecasts you can take to a hurdle](#forecasts-you-can-take-to-a-hurdle) | the volume or profit level is right, and launch go / no-go calls with it | **shown** (T52) |
 | [Group readouts you can trust](#group-readouts-you-can-trust) | shares and differences for groups (age, heavy users) with ranges that hold the truth | **shown** on ranges, tie on error (T56) |
+| [Segments that predict](#segments-that-predict) | latent classes fitted on our model: held-out choices and class shares closer than latent class logit | **shown** (T53) |
 | [Full-shelf studies](#full-shelf-studies) | 20–60 SKUs at once, estimates in minutes | **shown** at 20, partial at 60, untested at 100+ |
 | [Fewer respondents for small studies](#fewer-respondents-for-small-studies) | right answer at 50 respondents where the alternative plateaus | **partial** |
 | [One menu model at every size](#one-menu-model-at-every-size) | 6–30 linked menu items in one model, no switch point to get wrong | **partial**: shown against coded subsets, tie against serial cross-effects at 20–30, untested between |
@@ -81,6 +82,22 @@ region): against HB logit utilities filtered to the group, group-share ranges ho
 [5, 12]) and heavy-minus-light ranges 89% vs 60% (+29 [17, 41]); the filtered ranges are too narrow. Share error ties.
 Joint test: power 100% / 90%, no-effect covariate flagged 0 of 20 (F version; the plain chi-square flagged 3 of 20).
 HB with covariates in its upper level (Sawtooth's option) is not tested; the comparison is the filtered readout.
+
+## Segments that predict
+
+**What you get.** Latent classes fitted on our model: each class has its own tastes, and the spread within a class
+and how shoppers switch carry over. Each class's size comes with a range, each respondent gets their chance of
+being in each class, and the simulator shows shares per class.
+
+**Sawtooth today.** The Latent Class module fits a mixture of logits: classes with their own tastes, no spread
+within a class, independent errors.
+
+**Evidence.** T53 (2 x 20 surveys, N = 300, a known truth of three classes sized 50 / 30 / 20%), against latent class
+logit: held-out choices ahead in both truths (+3.2 log-likelihood per 300 respondents [1.5, 4.8] and [1.7, 4.7]);
+with shared switching, class shares 1.9 vs 2.5 pts from truth (-0.5 [-0.9, -0.2]) and market shares 0.9 vs 1.4
+(-0.4 [-0.6, -0.3]); class sizes covered 95%. Where each class switches its own way, shares tie. Fitting switching
+by class bought nothing. BIC picks too few classes for our model (2 of 3 in 16 of 20), so the screen shows BIC
+without choosing for you.
 
 ## Full-shelf studies
 
