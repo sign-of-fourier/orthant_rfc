@@ -82,6 +82,12 @@ T38 open.
   100%. Fail: taste spreads 87.8% [82.1, 92.2] (too narrow), none's mean 15% (biased +0.32 by holding none's spread
   at 0; none share 80% covered, 0.15 pts low). Curvature warning back on 1 / 20. ~$0.30.
   [Write-up](analysis/cpu_pertask/TEST.md#t50--range-coverage-of-the-paid-tier-cpu-fit-2026-11-11-coveragepy-out_coveragejson).
+- **T54 · Volumetric CBC: MDCP (C9) vs Sawtooth's volumetric approach and MDCEV (2026-11-13): gate PASS; Sawtooth's
+  approach caught on category response.** Money-budget truth with satiation and switching. Truth / ours / Sawtooth's:
+  price cut +0.257 / +0.259 / +0.142 units per respondent; +20% prices -0.498 / -0.506 / -0.341; launch incremental
+  +0.111 / +0.108 / +0.180 (CIs exclude 0 on each). Per-product units ahead of both (vs MDCEV 0.023 vs 0.050, near-
+  duplicates); category responses tie MDCEV. One truth, built with budgets (their setup assumes a fixed total).
+  Ranges cover 85-100%. Modal CPU, 20 surveys. [Write-up](analysis/T54/TEST.md).
 - **T53 · Latent class probit (C2) vs latent class logit (2026-11-13): gate PASS (A); ahead on held-out choices, by ~10x more with more spread in a class (C).**
   Shared switching: sizes covered 95%, adjusted Rand 0.59 (gate 85% / 0.5). Against latent class logit: held-out LL
   +3.2 [1.5, 4.8]; class shares 1.9 vs 2.5 pts (-0.5 [-0.9, -0.2]); market shares 0.9 vs 1.4 pts
