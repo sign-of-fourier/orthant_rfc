@@ -23,6 +23,7 @@ B = np.array([[1.2, 0.2, -0.8, 0.3, -0.2, 0.1, 0.3, -0.8, 0.0],      # brand-led
               [0.0, 0.0, 0.0, 1.2, -0.6, 0.6, 0.6, -2.2, 0.3],       # flavour seekers, price-sensitive
               [-0.3, 0.5, 0.2, -0.2, 0.0, -0.3, -0.2, -3.0, -0.5]])  # cheapest wins
 SD = 0.3                                                             # spread within a class, every taste
+SD_C = 0.8                                                           # condition C (registered 2026-11-13): more spread
 SH_SHARED = dict(brand=0.15, flavor=0.40, pack=0.10, product=0.35)   # the tutorial's switching
 SH_BY = [dict(brand=0.45, flavor=0.10, pack=0.10, product=0.35),     # condition B: each class its own
          dict(brand=0.05, flavor=0.50, pack=0.10, product=0.35),
@@ -47,8 +48,9 @@ except ImportError:
 
 def truths(cond):
     from conjoint.cbc.simulate import Truth
-    sh = [SH_SHARED] * S_TRUE if cond == "A" else SH_BY
-    return [Truth(b=list(B[s]), sd=[SD] * B.shape[1], shares=dict(sh[s])) for s in range(S_TRUE)]
+    sh = SH_BY if cond == "B" else [SH_SHARED] * S_TRUE
+    sd = SD_C if cond == "C" else SD
+    return [Truth(b=list(B[s]), sd=[sd] * B.shape[1], shares=dict(sh[s])) for s in range(S_TRUE)]
 
 
 def survey(cond, seed):
@@ -114,7 +116,7 @@ def score(cond, seed):
     post = resp[d.names].to_numpy(float)
     lcp = {S_TRUE: dict(res=res["classes"], mem=resp[[f"p(class {s + 1})" for s in range(S_TRUE)]].to_numpy())}
     # BIC over S (condition A), or the by-class switching fit (condition B)
-    extra = [(2, "shared"), (4, "shared")] if cond == "A" else [(S_TRUE, "by class")]
+    extra = {"A": [(2, "shared"), (4, "shared")], "B": [(S_TRUE, "by class")], "C": []}[cond]
     fits = {}
     for S, swx in extra:
         f = latent.fit(Df, spec, S, th1, post, switching=swx, log=lambda *_: None)
@@ -217,7 +219,7 @@ if app is not None:
 
     @app.local_entrypoint()
     def main(surveys: int = SURVEYS, tiny: bool = False, conds: str = "AB", mid: bool = False):
-        calls = [one.spawn(c, s + (100 if c == "B" else 0) + (900 if mid else 0), tiny, mid)
+        calls = [one.spawn(c, s + dict(A=0, B=100, C=200)[c] + (900 if mid else 0), tiny, mid)
                  for c in conds for s in range(surveys)]
         out = []
         for c in calls:
@@ -228,8 +230,9 @@ if app is not None:
         if tiny or mid:
             print(json.dumps(out, indent=1)[:9000])
             return
-        (HERE / "out.json").write_text(json.dumps(out, indent=1))
-        summary(out)
+        tag = "" if conds == "AB" else "_" + conds.lower()
+        (HERE / f"out{tag}.json").write_text(json.dumps(out, indent=1))
+        summary(out, tag)
 
 
 def ci(x):
@@ -238,9 +241,9 @@ def ci(x):
     return [round(float(x.mean()), 4), round(float(x.mean() - 1.96 * se), 4), round(float(x.mean() + 1.96 * se), 4)]
 
 
-def summary(out):
+def summary(out, tag=""):
     res = {}
-    for cond in ("A", "B"):
+    for cond in ("A", "B", "C"):
         o = [r for r in out if r["cond"] == cond]
         if not o:
             continue
@@ -271,7 +274,7 @@ def summary(out):
                 bic_prefers_by_class=sum(r["bic_by_class"]["by_class"] < r["bic_by_class"]["shared"] for r in o))
         res[cond] = x
     print(json.dumps(res, indent=1))
-    (HERE / "summary.json").write_text(json.dumps(res, indent=1))
+    (HERE / f"summary{tag}.json").write_text(json.dumps(res, indent=1))
     return res
 
 

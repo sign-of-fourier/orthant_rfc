@@ -82,12 +82,14 @@ T38 open.
   100%. Fail: taste spreads 87.8% [82.1, 92.2] (too narrow), none's mean 15% (biased +0.32 by holding none's spread
   at 0; none share 80% covered, 0.15 pts low). Curvature warning back on 1 / 20. ~$0.30.
   [Write-up](analysis/cpu_pertask/TEST.md#t50--range-coverage-of-the-paid-tier-cpu-fit-2026-11-11-coveragepy-out_coveragejson).
-- **T53 · Latent class probit (C2) vs latent class logit (2026-11-13): gate PASS; ahead on held-out choices.**
+- **T53 · Latent class probit (C2) vs latent class logit (2026-11-13): gate PASS (A); ahead on held-out choices, by ~10x more with more spread in a class (C).**
   Shared switching: sizes covered 95%, adjusted Rand 0.59 (gate 85% / 0.5). Against latent class logit: held-out LL
   +3.2 [1.5, 4.8]; class shares 1.9 vs 2.5 pts (-0.5 [-0.9, -0.2]); market shares 0.9 vs 1.4 pts
   (-0.4 [-0.6, -0.3]); Rand +0.02 [0.00, 0.04]. Truth with switching by class: held-out +3.2 [1.7, 4.7], the rest tie;
   by-class switching buys nothing (0 of 20 BIC). BIC under-picks S for the probit (2 in 16 of 20, truth 3). Modal
-  CPU, 2 x 20 surveys. [Write-up](analysis/T53/TEST.md).
+  CPU, 2 x 20 surveys. Condition C (registered after, spread within class 0.8): held-out +32.7 [29.2, 36.2] (grows
+  ~10x; LC logit hit rate 45.9% vs 51.0%), market shares -0.6 [-0.8, -0.4], Rand +0.07; gate fails there (sizes
+  covered 75%, Rand 0.29: classes overlap; size ranges too narrow). [Write-up](analysis/T53/TEST.md).
 - **T56 · CBC respondent covariates (C4): recovery, and group shares vs HB logit filtered to the group (2026-11-12):
   PASS after a registered rerun; ranges ahead, error a tie.** First run (chi-square joint test): no-effect region
   flagged in 3 of 20 (limit 10%). Rerun with the test read as F, fresh seeds: 0 of 20; power 100% (age) / 90% (user);

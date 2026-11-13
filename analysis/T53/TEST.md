@@ -54,6 +54,16 @@ logit-mixture start), and a small class could run its tastes to infinity (now bo
 attribute's range, flagged when hit). After the fixes, on those 4 surveys: held-out LL ahead or tied in 3,
 behind in 1; BIC chose 2 classes, not 3, in both condition A surveys.
 
+## Condition C (registered 2026-11-13, after the A / B results, before its run)
+
+User, 2026-11-13: test where the edge should grow. Latent class logit assumes everyone in a class has the same
+tastes; condition C keeps condition A's truth (shared switching, same classes and means) with the spread within a
+class raised from 0.3 to 0.8 on every taste. 20 surveys, seeds 200-219, the same fits as condition A without the
+extra S = 2 / 4 probit fits (BIC over S is not asked here). Same measures and claim rule (paired 95% CI against latent
+class logit excludes 0 in our favour); gate as condition A. Question: does the edge over latent class logit grow
+from condition A? Compared descriptively (A and C are different surveys); a growth claim needs C's CI above A's mean.
+Output: `out_c.json`, `summary_c.json`, `run_c.txt`.
+
 ## Results (2026-11-13; `summary.json`, `out.json`, `run.txt`)
 
 All 40 surveys ran; every fit converged. Fit time per survey on Modal CPU (4 cores): latent class probit S = 3
@@ -90,3 +100,34 @@ to choose S for the user.
 **By-class switching (condition B): no claim.** Against shared switching, held-out LL -1.0 [-2.2, 0.2], class
 shares +0.35 pts [-0.22, 0.93]; BIC preferred by class in 0 of 20. With 10 tasks per respondent and 3 classes, the
 extra share parameters per class are not identified well enough to help.
+
+## Condition C results (2026-11-13; `summary_c.json`, `out_c.json`, `run_c_full.txt`)
+
+20 of 20 surveys ran and converged; latent class probit fit about 7.5 min per survey on Modal CPU (4 cores).
+Paired 95% CIs over the 20 surveys.
+
+| measure | LC probit | LC logit | diff [95% CI] | condition A diff (mean) |
+|---|---|---|---|---|
+| held-out LL (300 resp.) | | | **+32.7 [29.2, 36.2]** | +3.2 |
+| held-out hit rate | 51.0% | 45.9% | | 50.9 vs 50.5% |
+| adjusted Rand | 0.29 | 0.22 | **+0.07 [0.03, 0.11]** | +0.02 |
+| class size error, pts | 10.1 | 12.3 | -2.2 [-4.4, 0.1] | -0.7 |
+| class shares MAE, pts | 5.06 | 5.39 | -0.34 [-1.42, 0.75] | -0.54 |
+| market shares MAE, pts | 1.07 | 1.64 | **-0.57 [-0.76, -0.39]** | -0.44 |
+
+**Gate (as condition A): FAIL in C.** Class sizes covered 75% [60, 90] (limit 85%); adjusted Rand 0.29 (limit
+0.5). At a spread of 0.8 the classes overlap heavily: no method separates the respondents well, and our class-size
+ranges are too narrow there. Class-share ranges held the truth 80%.
+
+**Claims against latent class logit (C):** held-out choices, adjusted Rand and market shares. Class shares and
+size error tie. **Growth from A (registered rule: C's CI above A's mean):** held-out LL yes (+32.7 [29.2, 36.2] vs
++3.2) and adjusted Rand yes ([0.03, 0.11] vs 0.02); market shares no (CI [-0.76, -0.39] includes A's -0.44).
+
+Latent class logit breaks down on held-out choices here: hit rate 45.9% vs 50.7-51.0% for every probit fit and HB
+logit, and its market-share error (1.64 pts) equals the one-class probit's. Our latent class probit ties HB logit on
+held-out (+0.1 [-1.2, 1.5]) and on market shares (+0.08 pts [-0.03, 0.19]): with this much spread inside classes,
+the classes add little over a continuous taste distribution.
+
+BIC: our probit picks 1 class in 19 of 20 (truth 3, heavily overlapping); latent class logit picks 4 (the most
+offered) in 20 of 20, using extra classes to stand in for the spread it cannot model.
+

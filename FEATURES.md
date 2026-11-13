@@ -97,7 +97,9 @@ logit: held-out choices ahead in both truths (+3.2 log-likelihood per 300 respon
 with shared switching, class shares 1.9 vs 2.5 pts from truth (-0.5 [-0.9, -0.2]) and market shares 0.9 vs 1.4
 (-0.4 [-0.6, -0.3]); class sizes covered 95%. Where each class switches its own way, shares tie. Fitting switching
 by class bought nothing. BIC picks too few classes for our model (2 of 3 in 16 of 20), so the screen shows BIC
-without choosing for you.
+without choosing for you. With more spread inside each class (condition C, 0.8 instead of 0.3) the held-out edge
+grows about tenfold (+32.7 [29.2, 36.2]; hit rate 51.0% vs 45.9%) and market shares stay ahead (1.1 vs 1.6 pts);
+there the classes overlap, nobody separates respondents well, and our class-size ranges cover only 75%.
 
 ## Full-shelf studies
 

@@ -1,0 +1,180 @@
+✓ Initialized. View run at 
+https://modal.com/apps/markshipman4273/main/ap-tvTixLpYhMA1JB4fYkJvPt
+✓ Created objects.
+├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T53/t53.py
+├── 🔨 Created mount PythonPackage:conjoint
+└── 🔨 Created function one.
+{
+ "C": {
+  "n": 20,
+  "seconds": 573,
+  "lc_seconds": 445,
+  "converged": 20,
+  "holdout_ll": {
+   "probit1": [
+    -360.3459,
+    -366.6453,
+    -354.0465
+   ],
+   "hb": [
+    -361.4107,
+    -367.6653,
+    -355.1561
+   ],
+   "lc_probit": [
+    -361.2833,
+    -366.9709,
+    -355.5957
+   ],
+   "lc_logit": [
+    -393.9624,
+    -398.8314,
+    -389.0934
+   ]
+  },
+  "holdout_hit": {
+   "probit1": [
+    0.5078,
+    0.495,
+    0.5207
+   ],
+   "hb": [
+    0.5073,
+    0.4924,
+    0.5222
+   ],
+   "lc_probit": [
+    0.5098,
+    0.4981,
+    0.5216
+   ],
+   "lc_logit": [
+    0.459,
+    0.4499,
+    0.4681
+   ]
+  },
+  "holdout_ll_diff_vs_lc_logit": {
+   "probit1": [
+    33.6164,
+    29.4876,
+    37.7453
+   ],
+   "hb": [
+    32.5517,
+    28.7363,
+    36.3671
+   ],
+   "lc_probit": [
+    32.6791,
+    29.1598,
+    36.1984
+   ]
+  },
+  "ari": {
+   "lc_probit": [
+    0.2929,
+    0.2526,
+    0.3333
+   ],
+   "lc_logit": [
+    0.2226,
+    0.1912,
+    0.2539
+   ]
+  },
+  "ari_diff": [
+   0.0704,
+   0.034,
+   0.1068
+  ],
+  "size_err": {
+   "lc_probit": [
+    0.1012,
+    0.0793,
+    0.123
+   ],
+   "lc_logit": [
+    0.1226,
+    0.105,
+    0.1402
+   ]
+  },
+  "size_cover": [
+   0.75,
+   0.6011,
+   0.8989
+  ],
+  "b_mae": [
+   0.4281,
+   0.3471,
+   0.509
+  ],
+  "class_shares": {
+   "lc_probit": [
+    0.0506,
+    0.0415,
+    0.0597
+   ],
+   "lc_logit": [
+    0.0539,
+    0.0468,
+    0.0611
+   ],
+   "lc_probit_cover": [
+    0.7976,
+    0.7283,
+    0.867
+   ]
+  },
+  "class_shares_diff": [
+   -0.0034,
+   -0.0142,
+   0.0075
+  ],
+  "pop_shares": {
+   "lc_probit": [
+    0.0107,
+    0.0094,
+    0.0119
+   ],
+   "lc_logit": [
+    0.0164,
+    0.0147,
+    0.018
+   ],
+   "probit1": [
+    0.0163,
+    0.0148,
+    0.0178
+   ],
+   "hb": [
+    0.0099,
+    0.0085,
+    0.0112
+   ]
+  },
+  "pop_shares_diff_vs_lc_logit": [
+   -0.0057,
+   -0.0076,
+   -0.0039
+  ],
+  "bic_picks": {
+   "bic_probit": {
+    "1": 19,
+    "2": 0,
+    "3": 1,
+    "4": 0
+   },
+   "bic_logit": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 20
+   }
+  }
+ }
+}
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/markshipman4273/main/ap-tvTixLpYhMA1JB4fYkJvPt
