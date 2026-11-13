@@ -86,7 +86,7 @@ T38 open.
   Shared switching: sizes covered 95%, adjusted Rand 0.59 (gate 85% / 0.5). Against latent class logit: held-out LL
   +3.2 [1.5, 4.8]; class shares 1.9 vs 2.5 pts (-0.5 [-0.9, -0.2]); market shares 0.9 vs 1.4 pts
   (-0.4 [-0.6, -0.3]); Rand +0.02 [0.00, 0.04]. Truth with switching by class: held-out +3.2 [1.7, 4.7], the rest tie;
-  by-class switching buys nothing (0 of 20 BIC). BIC under-picks S for the probit (2 in 16 of 20, truth 3). Modal
+  by-class switching buys nothing (0 of 20 BIC). In A, BIC picked S = 2 for the probit in 16 of 20 (truth built with 3). Modal
   CPU, 2 x 20 surveys. Condition C (registered after, spread within class 0.8): held-out +32.7 [29.2, 36.2] (grows
   ~10x; LC logit hit rate 45.9% vs 51.0%), market shares -0.6 [-0.8, -0.4], Rand +0.07; gate fails there (sizes
   covered 75%, Rand 0.29: classes overlap; size ranges too narrow). [Write-up](analysis/T53/TEST.md).

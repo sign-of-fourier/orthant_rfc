@@ -93,7 +93,7 @@ class shares, market shares and adjusted Rand (the last barely). Class size erro
 only.
 
 **BIC's choice of S (truth 3).** Condition A: probit picked 2 in 16 of 20, 3 in 4; logit picked 3 in 16, 2 in 4.
-Condition B (S = 1 and 3 only for the probit): 3 in 19 of 20. The probit's within-class spread absorbs the smallest
+Condition B (S = 1 and 3 only for the probit): 3 in 19 of 20. A possible reading (not tested): the probit's within-class spread absorbs the smallest
 class (20%) often enough that BIC prefers fewer classes. Reported, not gated; BIC is shown beside one class, not used
 to choose S for the user.
 

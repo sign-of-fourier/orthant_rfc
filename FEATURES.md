@@ -22,7 +22,7 @@ expect it, nothing measures it yet.
 | [Better at near-duplicates](#better-at-near-duplicates) | variants of the same product split share instead of stacking it | **shown** |
 | [Forecasts you can take to a hurdle](#forecasts-you-can-take-to-a-hurdle) | the volume or profit level is right, and launch go / no-go calls with it | **shown** (T52) |
 | [Group readouts you can trust](#group-readouts-you-can-trust) | shares and differences for groups (age, heavy users) with ranges that hold the truth | **shown** on ranges, tie on error (T56) |
-| [Segments that predict](#segments-that-predict) | groups at the level of detail you choose, fitted on our model: held-out choices closer than latent class logit, more so when people within a group differ | **shown** (T53) |
+| [Segments that predict](#segments-that-predict) | groups at the level of detail you choose, fitted on our model: held-out choices closer than latent class logit in T53; where groups were not clearly separated, no harm (ties HB logit) while latent class logit fell behind | **shown** (T53) |
 | [Full-shelf studies](#full-shelf-studies) | 20–60 SKUs at once, estimates in minutes | **shown** at 20, partial at 60, untested at 100+ |
 | [Fewer respondents for small studies](#fewer-respondents-for-small-studies) | right answer at 50 respondents where the alternative plateaus | **partial** |
 | [One menu model at every size](#one-menu-model-at-every-size) | 6–30 linked menu items in one model, no switch point to get wrong | **partial**: shown against coded subsets, tie against serial cross-effects at 20–30, untested between |
@@ -97,8 +97,8 @@ within a class, independent errors.
 logit: held-out choices ahead in both truths (+3.2 log-likelihood per 300 respondents [1.5, 4.8] and [1.7, 4.7]);
 with shared switching, class shares 1.9 vs 2.5 pts from truth (-0.5 [-0.9, -0.2]) and market shares 0.9 vs 1.4
 (-0.4 [-0.6, -0.3]); class sizes covered 95%. Where each class switches its own way, shares tie. Fitting switching
-by class bought nothing. BIC picks too few classes for our model (2 of 3 in 16 of 20), so the screen shows BIC
-without choosing for you. With more spread inside each class (condition C, 0.8 instead of 0.3) the held-out edge
+by class bought nothing. In condition A, BIC chose 2 classes where the truth was built with 3 (16 of 20); the
+screen shows BIC without choosing for you. With more spread inside each class (condition C, 0.8 instead of 0.3) the held-out edge
 grows about tenfold (+32.7 [29.2, 36.2]; hit rate 51.0% vs 45.9%) and market shares stay ahead (1.1 vs 1.6 pts);
 there the classes overlap, nobody separates respondents well, and our class-size ranges cover only 75%.
 
