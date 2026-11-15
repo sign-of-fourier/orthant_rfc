@@ -64,3 +64,75 @@ N = 100 and 3-7.5 min at N = 200.
 - The per-task likelihood (one (J - 1)-dimensional orthant per task instead of one T(J - 1)-dimensional orthant per
   respondent) with the engine (orthant_rfc T27: 6-23x faster than GHK at matched accuracy from d = 16) is the
   candidate to make medium a CPU class: at 12 per task each orthant is 11-dimensional instead of 132.
+
+## Shelf sizes past 60 on one H100 (2026-11-14; `scale_j.py`, `scale_j.json`)
+
+The product's CBC likelihood + gradient (premium settings: diagonal tastes, error shares brand / flavor / pack,
+1,024 draws, float32), N = 2,000, 15 tasks, synthetic choices. Fit time is an estimate: T41's measured fit (6-9 min,
+72-product world, 12 per task) times the ratio of evaluation times; standard errors and HB add a few minutes.
+
+| shelf | products per task | likelihood | s per evaluation | vs T41 | fit estimate, 1 H100 | GPU memory |
+|---|---|---|---|---|---|---|
+| 72 (T41 shape) | 12 | panel | 0.68 | 1.0 | 6-9 min (measured) | 4.7 GB |
+| 200 | 12 | panel | 1.03 | 1.5 | 9-14 min | 4.7 GB |
+| 200 | 30 | panel | 4.6 | 6.7 | 40-61 min | 7.1 GB |
+| 200 | 60 | panel | 25.5 | 37 | 3.7-5.6 h (past the 2 h job limit) | 11.8 GB |
+| 200 | 60 | per task | 1.4 | 2.1 | 12-19 min | 5.4 GB |
+
+- Shelf size is nearly free; products per task drives cost (one orthant per respondent of 15 x J dimensions).
+- A full-shelf display of 60 products with the panel likelihood (the one that pins taste spreads) does not fit one
+  H100 in 2 hours; compute, not memory, is the limit. Split by respondent over 4 or 8 H100s (not built), about
+  1-1.5 h or 30-45 min if the split scales near-linearly (not measured).
+- The per-task likelihood runs 60 per task in 12-19 min but pins taste spreads poorly (orthant_rfc T50).
+
+### Split over 4 and 8 H100s (2026-11-14; `scale_j.py::multi`, `scale_j_multi.json`)
+
+conjoint `mnp.MultiPanelLik` (spec.n_gpu): respondents split over the GPUs of one machine, one process per GPU,
+only theta and (log-likelihood, gradient) cross. Shelf 200, 60 per task, panel; log-likelihood identical on 1 / 4 / 8.
+
+| GPUs | s per evaluation | speedup | fit estimate |
+|---|---|---|---|
+| 1 H100 | 26.6 | 1.0 | 3.7-5.6 h (over the 2 h limit) |
+| 4 H100 | 7.2 | 3.7 | 61-91 min |
+| 8 H100 | 3.5 | 7.5 | 30-45 min |
+
+Threads instead of processes gave 2.3x / 1.7x (1.8x / 1.6x with 16 / 32 CPUs): the GHK loop's small kernel
+launches queued on the shared interpreter lock. A first threaded call also hit torch's lazy CUDA linear-algebra
+load ("lazy wrapper should be called at most once"); warmed serially in MultiPanelLik.
+
+### End-to-end fit on 8 H100s (2026-11-14; `scale_j.py::fit8`, `scale_j_fit8.json`)
+
+The product's `run()` with n_gpu=8, shelf 200, 60 per task, panel, N = 2000 x 15 tasks, diagonal tastes + shares on
+brand / flavor / pack. One job, 93.8 min wall (under the 2 h limit), about $52 of Modal time at 8 x H100.
+
+| stage | time |
+|---|---|
+| logit start | 0.2 min |
+| float32 fit (239 iterations, 4 order rounds, converged) | 24.2 min, LL -103,578.8 |
+| float64 finish (200-iteration cap reached) | 61.3 min, LL -103,568.5 (+10.3) |
+| ranges (Hessian) | 6.5 min |
+| posterior tastes | 0.8 min |
+| HB logit | 0.4 min |
+
+- The float32 fit landed inside the 30-45 min estimate. The float64 finish took two thirds of the job for +10 nats
+  of 103,569, and hit its cap, so the fit is flagged not converged.
+- The data were simulated with independent (Gumbel) errors, so the error shares have nothing to find; pack taking
+  0.9996 sits at a limit (warned). A timing run, not a recovery test.
+
+### Newton finish vs float64 polish after a converged float32 fit (2026-11-15; `newton_check.py`, `newton_check.json`)
+
+One H100, T41 shape (shelf 72, 12 per task, N = 2000 x 15, panel, diagonal + shares; independent errors as in the
+8 H100 run). From the same float32 answer (4.5 min, 158 iterations, converged):
+
+| finish | time incl. curvature | float64 LL | notes |
+|---|---|---|---|
+| Newton (conjoint run.py change) | 1.8 min | -58,956.98 | 3 steps, 3 evaluations, converged; curvature computed twice |
+| L-BFGS polish (old path) | 4.0 min (3.1 polish + 0.9 curvature) | -58,957.20 | 194 iterations |
+
+- Newton ends 0.22 LL higher than the polish, in 3 evaluations instead of 194. Whole fit 6.3 vs 8.5 min here.
+- Estimates agree within 0.28 SE (largest gap); ranges agree within 2% for most entries, but the widest ratio is
+  1.70 (Newton's range wider) on a loosely pinned entry: on these data (no switching to find) the shares sit on a
+  flat ridge, and ranges there depend on where along it a fit stops, either way.
+- At shelf 200 / 60 per task the polish was 61 of 94 min; the expected saving there is the polish less one extra
+  curvature pass (~6.5 min). Not measured at that size.
+- Cost about $0.75 (max $2.75 by the 40 min timeout).

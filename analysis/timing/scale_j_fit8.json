@@ -1,0 +1,23 @@
+{
+ "name": "shelf 200, 60 per task: end-to-end run(), 8 H100",
+ "wall_min": 93.8063756108284,
+ "timings": {
+  "logit": 9.070663690567017,
+  "mnp_fit": 5130.458949327469,
+  "mnp_se": 387.31497621536255,
+  "posterior": 50.93332600593567,
+  "hb": 26.35287594795227
+ },
+ "converged": false,
+ "n_eval": null,
+ "warnings": [
+  "The fit stopped before fully converging; estimates may be slightly off. Try more draws or fewer parameters.",
+  "The switching structure sits at a limit: one source of similarity takes almost all of it. Usually too little data; treat the switching results as rough."
+ ],
+ "error_shares": {
+  "brand": 3.8196859716219084e-05,
+  "flavor": 4.858362297811568e-05,
+  "pack": 0.9995768991593856,
+  "product": 0.0003363203579200237
+ }
+}

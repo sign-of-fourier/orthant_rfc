@@ -1,0 +1,35 @@
+{
+ "float32": {
+  "min": 4.46220211982727,
+  "ll": -58957.17773628235,
+  "converged": true,
+  "iterations": 158,
+  "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+ },
+ "newton": {
+  "min": 1.8290316383043925,
+  "ll": -58956.983730554464,
+  "gain": 0.06934020611515734,
+  "steps": 3,
+  "evaluations": 3,
+  "converged": true
+ },
+ "polish": {
+  "min": 4.0261691331863405,
+  "polish_min": 3.137397289276123,
+  "ll": -58957.19949904212,
+  "gain": -0.021762759773992002,
+  "iterations": 194,
+  "converged": true
+ },
+ "compare": {
+  "ll_newton_minus_polish": 0.21576848765835166,
+  "max_abs_theta_diff": 2.242009587069064,
+  "max_abs_theta_diff_in_se": 0.282430268880169,
+  "se_ratio_range": [
+   0.9825336209324689,
+   1.6954343385273816
+  ],
+  "n_se": 28
+ }
+}
