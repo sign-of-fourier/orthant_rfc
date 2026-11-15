@@ -1,0 +1,226 @@
+{
+ "category": "REFRGRATD JUICES/DRNKS",
+ "source": "84.51 / dunnhumby The Complete Journey (completejourney R package 1.1.1)",
+ "top_skus": 60,
+ "sku_share_of_category": null,
+ "products": [
+  {
+   "brand": "Store brand",
+   "type": "fruit drink",
+   "size": "over 64 oz",
+   "units": 2028.0,
+   "skus": 5,
+   "regular": 1.0,
+   "households": 315,
+   "share": 0.16747873482533654
+  },
+  {
+   "brand": "Brand A",
+   "type": "100% orange",
+   "size": "64 oz",
+   "units": 1856.0,
+   "skus": 8,
+   "regular": 2.5,
+   "households": 491,
+   "share": 0.15327442398216204
+  },
+  {
+   "brand": "Brand C",
+   "type": "juice drink",
+   "size": "64 oz",
+   "units": 1440.0,
+   "skus": 5,
+   "regular": 1.0,
+   "households": 406,
+   "share": 0.11891981171029813
+  },
+  {
+   "brand": "Store brand",
+   "type": "100% orange",
+   "size": "over 64 oz",
+   "units": 1270.0,
+   "skus": 3,
+   "regular": 2.99,
+   "households": 373,
+   "share": 0.10488066727227682
+  },
+  {
+   "brand": "Brand A",
+   "type": "100% orange",
+   "size": "over 64 oz",
+   "units": 843.0,
+   "skus": 6,
+   "regular": 4.49,
+   "households": 186,
+   "share": 0.06961763977207036
+  },
+  {
+   "brand": "Brand B",
+   "type": "100% orange",
+   "size": "under 64 oz",
+   "units": 795.0,
+   "skus": 4,
+   "regular": 2.89,
+   "households": 250,
+   "share": 0.06565364604839376
+  },
+  {
+   "brand": "Brand B",
+   "type": "100% orange",
+   "size": "64 oz",
+   "units": 764.0,
+   "skus": 5,
+   "regular": 2.39,
+   "households": 246,
+   "share": 0.06309356676851928
+  },
+  {
+   "brand": "Brand B",
+   "type": "citrus punch",
+   "size": "64 oz",
+   "units": 573.0,
+   "skus": 2,
+   "regular": 1.67,
+   "households": 155,
+   "share": 0.04732017507638946
+  },
+  {
+   "brand": "Brand D",
+   "type": "juice drink",
+   "size": "64 oz",
+   "units": 515.0,
+   "skus": 4,
+   "regular": 2.0,
+   "households": 160,
+   "share": 0.0425303493269469
+  },
+  {
+   "brand": "Brand A",
+   "type": "100% orange",
+   "size": "under 64 oz",
+   "units": 333.0,
+   "skus": 3,
+   "regular": 2.69,
+   "households": 145,
+   "share": 0.02750020645800644
+  },
+  {
+   "brand": "Brand A",
+   "type": "100% other",
+   "size": "64 oz",
+   "units": 296.0,
+   "skus": 3,
+   "regular": 2.99,
+   "households": 133,
+   "share": 0.024444627962672393
+  },
+  {
+   "brand": "Brand E",
+   "type": "juice drink",
+   "size": "over 64 oz",
+   "units": 242.0,
+   "skus": 2,
+   "regular": 1.5,
+   "households": 70,
+   "share": 0.019985135023536212
+  },
+  {
+   "brand": "Brand B",
+   "type": "citrus punch",
+   "size": "over 64 oz",
+   "units": 213.0,
+   "skus": 2,
+   "regular": 2.99,
+   "households": 82,
+   "share": 0.01759022214881493
+  },
+  {
+   "brand": "Brand B",
+   "type": "juice drink",
+   "size": "under 64 oz",
+   "units": 194.0,
+   "skus": 2,
+   "regular": 2.69,
+   "households": 79,
+   "share": 0.01602114129985961
+  },
+  {
+   "brand": "Brand B",
+   "type": "juice drink",
+   "size": "64 oz",
+   "units": 187.0,
+   "skus": 1,
+   "regular": 1.67,
+   "households": 80,
+   "share": 0.015443058881823436
+  },
+  {
+   "brand": "Brand B",
+   "type": "100% orange",
+   "size": "over 64 oz",
+   "units": 180.0,
+   "skus": 2,
+   "regular": 4.39,
+   "households": 76,
+   "share": 0.014864976463787266
+  },
+  {
+   "brand": "Brand C",
+   "type": "juice drink",
+   "size": "under 64 oz",
+   "units": 135.0,
+   "skus": 1,
+   "regular": 2.99,
+   "households": 44,
+   "share": 0.011148732347840449
+  },
+  {
+   "brand": "Brand C",
+   "type": "juice drink",
+   "size": "over 64 oz",
+   "units": 124.0,
+   "skus": 1,
+   "regular": 2.99,
+   "households": 63,
+   "share": 0.010240317119497895
+  },
+  {
+   "brand": "Brand D",
+   "type": "citrus punch",
+   "size": "64 oz",
+   "units": 121.0,
+   "skus": 1,
+   "regular": 2.0,
+   "households": 59,
+   "share": 0.009992567511768106
+  }
+ ],
+ "moments": {
+  "occasions": 9045,
+  "households": 1532,
+  "pairs": 7513,
+  "repeat_same_product": 0.5977638759483562,
+  "switches": 3022,
+  "switch_same_brand": {
+   "observed": 0.2564526803441429,
+   "se": 0.007943478007056663,
+   "chance": 0.14619346532737537
+  },
+  "switch_same_type": {
+   "observed": 0.4053606882859034,
+   "se": 0.0089310062419902,
+   "chance": 0.2646020941810022
+  },
+  "switch_same_size": {
+   "observed": 0.38947716743878225,
+   "se": 0.008870431094950967,
+   "chance": 0.33973346746028876
+  },
+  "own_price_elasticity": {
+   "est": -2.3293611968670986,
+   "se": 0.11886564782120809,
+   "product_weeks": 948,
+   "note": "weekly units on price, product and week effects; promotions drive most variation, so it mixes stockpiling and switching"
+  }
+ }
+}

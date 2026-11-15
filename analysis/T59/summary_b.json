@@ -1,0 +1,86 @@
+{
+ "camera": {
+  "tasks": 2656,
+  "ll": {
+   "full_diag": -1996.4,
+   "noshare_diag": -1989.8,
+   "fullcov_shares": -1962.5,
+   "fullcov_noshares": -1966.2,
+   "hb": -1975.7
+  },
+  "hit": {
+   "full_diag": 0.706,
+   "noshare_diag": 0.707,
+   "fullcov_shares": 0.71,
+   "fullcov_noshares": 0.709,
+   "hb": 0.707
+  },
+  "fullcov_shares - hb": [
+   13.2,
+   -4.3,
+   30.6
+  ],
+  "fullcov_noshares - hb": [
+   9.5,
+   -3.6,
+   22.5
+  ],
+  "fullcov_shares - fullcov_noshares": [
+   3.7,
+   -7.8,
+   15.2
+  ],
+  "fullcov_shares - full_diag": [
+   34.0,
+   8.0,
+   60.0
+  ],
+  "fullcov_noshares - noshare_diag": [
+   23.6,
+   -2.6,
+   49.8
+  ]
+ },
+ "electricity": {
+  "tasks": 2888,
+  "ll": {
+   "full_diag": -2203.0,
+   "noshare_diag": -2202.7,
+   "fullcov_shares": -2043.4,
+   "fullcov_noshares": -2040.8,
+   "hb": -2045.6
+  },
+  "hit": {
+   "full_diag": 0.701,
+   "noshare_diag": 0.7,
+   "fullcov_shares": 0.724,
+   "fullcov_noshares": 0.725,
+   "hb": 0.724
+  },
+  "fullcov_shares - hb": [
+   2.1,
+   -12.3,
+   16.5
+  ],
+  "fullcov_noshares - hb": [
+   4.7,
+   -8.0,
+   17.5
+  ],
+  "fullcov_shares - fullcov_noshares": [
+   -2.6,
+   -9.9,
+   4.7
+  ],
+  "fullcov_shares - full_diag": [
+   159.6,
+   113.1,
+   206.1
+  ],
+  "fullcov_noshares - noshare_diag": [
+   161.9,
+   116.2,
+   207.6
+  ]
+ }
+}

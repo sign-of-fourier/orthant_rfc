@@ -82,6 +82,26 @@ T38 open.
   100%. Fail: taste spreads 87.8% [82.1, 92.2] (too narrow), none's mean 15% (biased +0.32 by holding none's spread
   at 0; none share 80% covered, 0.15 pts low). Curvature warning back on 1 / 20. ~$0.30.
   [Write-up](analysis/cpu_pertask/TEST.md#t50--range-coverage-of-the-paid-tier-cpu-fit-2026-11-11-coveragepy-out_coveragejson).
+- **T59 · The switching structure on real stated-preference data: camera (bayesm), Electricity (mlogit)
+  (2026-11-14): no on both datasets.** 8-fold held-out log-likelihood, the product's fit vs the same without error
+  shares vs HB logit. Shares add nothing on either (camera -6.7 [-17.3, +3.9], Electricity -0.3 [-4.4, +3.9]); brand's
+  share estimated 0 on camera. HB ahead on Electricity, -157 [-204, -111] over 2,888 tasks (hit 72.4% vs 70.1%), tie
+  overall on camera with HB ahead in repeated-brand tasks (-24.5 [-44.6, -4.5]). Claims about these two datasets only.
+  Found and fixed a product bug (no-shares fits crashed). ~$1. [Write-up](analysis/T59/TEST.md).
+  **T59b (full taste covariance):** the Electricity gap is the diagonal default: full ties HB (+2.1 [-12.3, +16.5];
+  camera +13.2 [-4.3, +30.6]) and beats diagonal by +160 [+113, +206] (camera +34 [+8, +60]); error shares still add
+  nothing with full tastes. ~$2.
+- **T58 · A real category's shelf: refrigerated juice from dunnhumby purchase data (2026-11-14): STOPPED before
+  scoring (user).** 60 SKUs collapse to 19 products by brand / type / size (no flavour field); lasting tastes
+  calibrated to the real switch rates; within-trip switching could not be identified from purchase data, so it was a
+  condition, which made the `shared` outcome largely known (T41). ~$2.70 of fits. [Write-up](analysis/T58/TEST.md).
+- **T57 · Pooling countries in CBC: is a small country better fitted with the others? (2026-11-14): registered
+  criterion fails; the existing country covariate gives the gain.** 8 countries (100, 300, 6 x 600), country spread
+  delta 0-1 x the within-country spread, 20 surveys each. Empirical-Bayes shrinkage of the means beat alone only at
+  delta 0 (A100 -1.01 [-1.59, -0.43] pts) and was worse from 0.25 up (A300 at 0.5 +0.52 [0.22, 0.82]; ranges 73-91%).
+  Country as a covariate (shared spreads and error structure): -0.05 to -0.28 pts, ranges about half as wide at
+  88-97%. Lumped: 2-9 pts off unless countries are identical. Modal CPU, 78 surveys, ~$4.50.
+  [Write-up](analysis/T57/TEST.md).
 - **T54 · Volumetric CBC: MDCP (C9) vs Sawtooth's volumetric approach and MDCEV (2026-11-13): gate PASS; Sawtooth's
   approach caught on category response.** Money-budget truth with satiation and switching. Truth / ours / Sawtooth's:
   price cut +0.257 / +0.259 / +0.142 units per respondent; +20% prices -0.498 / -0.506 / -0.341; launch incremental
