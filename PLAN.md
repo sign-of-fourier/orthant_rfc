@@ -82,6 +82,49 @@ T38 open.
   100%. Fail: taste spreads 87.8% [82.1, 92.2] (too narrow), none's mean 15% (biased +0.32 by holding none's spread
   at 0; none share 80% covered, 0.15 pts low). Curvature warning back on 1 / 20. ~$0.30.
   [Write-up](analysis/cpu_pertask/TEST.md#t50--range-coverage-of-the-paid-tier-cpu-fit-2026-11-11-coveragepy-out_coveragejson).
+- **T66 · Full-likelihood fit (Gibbs data augmentation) vs the pairwise fit (PPL), large menus (registered
+  2026-11-21, step 0).** Does PPL lose efficiency as k grows? T39's full fit (PMVP) lost from simulated-ML bias, so
+  the arm is an unbiased Gibbs fit of the same panel probit. Step 0 (H1, k = 30, one dataset, ~$0.07): no bias
+  (buy rates -0.02 pts vs PMVP -2.13), about equal to PPL (|dP| within 0.02 pts), 15 min on CPU, mixed by sweep 2,000.
+  Comparison on T63's H3 datasets (5 at k = 100 / N = 1,000, 5 at k = 60 / N = 300; ~$0.85 with steps 0b-0c): no
+  decision WIN / LOSE (3 TIE per cell); Gibbs closer on pairs / triples / next-visit by 0.004-0.018 pts (CIs above 0
+  except next-visit at k = 100); ~250x the product PPL's CPU time (same as T39's test PPL). Om diagonal low in all 10 (0.31-0.33 vs 0.40), cause open.
+  [Registration](analysis/T66/TEST.md).
+- **T63 · Very large menus (k = 60-100), menu probit (PPL) vs HB serial cross-effects (2026-11-21): no
+  decision-level WIN or LOSE; guards pass.** M8. Scoped grid: k = 100 / N = 1,000 and k = 60 / N = 300; H3 x 5, H0 / HLC
+  x 3; arms PPL, HB-SCX full, HB-SCX screened, HB-IL (20,000 iterations). H3 mean regret at k = 100: PPL 0.80 pts vs
+  2.23 / 2.77 / 4.03; per decision none significant after Holm (2 TIE per cell, the rest inconclusive). Averaged over
+  decisions at k = 100, HB-SCX - PPL +1.43 [-0.33, +3.19]. HB in-sample - holdout gap 6.7-7.8 nats per menu at k = 100,
+  mostly from per-person parameters (HB-IL has it too). 3 of 88 jobs timed out. About $3.85.
+  [Write-up](analysis/T63/TEST.md#grid-result-2026-11-21-about-385-outscores-outsummarymd).
+- **T62c · Per-person probit, sold-out menus, BIC pick, vs HB (2026-11-20/21): near-twin edge holds (about 9 pts),
+  null cost +1.7 (was +5.5).** Full menus did not fix the null (weak identification of the share, Keane 1992); 2-3
+  mains sold out per menu plus a with / without-shares BIC pick did, mostly. Full chain, 3 seeds: cut diversion,
+  probit - HB, null +1.7 [+0.1, +3.4] (BIC kept a false share on 1 of 3), twin -9.3 [-10.9, -7.8], twin + hungry -9.2
+  [-10.6, -7.8]; check -2.4 cents on twin + hungry, ties elsewhere. Probit overstates near-twin diversion by 3-7 pts;
+  its cut ranges hold 12 of 24 (HB 0 of 24); a tighter fit moves it about 1 pt (convergence check, ~$1.70), so not a fit stopped short. Cause: the Gumbel noise shape (normal-noise control: within 1.2 pts); simulation error at M = 1,024 small (16k rescore, ~$1.30). Step 2 + timing ~$23.70 (earlier small tests in the write-up).
+  [Write-up](analysis/T62/TEST.md#t62c-the-same-comparison-with-the-probit-following-each-person-registered-2026-11-20-approved-by-the-user).
+- **T62c (registration) · T62 again with the probit following each person (panel likelihood, H100) (registered 2026-11-20).**
+  T62's probit scored each menu as a new person; HB follows respondents. Does the panel form (T18) remove the null
+  cost (+5.5 pts) and keep the near-twin edge? HB reused from T62. [Registration](analysis/T62/TEST.md#t62c-the-same-comparison-with-the-probit-following-each-person-registered-2026-11-20-approved-by-the-user).
+- **T62b · Pick the model by held-out menus, same truths as T62 (2026-11-20): no on twin.** Fit probit, probit
+  without shares and HB; pick the best held-out log-likelihood (2 menus per respondent). Picks: null HB 3 of 3;
+  twin HB 2, no-shares 1, probit 0 (picked - probit, cut diversion +8.9 [+7.0, +10.8] pts); twin_hungry probit 3 of
+  3 (picked - HB -8.6 [-9.8, -7.4]). Held-out menus with every item present barely depend on the near-twin share
+  (twin: probit - HB 0.00 per respondent). Seen after: the training likelihood test of the shares flags twin 3/3,
+  null 1/3; menus with items missing are the next design. ~$6.90. [Write-up](analysis/T62/TEST.md#t62b-results-2026-11-20-fails-on-twin-held-out-menus-cannot-see-the-near-twin-edge).
+- **T62 · Menu probit with pick-one sections vs Sawtooth-style HB MBC, simulated burger chain (2026-11-20): yes on
+  near-twin truths, a cost on the null.** 21 items in 4 sections, N = 1,000 x 10 menus, 3 seeds per truth; metric:
+  where a cut or +20% main's buyers go (own group). Diversion error, probit - HB: -11.9 [-13.3, -10.5] pts (twin),
+  -12.0 [-13.2, -10.9] (twin + hungry occasion shock); null +5.5 [+2.9, +8.1] (probit worse; spurious group share up
+  to 0.28). Price +20%: -10.3 / -10.5 / +5.2. Check change after a cut, probit - HB: -0.7 [-1.2, -0.2] cents per
+  visit (twin), -3.1 [-3.9, -2.4] (twin + hungry), tie on null; true effects ~5 cents. Ranges on diversion, near-twin
+  truths: 47 of 48 vs HB 0 of 48; null 7 of 24 vs 20 of 24. ~$5.10. [Write-up](analysis/T62/TEST.md).
+- **T60 · Probit best-worst MaxDiff vs HB logit on near-duplicate items (2026-11-16): yes on twin diversion, small cost on the null.** Simulated
+  16 items with 3 twin pairs, balanced design, N = 500; metric: diversion to the twin when an item is removed.
+  Twin-diversion error, probit - HB: -5.9 [-6.7, -5.1] pts (twin shock), -7.7 [-9.3, -6.0] (shock + taste correlation);
+  null truth +1.3 [+0.5, +2.0] (probit worse). HB closer on overall shares on all three (0.3-0.7 vs 1.0-1.2 pts MAE;
+  the truth's base errors are Gumbel). 3 seeds per truth. ~$0.20. [Write-up](analysis/T60/TEST.md).
 - **T59 · The switching structure on real stated-preference data: camera (bayesm), Electricity (mlogit)
   (2026-11-14): no on both datasets.** 8-fold held-out log-likelihood, the product's fit vs the same without error
   shares vs HB logit. Shares add nothing on either (camera -6.7 [-17.3, +3.9], Electricity -0.3 [-4.4, +3.9]); brand's
