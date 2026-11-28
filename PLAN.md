@@ -82,6 +82,11 @@ T38 open.
   100%. Fail: taste spreads 87.8% [82.1, 92.2] (too narrow), none's mean 15% (biased +0.32 by holding none's spread
   at 0; none share 80% covered, 0.15 pts low). Curvature warning back on 1 / 20. ~$0.30.
   [Write-up](analysis/cpu_pertask/TEST.md#t50--range-coverage-of-the-paid-tier-cpu-fit-2026-11-11-coveragepy-out_coveragejson).
+- **T69 · Large-shelf simulator shares: simulated shoppers vs GHK vs the engine, d = 24-60 (registered
+  2026-11-28, not run).** Paid shelves reach 60 products; above 25 alternatives the product counts shares over
+  simulated shoppers (T42), and the engine was never compared with that. T41's world, 10 shelves per size, shares
+  and drop diversion vs a GHK 2^16 reference, time per parameter row. Replaces shoppers at a d if diversion and max
+  share error are lower at no more time. Modal CPU, max $3. [Registration](analysis/T69/TEST.md).
 - **T68 · Engine 0.3.5 vs batched OVUS and GHK: time and error per orthant by d (registered 2026-11-28).** The
   evidence on engine speed vs batched OVUS conflicts (T21, T24, T27 vs an untested 2026-11-05 note) and predates
   0.3.5. MNP choice orthants, random and grouped Ω, d = 6-64, 1 and 4 threads, GHK reference at 2^15-2^16. Local,
