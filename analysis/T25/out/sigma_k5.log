@@ -1,5 +1,5 @@
 ✓ Initialized. View run at 
-https://modal.com/apps/info-29741/main/ap-FRA6YrkONdKBL13hR7tNoI
+https://modal.com/apps/<workspace>/main/ap-FRA6YrkONdKBL13hR7tNoI
 Building image im-ZTL0pLQ98FoFUynCxirp0p
 
 => Step 0: FROM base
@@ -74,4 +74,4 @@ During handling of the above exception, another exception occurred:
 RuntimeError: aclose(): asynchronous generator is already running
 Stopping app - local entrypoint completed.
 ✓ App completed. View run at 
-https://modal.com/apps/info-29741/main/ap-FRA6YrkONdKBL13hR7tNoI
+https://modal.com/apps/<workspace>/main/ap-FRA6YrkONdKBL13hR7tNoI

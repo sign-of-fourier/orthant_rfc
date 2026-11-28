@@ -1,5 +1,5 @@
 ✓ Initialized. View run at 
-https://modal.com/apps/markshipman4273/main/ap-r55NkMDHfv0KjwUIovo5Be
+https://modal.com/apps/<workspace>/main/ap-r55NkMDHfv0KjwUIovo5Be
 ✓ Created objects.
 ├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T31/t31.py
 ├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T18/t18.py
@@ -11,4 +11,4 @@ https://modal.com/apps/markshipman4273/main/ap-r55NkMDHfv0KjwUIovo5Be
 [20:19:53] fit mxl J=60 r4: 11.3 min, 755 iter / 812 evals, nll 46291.8, grad max 3.16e+00
 Stopping app - local entrypoint completed.
 ✓ App completed. View run at 
-https://modal.com/apps/markshipman4273/main/ap-r55NkMDHfv0KjwUIovo5Be
+https://modal.com/apps/<workspace>/main/ap-r55NkMDHfv0KjwUIovo5Be

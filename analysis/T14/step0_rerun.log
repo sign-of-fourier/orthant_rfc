@@ -4,7 +4,7 @@ data {'sim': {'truth': 'L2', 'k': 30, 'rep': 0, 'n_obs': 10000, 'n_cov': 30}, 'r
        0.00279727, 0.00253023, 0.00313775, 0.00528076, 0.0140531 ,
        0.00393887, 0.00618203, 0.00991395, 0.00797121]), 'lp_dropped': ['shortening', 'baking powder/soda']}}
 ✓ Initialized. View run at 
-https://modal.com/apps/info-29741/main/ap-smZemJZSzhmyEo0AK3bEWf
+https://modal.com/apps/<workspace>/main/ap-smZemJZSzhmyEo0AK3bEWf
 Building image im-JcmKs9qCSvC9uopVA5A4S1
 
 => Step 0: FROM base
@@ -292,5 +292,5 @@ real_iter5 {'max_iter': 5, 'seconds': 5.096121311187744, 'n_iter': 152, 'nll': 1
 bench {20: {'ghk_us_per_obs': 137.48827114999997, 'ovus_us_per_obs': 48.25430879999999}, 30: {'ghk_us_per_obs': 347.14422165000013, 'ovus_us_per_obs': 79.80997119999991}, 'gpu': 'Tesla T4', 'n_draws': 512, 'n_obs': 20000}
 Stopping app - local entrypoint completed.
 ✓ App completed. View run at 
-https://modal.com/apps/info-29741/main/ap-smZemJZSzhmyEo0AK3bEWf
+https://modal.com/apps/<workspace>/main/ap-smZemJZSzhmyEo0AK3bEWf
 wall 130 s

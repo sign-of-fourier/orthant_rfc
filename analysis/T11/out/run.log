@@ -1,6 +1,6 @@
 80 dataset jobs
 ✓ Initialized. View run at 
-https://modal.com/apps/info-29741/main/ap-QmlqlIbcH7WEr2VOaqYoXd
+https://modal.com/apps/<workspace>/main/ap-QmlqlIbcH7WEr2VOaqYoXd
 ✓ Created objects.
 ├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T11/t11.py
 ├── 🔨 Created mount PythonPackage:modal_gp_api, PythonPackage:macml, 
@@ -89,5 +89,5 @@ https://modal.com/apps/info-29741/main/ap-QmlqlIbcH7WEr2VOaqYoXd
 [970 s] G2 N=600 rep 19: {'V': 71.48330688476562, 'delta': 1.4493319988250732, 'R': 65.99765381217003, 'truth': 0.5425205230712891, 'orthant': {'C': 0.0010126681249573721, 'D': 0.026061867500047242, 'E': 0.05970466550000708, 'F': 0.05271357437500512}}
 Stopping app - local entrypoint completed.
 ✓ App completed. View run at 
-https://modal.com/apps/info-29741/main/ap-QmlqlIbcH7WEr2VOaqYoXd
+https://modal.com/apps/<workspace>/main/ap-QmlqlIbcH7WEr2VOaqYoXd
 wall 973 s

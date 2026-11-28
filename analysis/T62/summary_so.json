@@ -1,0 +1,554 @@
+{
+ "null": {
+  "n_surveys": 3,
+  "picks": [
+   "panel",
+   "panel_noshares",
+   "panel_noshares"
+  ],
+  "gains": [
+   11.9,
+   3.8,
+   3.1
+  ],
+  "shares": [
+   {
+    "group": 0.158,
+    "occasion": 0.0,
+    "item": 0.842
+   },
+   {
+    "group": 0.113,
+    "occasion": 0.014,
+    "item": 0.873
+   },
+   {
+    "group": 0.115,
+    "occasion": 0.0,
+    "item": 0.885
+   }
+  ],
+  "seconds": {
+   "panel": [
+    938,
+    695,
+    1010
+   ],
+   "panel_noshares": [
+    743,
+    785,
+    689
+   ],
+   "hb": [
+    134,
+    213,
+    183
+   ]
+  },
+  "converged": {
+   "panel": [
+    false,
+    false,
+    false
+   ],
+   "panel_noshares": [
+    true,
+    false,
+    true
+   ]
+  },
+  "cut diversion to group (pts)": {
+   "truth": 38.01,
+   "abs_err": {
+    "pick": 2.66,
+    "panel": 4.57,
+    "panel_noshares": 1.08,
+    "hb": 0.92
+   },
+   "pick_minus_hb": [
+    1.73,
+    0.1,
+    3.37
+   ],
+   "pick_minus_hb_per_seed": [
+    1.73,
+    -5.57,
+    9.03
+   ],
+   "coverage": {
+    "pick": "6/12",
+    "panel": "4/12",
+    "panel_noshares": "9/12",
+    "hb": "11/12"
+   }
+  },
+  "price +20% diversion to group (pts)": {
+   "truth": 37.35,
+   "abs_err": {
+    "pick": 2.26,
+    "panel": 4.18,
+    "panel_noshares": 1.07,
+    "hb": 1.05
+   },
+   "pick_minus_hb": [
+    1.21,
+    -0.39,
+    2.8
+   ],
+   "pick_minus_hb_per_seed": [
+    1.21,
+    -5.63,
+    8.04
+   ],
+   "coverage": {
+    "pick": "9/12",
+    "panel": "8/12",
+    "panel_noshares": "11/12",
+    "hb": "11/12"
+   }
+  },
+  "cut: change in check (cents)": {
+   "truth": -5.49,
+   "abs_err": {
+    "pick": 0.81,
+    "panel": 0.53,
+    "panel_noshares": 0.93,
+    "hb": 1.11
+   },
+   "pick_minus_hb": [
+    -0.31,
+    -0.98,
+    0.37
+   ],
+   "pick_minus_hb_per_seed": [
+    -0.31,
+    -2.24,
+    1.63
+   ],
+   "coverage": {
+    "pick": "11/12",
+    "panel": "11/12",
+    "panel_noshares": "10/12",
+    "hb": "10/12"
+   }
+  },
+  "cut: fries attach (pts)": {
+   "truth": -0.18,
+   "abs_err": {
+    "pick": 0.02,
+    "panel": 0.02,
+    "panel_noshares": 0.02,
+    "hb": 0.15
+   },
+   "pick_minus_hb": [
+    -0.12,
+    -0.2,
+    -0.05
+   ],
+   "pick_minus_hb_per_seed": [
+    -0.12,
+    -0.42,
+    0.17
+   ],
+   "coverage": {
+    "pick": "10/12",
+    "panel": "11/12",
+    "panel_noshares": "10/12",
+    "hb": "7/12"
+   }
+  },
+  "cut: drink attach (pts)": {
+   "truth": -0.06,
+   "abs_err": {
+    "pick": 0.01,
+    "panel": 0.01,
+    "panel_noshares": 0.02,
+    "hb": 0.02
+   },
+   "pick_minus_hb": [
+    -0.01,
+    -0.02,
+    -0.0
+   ],
+   "pick_minus_hb_per_seed": [
+    -0.01,
+    -0.05,
+    0.03
+   ],
+   "coverage": {
+    "pick": "11/12",
+    "panel": "10/12",
+    "panel_noshares": "10/12",
+    "hb": "12/12"
+   }
+  }
+ },
+ "twin": {
+  "n_surveys": 3,
+  "picks": [
+   "panel",
+   "panel",
+   "panel"
+  ],
+  "gains": [
+   19.4,
+   44.2,
+   36.7
+  ],
+  "shares": [
+   {
+    "group": 0.403,
+    "occasion": 0.0,
+    "item": 0.597
+   },
+   {
+    "group": 0.399,
+    "occasion": 0.013,
+    "item": 0.588
+   },
+   {
+    "group": 0.447,
+    "occasion": 0.001,
+    "item": 0.553
+   }
+  ],
+  "seconds": {
+   "panel": [
+    933,
+    980,
+    1048
+   ],
+   "panel_noshares": [
+    878,
+    1003,
+    758
+   ],
+   "hb": [
+    214,
+    202,
+    224
+   ]
+  },
+  "converged": {
+   "panel": [
+    false,
+    false,
+    false
+   ],
+   "panel_noshares": [
+    true,
+    false,
+    false
+   ]
+  },
+  "cut diversion to group (pts)": {
+   "truth": 49.7,
+   "abs_err": {
+    "pick": 4.14,
+    "panel": 4.14,
+    "panel_noshares": 13.72,
+    "hb": 13.48
+   },
+   "pick_minus_hb": [
+    -9.34,
+    -10.93,
+    -7.76
+   ],
+   "pick_minus_hb_per_seed": [
+    -9.34,
+    -12.86,
+    -5.82
+   ],
+   "coverage": {
+    "pick": "9/12",
+    "panel": "9/12",
+    "panel_noshares": "0/12",
+    "hb": "0/12"
+   }
+  },
+  "price +20% diversion to group (pts)": {
+   "truth": 48.38,
+   "abs_err": {
+    "pick": 2.91,
+    "panel": 2.91,
+    "panel_noshares": 12.42,
+    "hb": 12.14
+   },
+   "pick_minus_hb": [
+    -9.23,
+    -10.76,
+    -7.7
+   ],
+   "pick_minus_hb_per_seed": [
+    -9.23,
+    -14.42,
+    -4.04
+   ],
+   "coverage": {
+    "pick": "12/12",
+    "panel": "12/12",
+    "panel_noshares": "0/12",
+    "hb": "0/12"
+   }
+  },
+  "cut: change in check (cents)": {
+   "truth": -5.07,
+   "abs_err": {
+    "pick": 0.64,
+    "panel": 0.64,
+    "panel_noshares": 1.3,
+    "hb": 1.13
+   },
+   "pick_minus_hb": [
+    -0.49,
+    -1.15,
+    0.16
+   ],
+   "pick_minus_hb_per_seed": [
+    -0.49,
+    -1.59,
+    0.61
+   ],
+   "coverage": {
+    "pick": "12/12",
+    "panel": "12/12",
+    "panel_noshares": "7/12",
+    "hb": "10/12"
+   }
+  },
+  "cut: fries attach (pts)": {
+   "truth": -0.17,
+   "abs_err": {
+    "pick": 0.02,
+    "panel": 0.02,
+    "panel_noshares": 0.03,
+    "hb": 0.11
+   },
+   "pick_minus_hb": [
+    -0.08,
+    -0.13,
+    -0.04
+   ],
+   "pick_minus_hb_per_seed": [
+    -0.08,
+    -0.22,
+    0.06
+   ],
+   "coverage": {
+    "pick": "11/12",
+    "panel": "11/12",
+    "panel_noshares": "9/12",
+    "hb": "10/12"
+   }
+  },
+  "cut: drink attach (pts)": {
+   "truth": -0.06,
+   "abs_err": {
+    "pick": 0.02,
+    "panel": 0.02,
+    "panel_noshares": 0.02,
+    "hb": 0.05
+   },
+   "pick_minus_hb": [
+    -0.03,
+    -0.05,
+    -0.01
+   ],
+   "pick_minus_hb_per_seed": [
+    -0.03,
+    -0.1,
+    0.03
+   ],
+   "coverage": {
+    "pick": "11/12",
+    "panel": "11/12",
+    "panel_noshares": "9/12",
+    "hb": "9/12"
+   }
+  }
+ },
+ "twin_hungry": {
+  "n_surveys": 3,
+  "picks": [
+   "panel",
+   "panel",
+   "panel"
+  ],
+  "gains": [
+   457.4,
+   504.8,
+   507.3
+  ],
+  "shares": [
+   {
+    "group": 0.36,
+    "occasion": 0.163,
+    "item": 0.477
+   },
+   {
+    "group": 0.338,
+    "occasion": 0.169,
+    "item": 0.493
+   },
+   {
+    "group": 0.358,
+    "occasion": 0.169,
+    "item": 0.474
+   }
+  ],
+  "seconds": {
+   "panel": [
+    742,
+    1054,
+    986
+   ],
+   "panel_noshares": [
+    828,
+    784,
+    641
+   ],
+   "hb": [
+    219,
+    228,
+    218
+   ]
+  },
+  "converged": {
+   "panel": [
+    false,
+    false,
+    true
+   ],
+   "panel_noshares": [
+    true,
+    false,
+    false
+   ]
+  },
+  "cut diversion to group (pts)": {
+   "truth": 49.31,
+   "abs_err": {
+    "pick": 4.59,
+    "panel": 4.59,
+    "panel_noshares": 13.97,
+    "hb": 13.79
+   },
+   "pick_minus_hb": [
+    -9.2,
+    -10.64,
+    -7.76
+   ],
+   "pick_minus_hb_per_seed": [
+    -9.2,
+    -12.25,
+    -6.15
+   ],
+   "coverage": {
+    "pick": "3/12",
+    "panel": "3/12",
+    "panel_noshares": "0/12",
+    "hb": "0/12"
+   }
+  },
+  "price +20% diversion to group (pts)": {
+   "truth": 47.98,
+   "abs_err": {
+    "pick": 3.34,
+    "panel": 3.34,
+    "panel_noshares": 12.72,
+    "hb": 12.45
+   },
+   "pick_minus_hb": [
+    -9.11,
+    -10.62,
+    -7.6
+   ],
+   "pick_minus_hb_per_seed": [
+    -9.11,
+    -13.1,
+    -5.13
+   ],
+   "coverage": {
+    "pick": "9/12",
+    "panel": "9/12",
+    "panel_noshares": "0/12",
+    "hb": "0/12"
+   }
+  },
+  "cut: change in check (cents)": {
+   "truth": -5.71,
+   "abs_err": {
+    "pick": 1.02,
+    "panel": 1.02,
+    "panel_noshares": 3.59,
+    "hb": 3.38
+   },
+   "pick_minus_hb": [
+    -2.36,
+    -2.9,
+    -1.82
+   ],
+   "pick_minus_hb_per_seed": [
+    -2.36,
+    -3.53,
+    -1.18
+   ],
+   "coverage": {
+    "pick": "9/12",
+    "panel": "9/12",
+    "panel_noshares": "0/12",
+    "hb": "0/12"
+   }
+  },
+  "cut: fries attach (pts)": {
+   "truth": -0.19,
+   "abs_err": {
+    "pick": 0.02,
+    "panel": 0.02,
+    "panel_noshares": 0.15,
+    "hb": 0.16
+   },
+   "pick_minus_hb": [
+    -0.14,
+    -0.2,
+    -0.08
+   ],
+   "pick_minus_hb_per_seed": [
+    -0.14,
+    -0.15,
+    -0.13
+   ],
+   "coverage": {
+    "pick": "9/12",
+    "panel": "9/12",
+    "panel_noshares": "0/12",
+    "hb": "6/12"
+   }
+  },
+  "cut: drink attach (pts)": {
+   "truth": -0.09,
+   "abs_err": {
+    "pick": 0.02,
+    "panel": 0.02,
+    "panel_noshares": 0.11,
+    "hb": 0.11
+   },
+   "pick_minus_hb": [
+    -0.09,
+    -0.11,
+    -0.06
+   ],
+   "pick_minus_hb_per_seed": [
+    -0.09,
+    -0.13,
+    -0.05
+   ],
+   "coverage": {
+    "pick": "11/12",
+    "panel": "11/12",
+    "panel_noshares": "1/12",
+    "hb": "4/12"
+   }
+  }
+ }
+}

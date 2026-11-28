@@ -1,0 +1,32 @@
+✓ Initialized. View run at 
+https://modal.com/apps/<workspace>/main/ap-f4SZGUnGljbCnS2FtWGEYw
+✓ Created objects.
+├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T18/t18.py
+└── 🔨 Created function step.
+A240 ref: 2.9 s
+A240 acc_1024: 0.4 s
+A240 acc_4096: 0.0 s
+A240 acc_16384: 0.1 s
+A240 time_1024: 1.3 s
+A240 time_4096: 2.1 s
+A240 time_16384: 6.9 s
+A480 ref: 6.9 s
+A480 acc_1024: 0.5 s
+A480 acc_4096: 0.1 s
+A480 acc_16384: 0.3 s
+A480 time_1024: 4.6 s
+A480 time_4096: 6.9 s
+A480 time_16384: 20.0 s
+saved jsmoke_20.json (1394 s wall)
+saved jsmoke_40.json (1394 s wall)
+A720 ref: 13.4 s
+A720 acc_1024: 0.4 s
+A720 acc_4096: 0.2 s
+A720 acc_16384: 0.6 s
+A720 time_1024: 11.5 s
+A720 time_4096: 16.9 s
+A720 time_16384: 41.6 s
+saved jsmoke_60.json (1502 s wall)
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/<workspace>/main/ap-f4SZGUnGljbCnS2FtWGEYw

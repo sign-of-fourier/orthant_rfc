@@ -1,0 +1,26 @@
+== r1 all
+/home/ubuntu/projects/orthant_rfc/analysis/T19/t19.py:404: UserWarning: margin calibration slope outside [0.5, 2.0] (outcome 2 slope 0.31, outcome 3 slope 0.15, outcome 4 slope 0.31, outcome 12 slope 0.33); a slope near 1 is expected. This is the Cox calibration slope, a deliberately simple scale check on the fitted indices -- not a full calibration assessment, and not a sign the fit is invalid. It suggests the margins' probabilities may be worth calibrating (scikit-learn's CalibratedClassifierCV, for instance) before reading correlation_ closely, since stage two has no free parameter but the correlation to absorb margin error with. A slope far above 1 usually means the index was scored on rows it was fitted on, which cv= addresses. See calibration_ and docs/limitations.md.
+  m3.fit(Xtr, Ytr)
+/home/ubuntu/projects/orthant_rfc/analysis/T19/t19.py:367: RuntimeWarning: Mean of empty slice
+  full = np.nanmean(M, 0)[None]
+== r1 small
+/home/ubuntu/projects/orthant_rfc/analysis/T19/t19.py:404: UserWarning: margin calibration slope outside [0.5, 2.0] (outcome 3 slope 0.41, outcome 4 slope 0.46, outcome 5 slope -0.09, outcome 6 slope 0.17, outcome 14 slope -0.84, outcome 16 slope 0.44, outcome 20 slope -1.04); a slope near 1 is expected. This is the Cox calibration slope, a deliberately simple scale check on the fitted indices -- not a full calibration assessment, and not a sign the fit is invalid. It suggests the margins' probabilities may be worth calibrating (scikit-learn's CalibratedClassifierCV, for instance) before reading correlation_ closely, since stage two has no free parameter but the correlation to absorb margin error with. A slope far above 1 usually means the index was scored on rows it was fitted on, which cv= addresses. See calibration_ and docs/limitations.md.
+  m3.fit(Xtr, Ytr)
+/home/ubuntu/projects/orthant_rfc/analysis/T19/t19.py:367: RuntimeWarning: Mean of empty slice
+  full = np.nanmean(M, 0)[None]
+== r1 all_size
+/home/ubuntu/projects/orthant_rfc/analysis/T19/t19.py:367: RuntimeWarning: Mean of empty slice
+  full = np.nanmean(M, 0)[None]
+== r2 all
+/home/ubuntu/projects/orthant_rfc/analysis/T19/t19.py:404: UserWarning: margin calibration slope outside [0.5, 2.0] (outcome 4 slope 0.35); a slope near 1 is expected. This is the Cox calibration slope, a deliberately simple scale check on the fitted indices -- not a full calibration assessment, and not a sign the fit is invalid. It suggests the margins' probabilities may be worth calibrating (scikit-learn's CalibratedClassifierCV, for instance) before reading correlation_ closely, since stage two has no free parameter but the correlation to absorb margin error with. A slope far above 1 usually means the index was scored on rows it was fitted on, which cv= addresses. See calibration_ and docs/limitations.md.
+  m3.fit(Xtr, Ytr)
+/home/ubuntu/projects/orthant_rfc/analysis/T19/t19.py:367: RuntimeWarning: Mean of empty slice
+  full = np.nanmean(M, 0)[None]
+== r2 small
+/home/ubuntu/projects/orthant_rfc/analysis/T19/t19.py:404: UserWarning: margin calibration slope outside [0.5, 2.0] (outcome 3 slope -0.00, outcome 12 slope 0.45, outcome 17 slope 0.37, outcome 18 slope 0.31, outcome 20 slope -1.40); a slope near 1 is expected. This is the Cox calibration slope, a deliberately simple scale check on the fitted indices -- not a full calibration assessment, and not a sign the fit is invalid. It suggests the margins' probabilities may be worth calibrating (scikit-learn's CalibratedClassifierCV, for instance) before reading correlation_ closely, since stage two has no free parameter but the correlation to absorb margin error with. A slope far above 1 usually means the index was scored on rows it was fitted on, which cv= addresses. See calibration_ and docs/limitations.md.
+  m3.fit(Xtr, Ytr)
+/home/ubuntu/projects/orthant_rfc/analysis/T19/t19.py:367: RuntimeWarning: Mean of empty slice
+  full = np.nanmean(M, 0)[None]
+== r2 all_size
+/home/ubuntu/projects/orthant_rfc/analysis/T19/t19.py:367: RuntimeWarning: Mean of empty slice
+  full = np.nanmean(M, 0)[None]

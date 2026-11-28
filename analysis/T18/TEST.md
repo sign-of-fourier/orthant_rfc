@@ -223,7 +223,7 @@ orthant-based approximation stays close to the nested loop, which is still exact
 
 ## Step 0 results (2026-10-17): code works, the d = 240 reference needs a variable order
 
-**Run.** One H100 (info-29741), about 2.5 min wall, about $0.20. Files: `out/smoke_A36.json`,
+**Run.** One H100, about 2.5 min wall, about $0.20. Files: `out/smoke_A36.json`,
 `out/smoke_A240.json`, `out/smoke_A240_time.json`, `out/smoke.log`. The summary is `t18.py report smoke`.
 Errors are per respondent (n = 20) against the natural-order panel reference (2¹⁸ draws, 1 shift). That is
 indicative only: no CIs over shifts.
@@ -427,7 +427,7 @@ decisions). Files: `out/b2_{LN,MIX}_{copula,exact}.json`, `out/b2_summary.json`,
 
 ## Steps, time and cost
 
-All on Modal as ephemeral apps on profile info-29741, no keep-warm. Prices are the T10 list prices (H100
+All on Modal as ephemeral apps on our profile, no keep-warm. Prices are the T10 list prices (H100
 $3.95/h). Estimates scale T1's 73 s fit (d = 36, T4 GPU) by d² and are unverified until Step 0. I re-quote
 before every paid step.
 

@@ -1,0 +1,23 @@
+/home/ubuntu/projects/orthant_rfc/analysis/T43/t43.py:201: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  lam = float(torch.sigmoid(ab[0]) * 0.97 + 0.03)
+tree r0 BFP: nl lam 1.00 mu 0.72 (6 s), hbnl lam 1.00 mu 0.75 g 1.0
+tree r0 BPF: nl lam 0.96 mu 0.96 (3 s), hbnl lam 1.00 mu 1.00 g 1.0
+tree r0 FBP: nl lam 0.78 mu 0.63 (3 s), hbnl lam 0.80 mu 0.60 g 1.25
+tree r0 FPB: nl lam 0.76 mu 0.76 (2 s), hbnl lam 0.80 mu 0.80 g 1.25
+tree r0 PBF: nl lam 0.96 mu 0.96 (2 s), hbnl lam 1.00 mu 1.00 g 1.0
+tree r0 PFB: nl lam 1.00 mu 0.83 (3 s), hbnl lam 1.00 mu 0.75 g 1.25
+tree r0 hb         TV 0.281 same brand 0.175 (0.255) flavor 0.179 (0.455) [1 s]
+tree r0 nl:BFP     TV 0.261 same brand 0.296 (0.255) flavor 0.297 (0.455) [0 s]
+tree r0 hbnl:BFP   TV 0.211 same brand 0.292 (0.255) flavor 0.296 (0.455) [5 s]
+tree r0 nl:BPF     TV 0.317 same brand 0.178 (0.255) flavor 0.147 (0.455) [0 s]
+tree r0 hbnl:BPF   TV 0.281 same brand 0.175 (0.255) flavor 0.179 (0.455) [1 s]
+tree r0 nl:FBP     TV 0.133 same brand 0.231 (0.255) flavor 0.405 (0.455) [0 s]
+tree r0 hbnl:FBP   TV 0.127 same brand 0.281 (0.255) flavor 0.422 (0.455) [5 s]
+tree r0 nl:FPB     TV 0.176 same brand 0.132 (0.255) flavor 0.347 (0.455) [0 s]
+tree r0 hbnl:FPB   TV 0.159 same brand 0.161 (0.255) flavor 0.326 (0.455) [4 s]
+tree r0 nl:PBF     TV 0.320 same brand 0.153 (0.255) flavor 0.148 (0.455) [0 s]
+tree r0 hbnl:PBF   TV 0.281 same brand 0.175 (0.255) flavor 0.179 (0.455) [1 s]
+tree r0 nl:PFB     TV 0.234 same brand 0.124 (0.255) flavor 0.278 (0.455) [0 s]
+tree r0 hbnl:PFB   TV 0.219 same brand 0.140 (0.255) flavor 0.354 (0.455) [4 s]
+tree r0 choson     TV 0.141 same brand 0.265 (0.255) flavor 0.480 (0.455) [8 s]

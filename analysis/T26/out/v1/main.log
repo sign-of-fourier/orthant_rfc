@@ -1,5 +1,5 @@
 ✓ Initialized. View run at 
-https://modal.com/apps/info-29741/main/ap-29n3XPLPNFHP45jqzUACvL
+https://modal.com/apps/<workspace>/main/ap-29n3XPLPNFHP45jqzUACvL
 ✓ Created objects.
 ├── 🔨 Created mount 
 │   /home/ubuntu/projects/orthant_rfc/analysis/T26/out/pilot_high_summary.json
@@ -19,5 +19,5 @@ https://modal.com/apps/info-29741/main/ap-29n3XPLPNFHP45jqzUACvL
 [00:14:16] reference high: best 57.943, sim best 57.876, sim at ranks 1/2/10/50/100/500 [57.876, 57.331, 56.738, 55.815, 55.256, 53.337]
 Stopping app - local entrypoint completed.
 ✓ App completed. View run at 
-https://modal.com/apps/info-29741/main/ap-29n3XPLPNFHP45jqzUACvL
+https://modal.com/apps/<workspace>/main/ap-29n3XPLPNFHP45jqzUACvL
 [00:14:29] main run done in 261 s; spend ~$0.33

@@ -1,6 +1,6 @@
 [23:45:04] T14 B full: 1869 households, 149789 trips (112319 training), X 47 columns
 ✓ Initialized. View run at 
-https://modal.com/apps/info-29741/main/ap-5cS6ebTR5VkYLCiQ17DH2B
+https://modal.com/apps/<workspace>/main/ap-5cS6ebTR5VkYLCiQ17DH2B
 ✓ Created objects.
 ├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T14/run_b.py
 ├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T3/t3.py
@@ -14,7 +14,7 @@ https://modal.com/apps/info-29741/main/ap-5cS6ebTR5VkYLCiQ17DH2B
 [00:24:07] CS-F subsets [['eggs', 'butter', 'aluminum foil', 'refrig. cookie dough'], ['sugar', 'chocolate chips', 'marshmallows', 'baking nuts', 'graham crackers'], ['flour', 'shortening', 'baking powder/soda', 'extracts', 'pie filling'], ['cream cheese', 'muffin/cornbread mix', 'cooking spray', 'pie crust', 'whipped topping'], ['cake mix', 'frosting', 'brownie mix', 'oil', 'cake decor/icing']]; gate {'passed': True, 'linked': ['eggs', 'sugar', 'flour', 'butter', 'cream cheese', 'cake mix', 'frosting', 'brownie mix', 'muffin/cornbread mix', 'chocolate chips', 'marshmallows', 'baking nuts', 'oil', 'cooking spray', 'shortening', 'baking powder/soda', 'extracts', 'pie filling', 'pie crust', 'whipped topping', 'cake decor/icing', 'graham crackers'], 'size': 22, 'staple_pairs': {'median': 0.15819956483162814, 'max': 0.4839756176797043, 'frac_ge_02': 0.36046511627906974}, 'nonstaple_pairs': {'median': 0.16176438252336542, 'max': 0.9186377946979578, 'frac_ge_02': 0.4105263157894737}, 'linked_without_staples': {'passed': True, 'linked': ['flour', 'butter', 'cream cheese', 'cake mix', 'frosting', 'brownie mix', 'muffin/cornbread mix', 'chocolate chips', 'marshmallows', 'baking nuts', 'cooking spray', 'shortening', 'baking powder/soda', 'extracts', 'pie filling', 'pie crust', 'whipped topping', 'cake decor/icing', 'graham crackers'], 'size': 19}}
 [13:09:25] T14 B full: 1869 households, 149789 trips (112319 training), X 47 columns
 ✓ Initialized. View run at 
-https://modal.com/apps/info-29741/main/ap-JPpcL7rnA9hn12NMQ9dS7P
+https://modal.com/apps/<workspace>/main/ap-JPpcL7rnA9hn12NMQ9dS7P
 ✓ Created objects.
 ├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T14/run_b.py
 ├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T3/t3.py
@@ -162,5 +162,5 @@ https://modal.com/apps/info-29741/main/ap-JPpcL7rnA9hn12NMQ9dS7P
 [14:06:07] score_ctrl_S-MVP_9_ifm ok (3402 s)
 Stopping app - local entrypoint completed.
 ✓ App completed. View run at 
-https://modal.com/apps/info-29741/main/ap-JPpcL7rnA9hn12NMQ9dS7P
+https://modal.com/apps/<workspace>/main/ap-JPpcL7rnA9hn12NMQ9dS7P
 [14:06:10] done (3406 s); summary: python analysis/T14/run_b.py summary full

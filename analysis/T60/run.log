@@ -1,0 +1,67 @@
+✓ Initialized. View run at 
+https://modal.com/apps/<workspace>/main/ap-3bGAHT1nJY8cUuHREZvwUN
+✓ Created objects.
+├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T60/t60.py
+├── 🔨 Created mount PythonPackage:conjoint
+└── 🔨 Created function run_one.
+╭─ Modal Deprecation Warning (2025-06-27) ─────────────────────────────────────╮
+│ Function.map currently leaks an internal exception wrapping type             │
+│ (modal.exceptions.UserCodeException) when `return_exceptions=True` is set.   │
+│ In the future, this will change, and the underlying exception will be        │
+│ returned directly.                                                           │
+│ To opt into the future behavior and silence this warning, add                │
+│ `wrap_returned_exceptions=False`:                                            │
+│                                                                              │
+│     f.map(..., return_exceptions=True, wrap_returned_exceptions=False)       │
+│                                                                              │
+│ Source: /home/ubuntu/projects/orthant_rfc/analysis/T60/t60.py:173            │
+│   for c, r in zip(cfgs, run_one.map(cfgs, return_exceptions=True)):          │
+╰──────────────────────────────────────────────────────────────────────────────╯
+an error occurred during closing of asynchronous generator <async_generator object async_merge at 0x7264e6da9010>
+asyncgen: <async_generator object async_merge at 0x7264e6da9010>
+Traceback (most recent call last):
+  File "/home/ubuntu/miniconda3/lib/python3.12/site-packages/modal/_utils/async_utils.py", line 807, in __iter__
+    yield from run_async_gen(runner, self._async_iterable)
+GeneratorExit
+
+During handling of the above exception, another exception occurred:
+
+RuntimeError: aclose(): asynchronous generator is already running
+an error occurred during closing of asynchronous generator <async_generator object _Function._map at 0x7264e2167890>
+asyncgen: <async_generator object _Function._map at 0x7264e2167890>
+Traceback (most recent call last):
+  File "/home/ubuntu/miniconda3/lib/python3.12/site-packages/modal/_utils/async_utils.py", line 807, in __iter__
+    yield from run_async_gen(runner, self._async_iterable)
+GeneratorExit
+
+During handling of the above exception, another exception occurred:
+
+RuntimeError: aclose(): asynchronous generator is already running
+an error occurred during closing of asynchronous generator <async_generator object Synchronizer._run_generator_async at 0x7264e2175360>
+asyncgen: <async_generator object Synchronizer._run_generator_async at 0x7264e2175360>
+Traceback (most recent call last):
+  File "/home/ubuntu/miniconda3/lib/python3.12/site-packages/modal/_utils/async_utils.py", line 807, in __iter__
+    yield from run_async_gen(runner, self._async_iterable)
+GeneratorExit
+
+During handling of the above exception, another exception occurred:
+
+RuntimeError: aclose(): asynchronous generator is already running
+{"truth": "null", "seed": 1}
+{"truth": "null", "seed": 2}
+{"truth": "null", "seed": 3}
+{"truth": "twin", "seed": 1}
+{"truth": "twin", "seed": 2}
+{"truth": "twin", "seed": 3}
+{"truth": "twin_taste", "seed": 1}
+{"truth": "twin_taste", "seed": 2}
+{"truth": "twin_taste", "seed": 3}
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/<workspace>/main/ap-3bGAHT1nJY8cUuHREZvwUN
+Task was destroyed but it is pending!
+task: <Task pending name='Task-1573' coro=<<async_generator_athrow without __name__>()> wait_for=<Future pending cb=[shield.<locals>._outer_done_callback() at /home/ubuntu/miniconda3/lib/python3.12/asyncio/tasks.py:922, Task.task_wakeup()]>>
+Task was destroyed but it is pending!
+task: <Task pending name='Task-1582' coro=<Synchronizer._run_function_async() done, defined at /home/ubuntu/miniconda3/lib/python3.12/site-packages/synchronicity/synchronizer.py:413> wait_for=<Future pending cb=[shield.<locals>._outer_done_callback() at /home/ubuntu/miniconda3/lib/python3.12/asyncio/tasks.py:922, Task.task_wakeup()]> cb=[shield.<locals>._inner_done_callback() at /home/ubuntu/miniconda3/lib/python3.12/asyncio/tasks.py:905]>
+Task was destroyed but it is pending!
+task: <Task cancelling name='Task-387' coro=<async_merge.<locals>.producer() running at /home/ubuntu/miniconda3/lib/python3.12/site-packages/modal/_utils/async_utils.py:1038> wait_for=<Future pending cb=[shield.<locals>._outer_done_callback() at /home/ubuntu/miniconda3/lib/python3.12/asyncio/tasks.py:922, Task.task_wakeup()]> cb=[gather.<locals>._done_callback() at /home/ubuntu/miniconda3/lib/python3.12/asyncio/tasks.py:767]>

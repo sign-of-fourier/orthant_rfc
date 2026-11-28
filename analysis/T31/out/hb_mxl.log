@@ -1,5 +1,5 @@
 ✓ Initialized. View run at 
-https://modal.com/apps/markshipman4273/main/ap-SuMjFwFSEFuykWmNtyz4kd
+https://modal.com/apps/<workspace>/main/ap-SuMjFwFSEFuykWmNtyz4kd
 ✓ Created objects.
 ├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T29/t29.py
 ├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T18/t18.py
@@ -22,4 +22,4 @@ https://modal.com/apps/markshipman4273/main/ap-SuMjFwFSEFuykWmNtyz4kd
 [20:07:00] hb mxl J=60 r4: 1.8 min
 Stopping app - local entrypoint completed.
 ✓ App completed. View run at 
-https://modal.com/apps/markshipman4273/main/ap-SuMjFwFSEFuykWmNtyz4kd
+https://modal.com/apps/<workspace>/main/ap-SuMjFwFSEFuykWmNtyz4kd

@@ -1,5 +1,5 @@
 ✓ Initialized. View run at 
-https://modal.com/apps/markshipman4273/main/ap-Ai7XkC2AZc4ersyEKN6NnI
+https://modal.com/apps/<workspace>/main/ap-Ai7XkC2AZc4ersyEKN6NnI
 ✓ Created objects.
 ├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T55/t55.py
 ├── 🔨 Created mount PythonPackage:conjoint
@@ -9,4 +9,4 @@ uneven {"n": 20, "seconds": 23.5, "converged": 20, "mae": {"model": [0.0337, 0.0
 full {"n": 20, "seconds": 32.2, "converged": 20, "mae": {"model": [0.0272, 0.024, 0.0305], "raw": [0.0312, 0.0281, 0.0342], "diff": [-0.0039, -0.0052, -0.0026], "better": "lower"}, "cover": {"model": [0.9146, 0.8788, 0.9504], "raw": [0.9333, 0.9072, 0.9594], "diff": [-0.0187, -0.0456, 0.0081], "better": "nearer 0.95"}, "width": {"model": [0.1213, 0.1203, 0.1222], "raw": [0.1463, 0.145, 0.1475], "diff": [-0.025, -0.0259, -0.0241], "better": "lower"}, "right": {"model": [0.7012, 0.6872, 0.7151], "raw": [0.5815, 0.5668, 0.5963], "diff": [0.1196, 0.1029, 0.1364], "better": "higher"}, "wrong": {"model": [0.0006, -0.0006, 0.0018], "raw": [0.0012, -0.0004, 0.0028], "diff": [-0.0006, -0.0018, 0.0006], "better": "lower"}, "lead": {"model": [0.7333, 0.6317, 0.835], "raw": [0.7167, 0.5979, 0.8354], "diff": [0.0167, -0.0942, 0.1276], "better": "higher"}}
 Stopping app - local entrypoint completed.
 ✓ App completed. View run at 
-https://modal.com/apps/markshipman4273/main/ap-Ai7XkC2AZc4ersyEKN6NnI
+https://modal.com/apps/<workspace>/main/ap-Ai7XkC2AZc4ersyEKN6NnI

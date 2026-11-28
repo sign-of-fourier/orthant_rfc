@@ -1,5 +1,5 @@
 ✓ Initialized. View run at 
-https://modal.com/apps/info-29741/main/ap-v47CRMUaLh1qfuhvuEYMj0
+https://modal.com/apps/<workspace>/main/ap-v47CRMUaLh1qfuhvuEYMj0
 ✓ Created objects.
 ├── 🔨 Created mount 
 │   /home/ubuntu/projects/orthant_rfc/analysis/T25/out/lc_c1.json
@@ -23,6 +23,6 @@ During handling of the above exception, another exception occurred:
 RuntimeError: aclose(): asynchronous generator is already running
 Stopping app - local entrypoint completed.
 ✓ App completed. View run at 
-https://modal.com/apps/info-29741/main/ap-v47CRMUaLh1qfuhvuEYMj0
+https://modal.com/apps/<workspace>/main/ap-v47CRMUaLh1qfuhvuEYMj0
 Task was destroyed but it is pending!
 task: <Task pending name='Task-4152' coro=<Synchronizer._run_function_async() done, defined at /home/ubuntu/miniconda3/lib/python3.12/site-packages/synchronicity/synchronizer.py:413> wait_for=<Future pending cb=[shield.<locals>._outer_done_callback() at /home/ubuntu/miniconda3/lib/python3.12/asyncio/tasks.py:922, Task.task_wakeup()]>>

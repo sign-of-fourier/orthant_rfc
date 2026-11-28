@@ -1,0 +1,23 @@
+/home/ubuntu/projects/orthant_rfc/analysis/T43/t43.py:201: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  lam = float(torch.sigmoid(ab[0]) * 0.97 + 0.03)
+uneven r2 BFP: nl lam 0.89 mu 0.64 (3 s), hbnl lam 0.80 mu 0.60 g 1.25
+uneven r2 BPF: nl lam 0.85 mu 0.85 (3 s), hbnl lam 0.80 mu 0.80 g 1.25
+uneven r2 FBP: nl lam 0.78 mu 0.60 (2 s), hbnl lam 0.80 mu 0.60 g 1.25
+uneven r2 FPB: nl lam 0.76 mu 0.75 (2 s), hbnl lam 0.80 mu 0.80 g 1.25
+uneven r2 PBF: nl lam 0.98 mu 0.89 (1 s), hbnl lam 1.00 mu 0.75 g 1.25
+uneven r2 PFB: nl lam 1.00 mu 0.82 (3 s), hbnl lam 1.00 mu 0.75 g 1.25
+uneven r2 hb         TV 0.377 same brand 0.171 (0.359) flavor 0.182 (0.452) [1 s]
+uneven r2 nl:BFP     TV 0.338 same brand 0.368 (0.359) flavor 0.287 (0.452) [0 s]
+uneven r2 hbnl:BFP   TV 0.273 same brand 0.416 (0.359) flavor 0.285 (0.452) [5 s]
+uneven r2 nl:BPF     TV 0.359 same brand 0.266 (0.359) flavor 0.139 (0.452) [0 s]
+uneven r2 hbnl:BPF   TV 0.303 same brand 0.320 (0.359) flavor 0.167 (0.452) [4 s]
+uneven r2 nl:FBP     TV 0.276 same brand 0.253 (0.359) flavor 0.420 (0.452) [0 s]
+uneven r2 hbnl:FBP   TV 0.255 same brand 0.276 (0.359) flavor 0.422 (0.452) [5 s]
+uneven r2 nl:FPB     TV 0.290 same brand 0.130 (0.359) flavor 0.352 (0.452) [0 s]
+uneven r2 hbnl:FPB   TV 0.275 same brand 0.157 (0.359) flavor 0.327 (0.452) [4 s]
+uneven r2 nl:PBF     TV 0.371 same brand 0.222 (0.359) flavor 0.135 (0.452) [0 s]
+uneven r2 hbnl:PBF   TV 0.350 same brand 0.349 (0.359) flavor 0.145 (0.452) [4 s]
+uneven r2 nl:PFB     TV 0.328 same brand 0.122 (0.359) flavor 0.288 (0.452) [0 s]
+uneven r2 hbnl:PFB   TV 0.299 same brand 0.136 (0.359) flavor 0.356 (0.452) [4 s]
+uneven r2 choson     TV 0.099 same brand 0.393 (0.359) flavor 0.485 (0.452) [8 s]

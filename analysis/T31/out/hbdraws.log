@@ -1,5 +1,5 @@
 ✓ Initialized. View run at 
-https://modal.com/apps/markshipman4273/main/ap-QkfmCt6xDVezsCgozuo17m
+https://modal.com/apps/<workspace>/main/ap-QkfmCt6xDVezsCgozuo17m
 ✓ Created objects.
 ├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T29/t29.py
 ├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T18/t18.py
@@ -37,9 +37,9 @@ https://modal.com/apps/markshipman4273/main/ap-QkfmCt6xDVezsCgozuo17m
 [21:05:20] hb draws est r4: 1.4 min
 Stopping app - local entrypoint completed.
 ✓ App completed. View run at 
-https://modal.com/apps/markshipman4273/main/ap-QkfmCt6xDVezsCgozuo17m
+https://modal.com/apps/<workspace>/main/ap-QkfmCt6xDVezsCgozuo17m
 ✓ Initialized. View run at 
-https://modal.com/apps/markshipman4273/main/ap-M81C0ZVHTMHvEZiYoVdTSJ
+https://modal.com/apps/<workspace>/main/ap-M81C0ZVHTMHvEZiYoVdTSJ
 ✓ Created objects.
 ├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T29/t29.py
 ├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T18/t18.py
@@ -62,4 +62,4 @@ https://modal.com/apps/markshipman4273/main/ap-M81C0ZVHTMHvEZiYoVdTSJ
 [21:09:24] hb draws stress r4: 1.7 min
 Stopping app - local entrypoint completed.
 ✓ App completed. View run at 
-https://modal.com/apps/markshipman4273/main/ap-M81C0ZVHTMHvEZiYoVdTSJ
+https://modal.com/apps/<workspace>/main/ap-M81C0ZVHTMHvEZiYoVdTSJ

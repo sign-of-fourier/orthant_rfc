@@ -1,0 +1,78 @@
+[
+ {
+  "seed": 1,
+  "noise": "gumbel",
+  "n": 4000,
+  "shares": {
+   "group": 0.08232846040781067,
+   "occasion": 0.0003087421262752195,
+   "item": 0.9173617974659143
+  },
+  "shares_ci": {
+   "group": [
+    0.0204,
+    0.2545
+   ],
+   "occasion": [
+    0.0003,
+    0.0003
+   ],
+   "item": [
+    0.7452,
+    0.9792
+   ]
+  },
+  "ll": -90080.02018302072,
+  "converged": true,
+  "at_bounds": [
+   12
+  ],
+  "seconds": 2393.725097179413,
+  "buy_rate": 0.93365
+ },
+ {
+  "seed": 2,
+  "noise": "gumbel",
+  "n": 4000,
+  "shares": {
+   "group": 0.1385960667412166,
+   "occasion": 0.0002898709153522791,
+   "item": 0.8611130623434312
+  },
+  "shares_ci": {
+   "group": [
+    0.0664,
+    0.2693
+   ],
+   "occasion": [
+    0.0002,
+    0.0003
+   ],
+   "item": [
+    0.7305,
+    0.9333
+   ]
+  },
+  "ll": -90178.15633652834,
+  "converged": true,
+  "at_bounds": [
+   12
+  ],
+  "seconds": 1948.5608332157135,
+  "buy_rate": 0.9346
+ },
+ {
+  "cfg": [
+   1,
+   16000
+  ],
+  "error": "FunctionTimeoutError: Task's current input in-01M7X7P26NN1JNVDPTHQ2GDQRS:1795203729642-0 hit its timeout of 2400s"
+ },
+ {
+  "cfg": [
+   2,
+   16000
+  ],
+  "error": "FunctionTimeoutError: Task's current input in-01M7X7P28VP9XBZA3FZBRNCAWP:1795203729708-0 hit its timeout of 2400s"
+ }
+]

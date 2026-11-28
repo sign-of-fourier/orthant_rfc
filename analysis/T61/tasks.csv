@@ -1,0 +1,93 @@
+position,task,drink,price
+1,D1,Coca-Cola,2.59
+1,D1,Diet Coke,2.89
+1,D1,Coke Zero Sugar,2.59
+1,D1,Pepsi,2.59
+1,D1,Pepsi Zero Sugar,1.99
+1,D1,Sprite,1.99
+1,D1,Dr Pepper,2.29
+1,D1,Store-brand cola,1.89
+2,D2,Coca-Cola,2.89
+2,D2,Diet Coke,1.99
+2,D2,Coke Zero Sugar,2.29
+2,D2,Pepsi,1.99
+2,D2,Pepsi Zero Sugar,2.29
+2,D2,Sprite,2.29
+2,D2,Dr Pepper,2.29
+2,D2,Store-brand cola,1.29
+3,D3,Coca-Cola,2.29
+3,D3,Diet Coke,2.59
+3,D3,Coke Zero Sugar,2.29
+3,D3,Pepsi,2.29
+3,D3,Pepsi Zero Sugar,1.99
+3,D3,Sprite,2.59
+3,D3,Dr Pepper,1.99
+3,D3,Store-brand cola,1.59
+4,D4,Coca-Cola,1.99
+4,D4,Diet Coke,2.29
+4,D4,Coke Zero Sugar,1.99
+4,D4,Pepsi,1.99
+4,D4,Pepsi Zero Sugar,2.59
+4,D4,Sprite,2.59
+4,D4,Dr Pepper,2.59
+4,D4,Store-brand cola,1.89
+5,O1,Diet Coke,2.89
+5,O1,Coke Zero Sugar,2.59
+5,O1,Pepsi,2.59
+5,O1,Pepsi Zero Sugar,1.99
+5,O1,Sprite,1.99
+5,O1,Dr Pepper,2.29
+5,O1,Store-brand cola,1.89
+6,D5,Coca-Cola,1.99
+6,D5,Diet Coke,2.59
+6,D5,Coke Zero Sugar,1.99
+6,D5,Pepsi,2.59
+6,D5,Pepsi Zero Sugar,2.59
+6,D5,Sprite,1.99
+6,D5,Dr Pepper,2.59
+6,D5,Store-brand cola,1.29
+7,O2,Coca-Cola,2.89
+7,O2,Coke Zero Sugar,2.29
+7,O2,Pepsi,1.99
+7,O2,Pepsi Zero Sugar,2.29
+7,O2,Sprite,2.29
+7,O2,Dr Pepper,2.29
+7,O2,Store-brand cola,1.29
+8,D6,Coca-Cola,2.29
+8,D6,Diet Coke,2.29
+8,D6,Coke Zero Sugar,2.89
+8,D6,Pepsi,2.29
+8,D6,Pepsi Zero Sugar,2.89
+8,D6,Sprite,2.89
+8,D6,Dr Pepper,1.99
+8,D6,Store-brand cola,1.59
+9,O3,Coca-Cola,2.29
+9,O3,Diet Coke,2.59
+9,O3,Pepsi,2.29
+9,O3,Pepsi Zero Sugar,1.99
+9,O3,Sprite,2.59
+9,O3,Dr Pepper,1.99
+9,O3,Store-brand cola,1.59
+10,D7,Coca-Cola,2.59
+10,D7,Diet Coke,1.99
+10,D7,Coke Zero Sugar,2.59
+10,D7,Pepsi,2.89
+10,D7,Pepsi Zero Sugar,2.29
+10,D7,Sprite,2.29
+10,D7,Dr Pepper,2.89
+10,D7,Store-brand cola,2.19
+11,O4,Coca-Cola,1.99
+11,O4,Diet Coke,2.29
+11,O4,Coke Zero Sugar,1.99
+11,O4,Pepsi Zero Sugar,2.59
+11,O4,Sprite,2.59
+11,O4,Dr Pepper,2.59
+11,O4,Store-brand cola,1.89
+12,R5,Coca-Cola,1.99
+12,R5,Diet Coke,2.59
+12,R5,Coke Zero Sugar,1.99
+12,R5,Pepsi,2.59
+12,R5,Pepsi Zero Sugar,2.59
+12,R5,Sprite,1.99
+12,R5,Dr Pepper,2.59
+12,R5,Store-brand cola,1.29

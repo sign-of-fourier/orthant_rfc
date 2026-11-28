@@ -1,0 +1,39 @@
+✓ Initialized. View run at 
+https://modal.com/apps/<workspace>/main/ap-hfJXCLv3XCyd2Lc28VUqgx
+✓ Created objects.
+├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T41/t41.py
+├── 🔨 Created mount PythonPackage:conjoint
+└── 🔨 Created function fit_h100.
+logit: LL -70952.6 (0.97s)
+logit: LL -71110.9 (0.78s)
+logit: LL -71123.6 (0.83s)
+logit: LL -72138.8 (1.16s)
+logit: LL -72094.0 (0.71s)
+logit: LL -71071.9 (0.91s)
+MNP: LL -68835.2, 102 iterations, 4 order rounds, ABNORMAL:  (174s)
+MNP: LL -67318.1, 107 iterations, 4 order rounds, CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH (224s)
+MNP: LL -67446.9, 85 iterations, 4 order rounds, ABNORMAL:  (241s)
+MNP: LL -67406.3, 84 iterations, 4 order rounds, ABNORMAL:  (249s)
+MNP: LL -68862.4, 153 iterations, 4 order rounds, CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL (249s)
+MNP float64 finish: LL -68845.2, CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL (295s)
+MNP float64 finish: LL -67332.6, CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL (358s)
+MNP float64 finish: LL -67438.5, CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL (356s)
+HB logit: acceptance 0.27 (22s)
+MNP float64 finish: LL -67404.1, CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL (385s)
+MNP float64 finish: LL -68865.4, CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL (402s)
+MNP: LL -67261.2, 91 iterations, 4 order rounds, CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH (429s)
+HB logit: acceptance 0.27 (24s)
+HB logit: acceptance 0.27 (22s)
+[17:06:35] fit uneven r1: 7.4 min ({"logit": 1, "mnp_fit": 358, "mnp_se": 54, "hb": 24})
+HB logit: acceptance 0.27 (25s)
+[17:07:04] fit uneven r2: 7.8 min ({"logit": 1, "mnp_fit": 385, "mnp_se": 55, "hb": 25})
+HB logit: acceptance 0.27 (24s)
+MNP float64 finish: LL -67269.6, CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL (542s)
+HB logit: acceptance 0.27 (30s)
+[17:10:04] fit uneven r3: 10.8 min ({"logit": 1, "mnp_fit": 542, "mnp_se": 67, "hb": 30})
+[17:10:04] fit uneven r4: 7.3 min ({"logit": 1, "mnp_fit": 356, "mnp_se": 55, "hb": 22})
+[17:10:04] fit flat r0: 6.1 min ({"logit": 1, "mnp_fit": 295, "mnp_se": 45, "hb": 22})
+[17:10:05] fit flat r1: 8.1 min ({"logit": 1, "mnp_fit": 402, "mnp_se": 56, "hb": 24})
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/<workspace>/main/ap-hfJXCLv3XCyd2Lc28VUqgx

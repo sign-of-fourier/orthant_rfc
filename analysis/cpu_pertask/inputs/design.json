@@ -1,0 +1,434 @@
+{
+  "attributes": [
+    {
+      "name": "brand",
+      "levels": [
+        "Volt",
+        "Surge",
+        "Apex",
+        "Nova",
+        "Bolt"
+      ],
+      "kind": "categorical",
+      "ref": null
+    },
+    {
+      "name": "flavor",
+      "levels": [
+        "Original",
+        "Berry",
+        "Citrus",
+        "Mango"
+      ],
+      "kind": "categorical",
+      "ref": null
+    },
+    {
+      "name": "pack",
+      "levels": [
+        "250ml can",
+        "500ml can"
+      ],
+      "kind": "categorical",
+      "ref": null
+    },
+    {
+      "name": "price",
+      "levels": [
+        1.49,
+        1.99,
+        2.49,
+        2.99
+      ],
+      "kind": "linear",
+      "ref": 2.24
+    }
+  ],
+  "none": true,
+  "price": "price",
+  "meta": {
+    "study": "20-product energy drink shelf (showcase)",
+    "currency": "USD",
+    "shelf": [
+      {
+        "brand": "Volt",
+        "flavor": "Original",
+        "pack": "250ml can",
+        "price": 1.99
+      },
+      {
+        "brand": "Volt",
+        "flavor": "Original",
+        "pack": "500ml can",
+        "price": 2.49
+      },
+      {
+        "brand": "Volt",
+        "flavor": "Berry",
+        "pack": "250ml can",
+        "price": 1.99
+      },
+      {
+        "brand": "Volt",
+        "flavor": "Citrus",
+        "pack": "250ml can",
+        "price": 1.99
+      },
+      {
+        "brand": "Surge",
+        "flavor": "Berry",
+        "pack": "250ml can",
+        "price": 1.99
+      },
+      {
+        "brand": "Surge",
+        "flavor": "Berry",
+        "pack": "500ml can",
+        "price": 2.49
+      },
+      {
+        "brand": "Surge",
+        "flavor": "Mango",
+        "pack": "250ml can",
+        "price": 1.99
+      },
+      {
+        "brand": "Surge",
+        "flavor": "Original",
+        "pack": "500ml can",
+        "price": 2.49
+      },
+      {
+        "brand": "Apex",
+        "flavor": "Citrus",
+        "pack": "250ml can",
+        "price": 1.99
+      },
+      {
+        "brand": "Apex",
+        "flavor": "Citrus",
+        "pack": "500ml can",
+        "price": 2.49
+      },
+      {
+        "brand": "Apex",
+        "flavor": "Original",
+        "pack": "250ml can",
+        "price": 1.99
+      },
+      {
+        "brand": "Apex",
+        "flavor": "Mango",
+        "pack": "500ml can",
+        "price": 2.49
+      },
+      {
+        "brand": "Nova",
+        "flavor": "Mango",
+        "pack": "250ml can",
+        "price": 1.99
+      },
+      {
+        "brand": "Nova",
+        "flavor": "Mango",
+        "pack": "500ml can",
+        "price": 2.49
+      },
+      {
+        "brand": "Nova",
+        "flavor": "Berry",
+        "pack": "500ml can",
+        "price": 2.49
+      },
+      {
+        "brand": "Nova",
+        "flavor": "Citrus",
+        "pack": "250ml can",
+        "price": 1.99
+      },
+      {
+        "brand": "Bolt",
+        "flavor": "Original",
+        "pack": "250ml can",
+        "price": 1.99
+      },
+      {
+        "brand": "Bolt",
+        "flavor": "Berry",
+        "pack": "250ml can",
+        "price": 1.99
+      },
+      {
+        "brand": "Bolt",
+        "flavor": "Citrus",
+        "pack": "500ml can",
+        "price": 2.49
+      },
+      {
+        "brand": "Bolt",
+        "flavor": "Mango",
+        "pack": "250ml can",
+        "price": 1.99
+      }
+    ],
+    "scenarios": [
+      {
+        "label": "Today's shelf",
+        "products": [
+          {
+            "brand": "Volt",
+            "flavor": "Original",
+            "pack": "250ml can",
+            "price": 1.99
+          },
+          {
+            "brand": "Volt",
+            "flavor": "Original",
+            "pack": "500ml can",
+            "price": 2.49
+          },
+          {
+            "brand": "Volt",
+            "flavor": "Berry",
+            "pack": "250ml can",
+            "price": 1.99
+          },
+          {
+            "brand": "Volt",
+            "flavor": "Citrus",
+            "pack": "250ml can",
+            "price": 1.99
+          },
+          {
+            "brand": "Surge",
+            "flavor": "Berry",
+            "pack": "250ml can",
+            "price": 1.99
+          },
+          {
+            "brand": "Surge",
+            "flavor": "Berry",
+            "pack": "500ml can",
+            "price": 2.49
+          },
+          {
+            "brand": "Surge",
+            "flavor": "Mango",
+            "pack": "250ml can",
+            "price": 1.99
+          },
+          {
+            "brand": "Surge",
+            "flavor": "Original",
+            "pack": "500ml can",
+            "price": 2.49
+          },
+          {
+            "brand": "Apex",
+            "flavor": "Citrus",
+            "pack": "250ml can",
+            "price": 1.99
+          },
+          {
+            "brand": "Apex",
+            "flavor": "Citrus",
+            "pack": "500ml can",
+            "price": 2.49
+          },
+          {
+            "brand": "Apex",
+            "flavor": "Original",
+            "pack": "250ml can",
+            "price": 1.99
+          },
+          {
+            "brand": "Apex",
+            "flavor": "Mango",
+            "pack": "500ml can",
+            "price": 2.49
+          },
+          {
+            "brand": "Nova",
+            "flavor": "Mango",
+            "pack": "250ml can",
+            "price": 1.99
+          },
+          {
+            "brand": "Nova",
+            "flavor": "Mango",
+            "pack": "500ml can",
+            "price": 2.49
+          },
+          {
+            "brand": "Nova",
+            "flavor": "Berry",
+            "pack": "500ml can",
+            "price": 2.49
+          },
+          {
+            "brand": "Nova",
+            "flavor": "Citrus",
+            "pack": "250ml can",
+            "price": 1.99
+          },
+          {
+            "brand": "Bolt",
+            "flavor": "Original",
+            "pack": "250ml can",
+            "price": 1.99
+          },
+          {
+            "brand": "Bolt",
+            "flavor": "Berry",
+            "pack": "250ml can",
+            "price": 1.99
+          },
+          {
+            "brand": "Bolt",
+            "flavor": "Citrus",
+            "pack": "500ml can",
+            "price": 2.49
+          },
+          {
+            "brand": "Bolt",
+            "flavor": "Mango",
+            "pack": "250ml can",
+            "price": 1.99
+          }
+        ]
+      },
+      {
+        "label": "Add Volt Berry 500ml",
+        "products": [
+          {
+            "brand": "Volt",
+            "flavor": "Original",
+            "pack": "250ml can",
+            "price": 1.99
+          },
+          {
+            "brand": "Volt",
+            "flavor": "Original",
+            "pack": "500ml can",
+            "price": 2.49
+          },
+          {
+            "brand": "Volt",
+            "flavor": "Berry",
+            "pack": "250ml can",
+            "price": 1.99
+          },
+          {
+            "brand": "Volt",
+            "flavor": "Citrus",
+            "pack": "250ml can",
+            "price": 1.99
+          },
+          {
+            "brand": "Surge",
+            "flavor": "Berry",
+            "pack": "250ml can",
+            "price": 1.99
+          },
+          {
+            "brand": "Surge",
+            "flavor": "Berry",
+            "pack": "500ml can",
+            "price": 2.49
+          },
+          {
+            "brand": "Surge",
+            "flavor": "Mango",
+            "pack": "250ml can",
+            "price": 1.99
+          },
+          {
+            "brand": "Surge",
+            "flavor": "Original",
+            "pack": "500ml can",
+            "price": 2.49
+          },
+          {
+            "brand": "Apex",
+            "flavor": "Citrus",
+            "pack": "250ml can",
+            "price": 1.99
+          },
+          {
+            "brand": "Apex",
+            "flavor": "Citrus",
+            "pack": "500ml can",
+            "price": 2.49
+          },
+          {
+            "brand": "Apex",
+            "flavor": "Original",
+            "pack": "250ml can",
+            "price": 1.99
+          },
+          {
+            "brand": "Apex",
+            "flavor": "Mango",
+            "pack": "500ml can",
+            "price": 2.49
+          },
+          {
+            "brand": "Nova",
+            "flavor": "Mango",
+            "pack": "250ml can",
+            "price": 1.99
+          },
+          {
+            "brand": "Nova",
+            "flavor": "Mango",
+            "pack": "500ml can",
+            "price": 2.49
+          },
+          {
+            "brand": "Nova",
+            "flavor": "Berry",
+            "pack": "500ml can",
+            "price": 2.49
+          },
+          {
+            "brand": "Nova",
+            "flavor": "Citrus",
+            "pack": "250ml can",
+            "price": 1.99
+          },
+          {
+            "brand": "Bolt",
+            "flavor": "Original",
+            "pack": "250ml can",
+            "price": 1.99
+          },
+          {
+            "brand": "Bolt",
+            "flavor": "Berry",
+            "pack": "250ml can",
+            "price": 1.99
+          },
+          {
+            "brand": "Bolt",
+            "flavor": "Citrus",
+            "pack": "500ml can",
+            "price": 2.49
+          },
+          {
+            "brand": "Bolt",
+            "flavor": "Mango",
+            "pack": "250ml can",
+            "price": 1.99
+          },
+          {
+            "brand": "Volt",
+            "flavor": "Berry",
+            "pack": "500ml can",
+            "price": 2.49
+          }
+        ]
+      }
+    ],
+    "guide": "Volt wants to add Volt Berry 500ml next to its Volt Berry 250ml can. Where would its sales come from? In the Simulator, load \u201cAdd Volt Berry 500ml\u201d, then press \u201cWhat if we drop it?\u201d on Volt Berry 500ml: the bars show where its buyers come from under Chos\u014fn\u2019s correlated-error model, the standard HB logit and the truth (this survey was simulated, so we know it). A logit spreads them across the shelf in proportion to share; in the truth the 250ml can of the same drink is the largest single source."
+  }
+}

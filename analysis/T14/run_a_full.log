@@ -1,6 +1,6 @@
 [22:45:50] T14 A full: 160 datasets, 40 ML fits; data built
 ✓ Initialized. View run at 
-https://modal.com/apps/info-29741/main/ap-g5eHclZ2D9nzuu8208DnwQ
+https://modal.com/apps/<workspace>/main/ap-g5eHclZ2D9nzuu8208DnwQ
 ✓ Created objects.
 ├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T14/run_a.py
 ├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T2/t2.py
@@ -380,5 +380,5 @@ Container terminated due to preemption. Your Function will be restarted with the
 [23:05:31] scores LC_30_19 ok (1182 s)
 Stopping app - local entrypoint completed.
 ✓ App completed. View run at 
-https://modal.com/apps/info-29741/main/ap-g5eHclZ2D9nzuu8208DnwQ
+https://modal.com/apps/<workspace>/main/ap-g5eHclZ2D9nzuu8208DnwQ
 [23:05:33] done (1184 s)

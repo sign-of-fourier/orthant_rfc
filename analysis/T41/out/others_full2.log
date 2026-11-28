@@ -1,0 +1,67 @@
+✓ Initialized. View run at 
+https://modal.com/apps/<workspace>/main/ap-IAuFF5UgsoO3Urre3HOEq3
+✓ Created objects.
+├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T41/others.py
+├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T41/apollo.R
+├── 🔨 Created function run_xlogit.
+└── 🔨 Created function run_apollo.
+apollo: finished in 28.8 min
+ matrix:
+            Estimate     BHHH se BHH t-ratio (0)
+mu_b2       0.323820     0.02505        12.92740
+mu_b3       0.202600     0.02474         8.18983
+mu_b4      -0.063292     0.02499        -2.53315
+mu_b5      -0.371679     0.02628       -14.14458
+mu_b6      -0.507730     0.02704       -18.77827
+mu_f2       0.429910     0.02267        18.96355
+mu_f3       0.176160     0.02245         7.84551
+mu_f4       0.337526     0.02274        14.84240
+mu_f5     7.1337e-04     0.02411         0.02959
+mu_f6      -0.150171     0.02283        -6.57702
+mu_p        1.268133     0.02091        60.63503
+mu_price   -2.237269     0.02432       -91.99003
+mu_none    -3.305254     0.05428       -60.89054
+sd_b2       0.482366     0.02142        22.51915
+sd_b3       0.388288     0.02260        17.18234
+sd_b4       0.315857     0.02190        14.42493
+sd_b5       0.323162     0.02268        14.25070
+sd_b6       0.401725     0.02128        18.87368
+sd_f2       0.568401     0.02014        28.21860
+sd_f3       0.554948     0.02119        26.18943
+sd_f4       0.553709     0.02105        26.30352
+sd_f5       0.469081     0.02418        19.39691
+sd_f6       0.365435     0.02357        15.50566
+sd_p       -0.439050     0.01528       -28.74244
+sd_price    0.019651     0.01104         1.77941
+sd_none     1.110564     0.02262        49.08587
+s_brand    -0.019867     0.02652        -0.74899
+s_flavor    0.036721     0.02750         1.33523
+s_pack     -0.009193     0.03432        -0.26786
+
+Final LL: -68889.3668
+
+Calculating log-likelihood at equal shares (LL(0)) for applicable
+  models...
+Calculating log-likelihood at observed shares from estimation data
+  (LL(c)) for applicable models...
+Calculating LL of each model component...
+Calculating other model fit measures
+INFORMATION: Your model took more than 10 minutes to estimate, so it was saved to
+  file /tmp/w/t41_apollo_model.rds before calculating its covariance
+  matrix. If calculation of the covariance matrix fails or is stopped
+  before finishing, you can load the model up to this point using
+  apollo_loadModel. You may also want to inspect the approximate BHHH
+  standard errors shown above to determine whether you wish to continue
+  this process. 
+
+Your model was estimated using the BGW algorithm. Please acknowledge
+  this by citing Bunch et al. (1993) - DOI 10.1145/151271.151279
+     s_brand     s_flavor       s_pack 
+-0.019866669  0.036720723 -0.009192985 
+variance shares brand / flavor / pack / own: 0 0.001 0 0.999 
+seconds 1711.8
+
+
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/<workspace>/main/ap-IAuFF5UgsoO3Urre3HOEq3

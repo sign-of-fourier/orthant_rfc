@@ -1,5 +1,5 @@
 ✓ Initialized. View run at 
-https://modal.com/apps/info-29741/main/ap-c0fKg3WKk65AHKwvqP4361
+https://modal.com/apps/<workspace>/main/ap-c0fKg3WKk65AHKwvqP4361
 Building image im-7QjMtZH9zlaNRbnabV5TuW
 
 => Step 0: FROM base
@@ -177,4 +177,4 @@ Built image im-7QjMtZH9zlaNRbnabV5TuW in 39.14s
 24 ovus {'seconds_350k': 12.19139552116394, 'extrapolated': False, 'n_timed': None, 'median_abs': 0.042456175106166505, 'p99_abs': 0.2855537246412079, 'sum_err': -351.86168677309354, 'sum_err_ci': [-1604.6790372262979, 900.9556636801111], 'nonfinite': 0, 'rss_mb': 4574.12890625}
 Stopping app - local entrypoint completed.
 ✓ App completed. View run at 
-https://modal.com/apps/info-29741/main/ap-c0fKg3WKk65AHKwvqP4361
+https://modal.com/apps/<workspace>/main/ap-c0fKg3WKk65AHKwvqP4361

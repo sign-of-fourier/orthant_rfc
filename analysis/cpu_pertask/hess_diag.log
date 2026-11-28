@@ -1,5 +1,5 @@
 ✓ Initialized. View run at 
-https://modal.com/apps/info-29741/main/ap-2NHW8QdNu8dSna84FNqWk0
+https://modal.com/apps/<workspace>/main/ap-2NHW8QdNu8dSna84FNqWk0
 ✓ Created objects.
 ├── 🔨 Created mount 
 │   /home/ubuntu/projects/orthant_rfc/analysis/cpu_pertask/hess_diag.py
@@ -377,4 +377,4 @@ A tight {'ll': -18671.884593998184, 'gain': 0.6244245210109511, 'n_iter': 175, '
 }
 Stopping app - local entrypoint completed.
 ✓ App completed. View run at 
-https://modal.com/apps/info-29741/main/ap-2NHW8QdNu8dSna84FNqWk0
+https://modal.com/apps/<workspace>/main/ap-2NHW8QdNu8dSna84FNqWk0

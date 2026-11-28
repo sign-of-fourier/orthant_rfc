@@ -1,0 +1,19 @@
+✓ Initialized. View run at 
+https://modal.com/apps/<workspace>/main/ap-7kBRCrdlC0F7ezVKl3AJhj
+✓ Created objects.
+├── 🔨 Created mount 
+│   /home/ubuntu/projects/orthant_rfc/analysis/cpu_pertask/finish_h1.py
+├── 🔨 Created mount PythonPackage:hess_diag
+├── 🔨 Created mount PythonPackage:conjoint
+└── 🔨 Created function case.
+{"key": "A", "seed": 2, "N": 1000, "J": 12, "loose_s": 37.225900411605835, "loose_evals": 28, "ll_loose": -18732.16807849644, "cmp": {"dll": -0.006509060018288437, "max_dtheta": 0.12662325620607007, "se_ratio_range": [0.7224735497918089, 0.9972041915775934, 1.7989525502263828], "time_saved_s": 4.107253074645996, "evals_saved": -1}}
+{"key": "A", "seed": 1, "N": 1000, "J": 12, "loose_s": 33.95286464691162, "loose_evals": 26, "ll_loose": -18631.24808998933, "cmp": {"dll": 0.0, "max_dtheta": 0.0, "se_ratio_range": [1.0, 1.0, 1.0], "time_saved_s": 9.293535232543945, "evals_saved": -1}}
+{"key": "B", "seed": 1, "N": 1000, "J": 12, "loose_s": 34.998212814331055, "loose_evals": 25, "ll_loose": -19620.810384481083, "cmp": {"dll": 0.007993956332938978, "max_dtheta": 0.07475163195879042, "se_ratio_range": [0.9619075522941469, 0.9948049839506037, 1.146420609631002], "time_saved_s": -4.886433362960815, "evals_saved": -3}}
+{"key": "B", "seed": 2, "N": 1000, "J": 12, "loose_s": 42.57570242881775, "loose_evals": 30, "ll_loose": -19631.603009261184, "cmp": {"dll": 0.0011493465644889511, "max_dtheta": 0.058701587868927874, "se_ratio_range": [0.9324976494294435, 0.9975129087277721, 1.1499496653040497], "time_saved_s": -15.343944549560547, "evals_saved": -7}}
+{"key": "A", "seed": 3, "N": 1000, "J": 12, "loose_s": 50.780439138412476, "loose_evals": 30, "ll_loose": -18724.465750116113, "cmp": {"dll": 0.0, "max_dtheta": 0.0, "se_ratio_range": [1.0, 1.0, 1.0], "time_saved_s": 25.04837965965271, "evals_saved": -1}}
+Stopping app - local entrypoint completed.
+{"key": "A", "seed": 1, "N": 1000, "J": 20, "loose_s": 55.69645023345947, "loose_evals": 28, "ll_loose": -21850.492708037436, "cmp": {"dll": 0.013591578746854793, "max_dtheta": 0.15226216760096256, "se_ratio_range": [0.7410719627543545, 1.0129452681020497, 1.2058566069732177], "time_saved_s": 3.2264578342437744, "evals_saved": -5}}
+Runner terminated.
+[modal-client] 2026-11-10T21:39:19+0000 Timed out waiting for final app logs.
+✓ App completed. View run at 
+https://modal.com/apps/<workspace>/main/ap-7kBRCrdlC0F7ezVKl3AJhj

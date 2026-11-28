@@ -1,5 +1,5 @@
 ✓ Initialized. View run at 
-https://modal.com/apps/info-29741/main/ap-5g6J3xZHtnixScAs9QA3Tn
+https://modal.com/apps/<workspace>/main/ap-5g6J3xZHtnixScAs9QA3Tn
 ✓ Created objects.
 ├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T51/evaluate.py
 ├── 🔨 Created mount 
@@ -44,4 +44,4 @@ orthant: key found but the paid binary could not be decrypted (No module named '
 24 scipy_lib {'seconds_350k': 21316.7401154836, 'extrapolated': True, 'n_timed': 300, 'accuracy': "not scored (Genz QMC, scipy's own error control)"}
 Stopping app - local entrypoint completed.
 ✓ App completed. View run at 
-https://modal.com/apps/info-29741/main/ap-5g6J3xZHtnixScAs9QA3Tn
+https://modal.com/apps/<workspace>/main/ap-5g6J3xZHtnixScAs9QA3Tn

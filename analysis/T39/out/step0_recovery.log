@@ -1,0 +1,18 @@
+recovery k 8 N 1000 M 256: take rates [0.16, 0.2, 0.24, 0.28, 0.34, 0.37, 0.4, 0.45]; LL(truth) -41858.42
+  eval 10: ll -41888.80  71 s
+  eval 20: ll -41887.62  143 s
+  eval 10: ll -41833.34  72 s
+  eval 20: ll -41833.34  144 s
+order reset 1: ll -41833.34 (was -41887.62 under the previous order)
+  eval 10: ll -41824.93  72 s
+order reset 2: ll -41824.93 (was -41833.34 under the previous order)
+  eval 10: ll -41824.14  72 s
+order reset 3: ll -41824.14 (was -41824.93 under the previous order)
+truth under its own order -41858.42; under the final fit's order: -41865.17
+fit: ll -41824.14 (truth -41858.42), converged True, 13 iters, 565 s
+  b -1.505 (truth -1.5)
+  alpha |err| max 0.039
+  Om diag est [0.45, 0.3, 0.42, 0.35, 0.35, 0.42, 0.42, 0.4] truth [0.4, 0.4, 0.4, 0.4, 0.4, 0.4, 0.4, 0.4]
+  Om offdiag |err| mean 0.013 (truth offdiag mean 0.149)
+  R offdiag |err| mean 0.017 (truth offdiag mean 0.136)
+  taste share of pooled correlation: est 0.523 truth 0.523

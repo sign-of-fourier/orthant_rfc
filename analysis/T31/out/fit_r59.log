@@ -1,5 +1,5 @@
 ✓ Initialized. View run at 
-https://modal.com/apps/markshipman4273/main/ap-YYzke87nIVHUtxHedMrJHr
+https://modal.com/apps/<workspace>/main/ap-YYzke87nIVHUtxHedMrJHr
 Building image im-26dD6nqjUFjCgOrMvEz36k
 
 => Step 0: FROM python:3.11.12-slim-bookworm
@@ -936,4 +936,4 @@ Built image im-ypF8jJ0bLB67nbxvAOvd31 in 41.59s
 [14:09:31] fit stress J=60 r9: 14.8 min, 1000 iter / 1070 evals, nll 42939.3, grad max 2.52e+00
 Stopping app - local entrypoint completed.
 ✓ App completed. View run at 
-https://modal.com/apps/markshipman4273/main/ap-YYzke87nIVHUtxHedMrJHr
+https://modal.com/apps/<workspace>/main/ap-YYzke87nIVHUtxHedMrJHr

@@ -1,0 +1,32 @@
+✓ Initialized. View run at 
+https://modal.com/apps/<workspace>/main/ap-rJL4mMuHEOE0G9r8cW6MIz
+✓ Created objects.
+├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T15/main.py
+├── 🔨 Created mount PythonPackage:modal_gp_api, PythonPackage:macml, 
+│   PythonPackage:t4, PythonPackage:mvp_gpu, PythonPackage:t15, 
+│   PythonPackage:t15_engine
+├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T1/hb.R
+├── 🔨 Created function hb_fit.
+├── 🔨 Created function incumbent_search.
+├── 🔨 Created function mvp_search.
+├── 🔨 Created function mvp_fit.
+├── 🔨 Created function truth_score.
+└── 🔨 Created function truth_best.
+Container terminated due to preemption. Your Function will be restarted with the same input. For more details, see https://modal.com/docs/guide/preemption
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/<workspace>/main/ap-rJL4mMuHEOE0G9r8cW6MIz
+S1 rep 2: wall 36 min; HB 234 s (drift 0.0009), RFC-S sl 0.252 g 1.088 MAE 0.0054
+instance       incumbent regret / s    pipeline regret / s    accurate regret / s
+D1_k6                4.76% /    850         0.00% /      2         0.00% /      1
+D1_k8                2.18% /    202         0.00% /      0         0.00% /      0
+D1_k10               0.26% /    249         0.00% /      0         0.00% /      0
+D2_base              0.21% /    143         0.00% /      1         0.00% /      1
+D2_cost+20           0.09% /    150         0.09% /      1         0.09% /      1
+D2_cost-20           0.11% /    236         0.00% /      1         0.00% /      1
+D3_base              0.25% /    169         0.00% /      0         0.00% /      1
+D3_cost+20           0.00% /    193         0.00% /      0         0.00% /      1
+D3_F2                0.23% /    199         0.00% /      0         0.00% /      1
+D4_base              0.34% /    537         0.00% /      3         0.00% /      2
+D4_cost+20           0.00% /    514         0.08% /      3         0.08% /      2
+D4_F2                0.36% /    559         0.00% /      3         0.00% /      2

@@ -1,6 +1,6 @@
 plan: 9 containers; GPU used 6.5 min + reserved (runs + 0 scoring calls) -> total 81.5 min of 90 ($0.80); D 300 s dropped: True
 ✓ Initialized. View run at 
-https://modal.com/apps/info-29741/main/ap-Zldea5pK2p6WlkDbMw5XJj
+https://modal.com/apps/<workspace>/main/ap-Zldea5pK2p6WlkDbMw5XJj
 ✓ Created objects.
 ├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T25/t25_modal.py
 ├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T25/ga.py
@@ -225,5 +225,5 @@ F est: wall 1901 s (container 963 s), $0.312
 F stress: wall 1906 s (container 963 s), $0.312
 Stopping app - local entrypoint completed.
 ✓ App completed. View run at 
-https://modal.com/apps/info-29741/main/ap-Zldea5pK2p6WlkDbMw5XJj
+https://modal.com/apps/<workspace>/main/ap-Zldea5pK2p6WlkDbMw5XJj
 ledger: GPU measured 119.6 min; spend $1.60

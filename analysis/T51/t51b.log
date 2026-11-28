@@ -1,5 +1,5 @@
 ✓ Initialized. View run at 
-https://modal.com/apps/info-29741/main/ap-qyF89riW46Dr0FOmfhWNPd
+https://modal.com/apps/<workspace>/main/ap-qyF89riW46Dr0FOmfhWNPd
 ✓ Created objects.
 ├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T51/any_auc.py
 ├── 🔨 Created mount PythonPackage:evaluate
@@ -57,4 +57,4 @@ https://modal.com/apps/info-29741/main/ap-qyF89riW46Dr0FOmfhWNPd
 24 one_factor ghk_lib {'seconds': 290.0382344722748, 'auc': 0.8655085797949378, 'abs_err_median': 6.582269803192204e-07, 'abs_err_p99': 1.8124287254262512e-05, 'abs_err_mean': 2.5161239488710264e-06, 'at_or_below_0': 0}
 Stopping app - local entrypoint completed.
 ✓ App completed. View run at 
-https://modal.com/apps/info-29741/main/ap-qyF89riW46Dr0FOmfhWNPd
+https://modal.com/apps/<workspace>/main/ap-qyF89riW46Dr0FOmfhWNPd

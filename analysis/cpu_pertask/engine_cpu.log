@@ -1,5 +1,5 @@
 ✓ Initialized. View run at 
-https://modal.com/apps/markshipman4273/main/ap-sBMCb9Ph1SktncLlrS9FW6
+https://modal.com/apps/<workspace>/main/ap-sBMCb9Ph1SktncLlrS9FW6
 ✓ Created objects.
 ├── 🔨 Created mount 
 │   /home/ubuntu/projects/orthant_rfc/analysis/cpu_pertask/engine_cpu.py
@@ -27,4 +27,4 @@ https://modal.com/apps/markshipman4273/main/ap-sBMCb9Ph1SktncLlrS9FW6
 Stopping app - local entrypoint completed.
 20 {'ghk256_eval': {'ms_per_task_grad': 0.38118746545579696, 'ms_per_task_value': 0.14913042386372885}, 'ghk1024_eval': {'ms_per_task_grad': 1.512381633122762, 'ms_per_task_value': 0.6443864769405789}, 'engine_smooth_eval_fd': {'ms_per_task_grad': 11.658656597137451}}
 ✓ App completed. View run at 
-https://modal.com/apps/markshipman4273/main/ap-sBMCb9Ph1SktncLlrS9FW6
+https://modal.com/apps/<workspace>/main/ap-sBMCb9Ph1SktncLlrS9FW6

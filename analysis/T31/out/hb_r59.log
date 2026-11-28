@@ -1,5 +1,5 @@
 ✓ Initialized. View run at 
-https://modal.com/apps/markshipman4273/main/ap-0mgIEhKaMvi6Q0uT8W6YhF
+https://modal.com/apps/<workspace>/main/ap-0mgIEhKaMvi6Q0uT8W6YhF
 ✓ Created objects.
 ├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T29/t29.py
 ├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T18/t18.py
@@ -37,4 +37,4 @@ https://modal.com/apps/markshipman4273/main/ap-0mgIEhKaMvi6Q0uT8W6YhF
 [13:53:41] hb stress J=60 r9: 1.3 min
 Stopping app - local entrypoint completed.
 ✓ App completed. View run at 
-https://modal.com/apps/markshipman4273/main/ap-0mgIEhKaMvi6Q0uT8W6YhF
+https://modal.com/apps/<workspace>/main/ap-0mgIEhKaMvi6Q0uT8W6YhF

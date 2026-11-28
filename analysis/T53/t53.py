@@ -1,6 +1,6 @@
 """T53: latent class probit (C2) vs latent class logit, on a known segmented truth. Modal CPU (the box is shared).
 
-    cd analysis/T53 && MODAL_PROFILE=markshipman4273 PYTHONPATH=~/projects/conjoint/src modal run t53.py
+    cd analysis/T53 && PYTHONPATH=~/projects/conjoint/src modal run t53.py
     modal run t53.py --surveys 1 --tiny          # wiring check
     python t53.py summary
 """

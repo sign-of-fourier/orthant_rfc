@@ -1,0 +1,80 @@
+{
+ "J": 7,
+ "d": 6,
+ "r12": null,
+ "blocks": [
+  3,
+  3
+ ],
+ "corr": [
+  0.6,
+  0.3,
+  0.05
+ ],
+ "N": 1000,
+ "params": 6,
+ "seed": 1,
+ "M_fit": 1024,
+ "M_ref": 4096,
+ "procs": 2,
+ "shares": [
+  0.117,
+  0.138,
+  0.144,
+  0.139,
+  0.148,
+  0.147,
+  0.167
+ ],
+ "analytic_eval_s": 1.0424108505249023,
+ "ghk_eval_s": 0.4563276767730713,
+ "ghk": {
+  "status": "converged",
+  "iters": 16,
+  "evals": 20,
+  "seconds": 9.222534656524658
+ },
+ "ref": {
+  "status": "converged",
+  "iters": 12,
+  "evals": 16,
+  "seconds": 25.640856981277466
+ },
+ "ref_mean_score_max": 1.1484593195332237e-09,
+ "analytic_onestep_se": {
+  "max": 0.02605774975498868,
+  "mean": 0.019146643260774598
+ },
+ "analytic": {
+  "status": "converged",
+  "iters": 2,
+  "evals": 3,
+  "seconds": 2.1618738174438477
+ },
+ "analytic_from_start": {
+  "status": "converged",
+  "iters": 5,
+  "evals": 6,
+  "seconds": 4.236566543579102
+ },
+ "analytic_vs_ref_se": {
+  "max": 0.026309403860260795,
+  "mean": 0.018988400145083635
+ },
+ "analytic_from_start_vs_ref_se": {
+  "max": 0.03487156413762918,
+  "mean": 0.025483668518867384
+ },
+ "ghk_vs_ref_se": {
+  "max": 0.00554111918002235,
+  "mean": 0.003024305053014469
+ },
+ "start_vs_ref_se": {
+  "max": 7.204257574030072,
+  "mean": 2.5078069264078073
+ },
+ "truth_vs_ref_se": {
+  "max": 1.5990668990280217,
+  "mean": 0.7192907984106826
+ }
+}

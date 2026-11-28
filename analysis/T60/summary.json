@@ -1,0 +1,191 @@
+{
+ "null": {
+  "n_surveys": 3,
+  "truth_to_twin": 8.9,
+  "est_to_twin": {
+   "probit": 10.8,
+   "probit_noshares": 9.0,
+   "hb": 8.8
+  },
+  "div_abs_err_pts": {
+   "probit": [
+    1.83,
+    1.15,
+    2.52
+   ],
+   "probit_noshares": [
+    0.39,
+    0.3,
+    0.48
+   ],
+   "hb": [
+    0.57,
+    0.4,
+    0.75
+   ]
+  },
+  "probit_minus_hb": [
+   1.26,
+   0.53,
+   1.99
+  ],
+  "probit_minus_noshares": [
+   1.44,
+   0.77,
+   2.11
+  ],
+  "share_mae_pts": {
+   "probit": [
+    0.97,
+    0.28,
+    1.65
+   ],
+   "probit_noshares": [
+    0.96,
+    0.28,
+    1.65
+   ],
+   "hb": [
+    0.31,
+    0.16,
+    0.45
+   ]
+  },
+  "share_group": [
+   0.169,
+   0.045,
+   0.047
+  ],
+  "seconds": {
+   "probit": 113.0,
+   "probit_noshares": 82.0,
+   "hb": 31.0
+  }
+ },
+ "twin": {
+  "n_surveys": 3,
+  "truth_to_twin": 18.6,
+  "est_to_twin": {
+   "probit": 14.7,
+   "probit_noshares": 10.0,
+   "hb": 8.9
+  },
+  "div_abs_err_pts": {
+   "probit": [
+    3.86,
+    3.24,
+    4.48
+   ],
+   "probit_noshares": [
+    8.62,
+    8.31,
+    8.93
+   ],
+   "hb": [
+    9.75,
+    9.28,
+    10.22
+   ]
+  },
+  "probit_minus_hb": [
+   -5.89,
+   -6.68,
+   -5.1
+  ],
+  "probit_minus_noshares": [
+   -4.76,
+   -5.35,
+   -4.16
+  ],
+  "share_mae_pts": {
+   "probit": [
+    1.15,
+    0.94,
+    1.36
+   ],
+   "probit_noshares": [
+    1.19,
+    0.98,
+    1.4
+   ],
+   "hb": [
+    0.71,
+    0.51,
+    0.91
+   ]
+  },
+  "share_group": [
+   0.402,
+   0.487,
+   0.267
+  ],
+  "seconds": {
+   "probit": 91.0,
+   "probit_noshares": 70.0,
+   "hb": 34.0
+  }
+ },
+ "twin_taste": {
+  "n_surveys": 3,
+  "truth_to_twin": 23.5,
+  "est_to_twin": {
+   "probit": 19.9,
+   "probit_noshares": 10.0,
+   "hb": 11.9
+  },
+  "div_abs_err_pts": {
+   "probit": [
+    3.87,
+    2.36,
+    5.38
+   ],
+   "probit_noshares": [
+    13.5,
+    13.04,
+    13.96
+   ],
+   "hb": [
+    11.55,
+    10.99,
+    12.12
+   ]
+  },
+  "probit_minus_hb": [
+   -7.68,
+   -9.34,
+   -6.03
+  ],
+  "probit_minus_noshares": [
+   -9.63,
+   -11.31,
+   -7.95
+  ],
+  "share_mae_pts": {
+   "probit": [
+    1.19,
+    0.72,
+    1.65
+   ],
+   "probit_noshares": [
+    1.29,
+    0.87,
+    1.71
+   ],
+   "hb": [
+    0.58,
+    0.35,
+    0.81
+   ]
+  },
+  "share_group": [
+   0.783,
+   1.0,
+   0.394
+  ],
+  "seconds": {
+   "probit": 89.0,
+   "probit_noshares": 75.0,
+   "hb": 40.0
+  }
+ }
+}

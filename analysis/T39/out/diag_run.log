@@ -1,0 +1,18 @@
+✓ Initialized. View run at 
+https://modal.com/apps/<workspace>/main/ap-HPgfkMYUeM2PiCTYslSuLy
+✓ Created objects.
+├── 🔨 Created mount 
+│   /home/ubuntu/projects/orthant_rfc/analysis/T39/modal_diag.py
+├── 🔨 Created mount PythonPackage:conjoint, PythonPackage:t39
+└── 🔨 Created function diag_fn.
+diag/PMVP-r8-M512_H1_30_1000_0.pkl 321 s, 4 rounds, ll -138304.2, converged True
+diag/PMVP-r8-M512_H1_30_1000_1.pkl 300 s, 4 rounds, ll -137876.0, converged True
+diag/PMVP-r8-M512_H3_30_1000_0.pkl 411 s, 4 rounds, ll -147058.4, converged True
+diag/PMVP-rfull-M512_H1_30_1000_0.pkl 140 s, 4 rounds, ll -137480.9, converged True
+diag/PMVP-rfull-M512_H1_30_1000_1.pkl 141 s, 4 rounds, ll -137141.6, converged True
+diag/PMVP-rfull-M512_H3_30_1000_0.pkl 258 s, 4 rounds, ll -146544.2, converged True
+diag/PMVP-r2-M2048_H1_30_1000_0.pkl 289 s, 4 rounds, ll -139259.9, converged True
+Stopping app - local entrypoint completed.
+Runner terminated.
+✓ App completed. View run at 
+https://modal.com/apps/<workspace>/main/ap-HPgfkMYUeM2PiCTYslSuLy

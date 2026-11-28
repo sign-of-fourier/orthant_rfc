@@ -1,0 +1,68 @@
+✓ Initialized. View run at 
+https://modal.com/apps/<workspace>/main/ap-1FV1CFfaQlPb6ujpiRGsXf
+✓ Created objects.
+├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T41/others.py
+├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T41/apollo.R
+├── 🔨 Created function run_xlogit.
+└── 🔨 Created function run_apollo.
+apollo: finished in 3.6 min
+42e+03 3.055e-09 2.507e-09 2.23e-05   S   0.00e+00
+    48    52 3.386291438e+03 1.277e-09 9.493e-10 1.72e-05   S   0.00e+00
+    49    53 3.386291436e+03 5.718e-10 4.376e-10 1.17e-05   S   0.00e+00
+    50    54 3.386291435e+03 1.868e-10 1.393e-10 6.01e-06   S   0.00e+00
+    51    55 3.386291435e+03 7.392e-11 5.444e-11 4.29e-06   S   0.00e+00
+
+***** Relative function convergence *****
+
+Estimated parameters with approximate standard errors from BHHH matrix:
+            Estimate     BHHH se BHH t-ratio (0)
+mu_b2        0.32276     0.12371          2.6090
+mu_b3        0.28266     0.11704          2.4151
+mu_b4        0.02659     0.12353          0.2153
+mu_b5       -0.49357     0.13464         -3.6658
+mu_b6       -0.56304     0.15280         -3.6849
+mu_f2        0.67463     0.10413          6.4789
+mu_f3        0.14868     0.14428          1.0305
+mu_f4        0.27408     0.12826          2.1370
+mu_f5       -0.15336     0.16360         -0.9374
+mu_f6       -0.25242     0.13294         -1.8987
+mu_p         1.47705     0.09500         15.5475
+mu_price    -2.43894     0.12423        -19.6327
+mu_none     -3.37752     0.26814        -12.5962
+sd_b2        0.53477     0.10392          5.1458
+sd_b3       -0.30045     0.11787         -2.5489
+sd_b4        0.71551     0.11972          5.9765
+sd_b5        0.28730     0.10330          2.7813
+sd_b6        0.55422     0.12619          4.3920
+sd_f2        0.38200     0.10315          3.7032
+sd_f3        0.83920     0.13391          6.2667
+sd_f4        0.54980     0.11274          4.8769
+sd_f5        0.43732     0.14556          3.0045
+sd_f6       -0.64617     0.13882         -4.6546
+sd_p        -0.33080     0.08564         -3.8627
+sd_price     0.40701     0.06215          6.5492
+sd_none      0.75516     0.11023          6.8508
+s_brand     -0.02706     0.13750         -0.1968
+s_flavor     0.19705     0.15596          1.2634
+s_pack       0.12579     0.17759          0.7083
+
+Final LL: -3386.2914
+
+Calculating log-likelihood at equal shares (LL(0)) for applicable
+  models...
+Calculating log-likelihood at observed shares from estimation data
+  (LL(c)) for applicable models...
+Calculating LL of each model component...
+Calculating other model fit measures
+
+Your model was estimated using the BGW algorithm. Please acknowledge
+  this by citing Bunch et al. (1993) - DOI 10.1145/151271.151279
+    s_brand    s_flavor      s_pack 
+-0.02706049  0.19704725  0.12578839 
+variance shares brand / flavor / pack / own: 0 0.023 0.009 0.967 
+seconds 210.6
+
+
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/<workspace>/main/ap-1FV1CFfaQlPb6ujpiRGsXf

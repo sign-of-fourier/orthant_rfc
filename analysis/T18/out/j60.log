@@ -1,0 +1,12 @@
+✓ Initialized. View run at 
+https://modal.com/apps/<workspace>/main/ap-c2Li60dcGwzW2Ha8tIij9h
+✓ Created objects.
+├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T18/t18.py
+└── 🔨 Created function step.
+saved j60_fit.json (859 s wall)
+A720 fit: 828.8 s
+A720 scores: 20.2 s
+saved j60_scores.npy (902 s wall)
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/<workspace>/main/ap-c2Li60dcGwzW2Ha8tIij9h

@@ -1,0 +1,38 @@
+jobs: [('LN', (20, 12, 20, 11), 10), ('LN_time', (1000, 12, 20, 11), 4), ('MIX', (20, 12, 20, 11), 7), ('MIX_time', (1000, 12, 20, 11), 3)]
+✓ Initialized. View run at 
+https://modal.com/apps/<workspace>/main/ap-WUfPbvevpj4xp5VPIGp2jU
+✓ Created objects.
+├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T18/t18b.py
+├── 🔨 Created mount PythonPackage:t18
+└── 🔨 Created function step.
+LN ref_gh32: 5.4 s
+MIX ref: 5.9 s
+MIX nested: 0.9 s
+MIX copula: 0.2 s
+MIX mixture: 0.3 s
+LN ref_gh64: 8.9 s
+LN nested: 0.6 s
+LN copula: 0.1 s
+LN mixture_K3: 0.3 s
+LN mixture_K5: 0.5 s
+MIX smooth_nested: 12.8 s
+LN smooth_nested: 6.4 s
+MIX smooth_copula: 4.5 s
+LN smooth_copula: 3.6 s
+MIX smooth_mixture: 7.4 s
+LN smooth_mixture_K3: 8.3 s
+LN time_nested: 38.0 s
+LN smooth_mixture_K5: 12.6 s
+saved b0_LN.json (56 s wall)
+LN time_copula: 9.7 s
+LN time_mixture_K3: 29.0 s
+MIX time_nested: 75.1 s
+MIX time_copula: 9.8 s
+MIX time_mixture: 19.6 s
+LN time_mixture_K5: 48.1 s
+saved b0_LN_time.json (134 s wall)
+saved b0_MIX.json (135 s wall)
+saved b0_MIX_time.json (135 s wall)
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/<workspace>/main/ap-WUfPbvevpj4xp5VPIGp2jU

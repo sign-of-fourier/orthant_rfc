@@ -1,0 +1,22 @@
+{
+ "n1000": {
+  "model": {
+   "added": 2.6,
+   "cann": -2.7
+  },
+  "hb_logit": {
+   "added": 20.6,
+   "cann": -12.0
+  }
+ },
+ "uneven_r0": {
+  "model": {
+   "added": -4.2,
+   "cann": 1.7
+  },
+  "hb_logit": {
+   "added": 46.7,
+   "cann": -17.6
+  }
+ }
+}

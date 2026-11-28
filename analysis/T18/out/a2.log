@@ -1,0 +1,12 @@
+✓ Initialized. View run at 
+https://modal.com/apps/<workspace>/main/ap-gbJueBLsxilcxMtRS4Erw3
+✓ Created objects.
+├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T18/t18.py
+└── 🔨 Created function step.
+A240 fit: 22.3 s
+saved a2_genz_1024.json (33 s wall)
+saved a2_genz_16384.json (146 s wall)
+A240 fit: 135.2 s
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/<workspace>/main/ap-gbJueBLsxilcxMtRS4Erw3

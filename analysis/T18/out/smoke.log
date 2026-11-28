@@ -1,0 +1,40 @@
+datasets ready: [('A36', (20, 12, 3, 9), 13), ('A240', (20, 12, 20, 11), 13), ('A240', (1000, 12, 20, 11), 2)]
+✓ Initialized. View run at 
+https://modal.com/apps/<workspace>/main/ap-KoI3n2XWt9YYXdQ0yFaudq
+✓ Created objects.
+├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T18/t18.py
+└── 🔨 Created function step.
+A36 ref_panel: 1.0 s
+A36 ref_nested: 1.3 s
+A36 panel_natural_1024: 0.4 s
+A36 panel_natural_4096: 0.0 s
+A36 panel_natural_16384: 0.0 s
+A36 panel_genz_1024: 0.0 s
+A36 panel_genz_4096: 0.0 s
+A36 panel_genz_16384: 0.0 s
+A36 panel_natural_4096_f64: 0.0 s
+A36 nested: 0.0 s
+A36 nested_f64: 0.0 s
+A36 smooth_panel_4096: 0.7 s
+A36 smooth_nested: 1.0 s
+saved smoke_A36.json (18 s wall so far)
+A240 ref_panel: 3.1 s
+A240 ref_nested: 28.7 s
+A240 panel_natural_1024: 0.2 s
+A240 panel_natural_4096: 0.2 s
+A240 panel_natural_16384: 0.2 s
+A240 panel_genz_1024: 0.2 s
+A240 panel_genz_4096: 0.2 s
+A240 panel_genz_16384: 0.2 s
+A240 panel_natural_4096_f64: 0.2 s
+A240 nested: 0.3 s
+A240 nested_f64: 0.5 s
+A240 smooth_panel_4096: 3.7 s
+A240 smooth_nested: 6.5 s
+saved smoke_A240.json (63 s wall so far)
+A240 time_panel_4096: 3.3 s
+saved smoke_A240_time.json (105 s wall so far)
+A240 time_nested: 37.3 s
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/<workspace>/main/ap-KoI3n2XWt9YYXdQ0yFaudq

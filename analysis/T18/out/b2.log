@@ -1,0 +1,17 @@
+✓ Initialized. View run at 
+https://modal.com/apps/<workspace>/main/ap-fcSQPfLiW4VFV1SGUsyQl8
+✓ Created objects.
+├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T18/t18b.py
+├── 🔨 Created mount PythonPackage:t18
+└── 🔨 Created function step.
+MIX fit: 137.4 s
+LN fit: 159.2 s
+saved b2_LN_copula.json (167 s wall)
+MIX fit: 384.3 s
+saved b2_LN_exact.json (788 s wall)
+LN fit: 777.0 s
+saved b2_MIX_copula.json (788 s wall)
+saved b2_MIX_exact.json (788 s wall)
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/<workspace>/main/ap-fcSQPfLiW4VFV1SGUsyQl8

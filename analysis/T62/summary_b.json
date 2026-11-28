@@ -1,0 +1,563 @@
+{
+ "null": {
+  "n_surveys": 3,
+  "surveys": [
+   {
+    "seed": 1,
+    "picked": "hb",
+    "holdout_ll": {
+     "probit": -14815.3,
+     "probit_noshares": -14815.7,
+     "hb": -14809.3
+    },
+    "hb_own_ll": -14383.2,
+    "probit_minus_hb_per_resp": [
+     -0.01,
+     -0.01,
+     0.0
+    ],
+    "probit_minus_noshares_per_resp": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "shares": {
+     "group": 0.204,
+     "occasion": 0.0,
+     "item": 0.796
+    }
+   },
+   {
+    "seed": 2,
+    "picked": "hb",
+    "holdout_ll": {
+     "probit": -14671.7,
+     "probit_noshares": -14671.4,
+     "hb": -14664.6
+    },
+    "hb_own_ll": -14133.9,
+    "probit_minus_hb_per_resp": [
+     -0.01,
+     -0.02,
+     0.0
+    ],
+    "probit_minus_noshares_per_resp": [
+     -0.0,
+     -0.0,
+     0.0
+    ],
+    "shares": {
+     "group": 0.041,
+     "occasion": 0.0,
+     "item": 0.959
+    }
+   },
+   {
+    "seed": 3,
+    "picked": "hb",
+    "holdout_ll": {
+     "probit": -14803.9,
+     "probit_noshares": -14802.9,
+     "hb": -14798.5
+    },
+    "hb_own_ll": -14351.7,
+    "probit_minus_hb_per_resp": [
+     -0.01,
+     -0.01,
+     0.0
+    ],
+    "probit_minus_noshares_per_resp": [
+     -0.0,
+     -0.0,
+     0.0
+    ],
+    "shares": {
+     "group": 0.152,
+     "occasion": 0.0,
+     "item": 0.847
+    }
+   }
+  ],
+  "picks": {
+   "probit": 0,
+   "probit_noshares": 0,
+   "hb": 3
+  },
+  "cut diversion (pts)": {
+   "abs_err": {
+    "probit": [
+     4.06,
+     2.33,
+     5.78
+    ],
+    "probit_noshares": [
+     3.48,
+     2.46,
+     4.5
+    ],
+    "hb": [
+     0.6,
+     0.28,
+     0.92
+    ],
+    "picked": [
+     0.6,
+     0.28,
+     0.92
+    ]
+   },
+   "picked_minus_hb": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "picked_minus_probit": [
+    -3.45,
+    -5.08,
+    -1.82
+   ]
+  },
+  "price diversion (pts)": {
+   "abs_err": {
+    "probit": [
+     3.6,
+     1.89,
+     5.31
+    ],
+    "probit_noshares": [
+     2.48,
+     1.65,
+     3.32
+    ],
+    "hb": [
+     0.89,
+     0.51,
+     1.26
+    ],
+    "picked": [
+     0.89,
+     0.51,
+     1.26
+    ]
+   },
+   "picked_minus_hb": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "picked_minus_probit": [
+    -2.71,
+    -4.42,
+    -1.0
+   ]
+  },
+  "check (cents)": {
+   "abs_err": {
+    "probit": [
+     0.56,
+     0.26,
+     0.86
+    ],
+    "probit_noshares": [
+     0.47,
+     0.15,
+     0.79
+    ],
+    "hb": [
+     0.69,
+     0.36,
+     1.02
+    ],
+    "picked": [
+     0.69,
+     0.36,
+     1.02
+    ]
+   },
+   "picked_minus_hb": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "picked_minus_probit": [
+    0.13,
+    -0.19,
+    0.45
+   ]
+  }
+ },
+ "twin": {
+  "n_surveys": 3,
+  "surveys": [
+   {
+    "seed": 1,
+    "picked": "hb",
+    "holdout_ll": {
+     "probit": -14799.7,
+     "probit_noshares": -14801.1,
+     "hb": -14797.1
+    },
+    "hb_own_ll": -14398.9,
+    "probit_minus_hb_per_resp": [
+     -0.0,
+     -0.01,
+     0.01
+    ],
+    "probit_minus_noshares_per_resp": [
+     0.0,
+     -0.0,
+     0.01
+    ],
+    "shares": {
+     "group": 0.454,
+     "occasion": 0.0,
+     "item": 0.546
+    }
+   },
+   {
+    "seed": 2,
+    "picked": "hb",
+    "holdout_ll": {
+     "probit": -14695.9,
+     "probit_noshares": -14695.7,
+     "hb": -14691.4
+    },
+    "hb_own_ll": -14267.6,
+    "probit_minus_hb_per_resp": [
+     -0.0,
+     -0.01,
+     0.0
+    ],
+    "probit_minus_noshares_per_resp": [
+     -0.0,
+     -0.0,
+     0.0
+    ],
+    "shares": {
+     "group": 0.213,
+     "occasion": 0.0,
+     "item": 0.787
+    }
+   },
+   {
+    "seed": 3,
+    "picked": "probit_noshares",
+    "holdout_ll": {
+     "probit": -14788.6,
+     "probit_noshares": -14786.0,
+     "hb": -14787.5
+    },
+    "hb_own_ll": -14433.0,
+    "probit_minus_hb_per_resp": [
+     -0.0,
+     -0.01,
+     0.01
+    ],
+    "probit_minus_noshares_per_resp": [
+     -0.0,
+     -0.01,
+     0.0
+    ],
+    "shares": {
+     "group": 0.25,
+     "occasion": 0.0,
+     "item": 0.75
+    }
+   }
+  ],
+  "picks": {
+   "probit": 0,
+   "probit_noshares": 1,
+   "hb": 2
+  },
+  "cut diversion (pts)": {
+   "abs_err": {
+    "probit": [
+     4.92,
+     3.45,
+     6.39
+    ],
+    "probit_noshares": [
+     15.03,
+     14.22,
+     15.84
+    ],
+    "hb": [
+     13.03,
+     12.42,
+     13.63
+    ],
+    "picked": [
+     13.83,
+     12.83,
+     14.83
+    ]
+   },
+   "picked_minus_hb": [
+    0.8,
+    -0.04,
+    1.64
+   ],
+   "picked_minus_probit": [
+    8.91,
+    7.03,
+    10.78
+   ]
+  },
+  "price diversion (pts)": {
+   "abs_err": {
+    "probit": [
+     4.27,
+     2.94,
+     5.59
+    ],
+    "probit_noshares": [
+     13.26,
+     12.48,
+     14.04
+    ],
+    "hb": [
+     11.82,
+     11.16,
+     12.48
+    ],
+    "picked": [
+     12.34,
+     11.47,
+     13.22
+    ]
+   },
+   "picked_minus_hb": [
+    0.53,
+    -0.04,
+    1.09
+   ],
+   "picked_minus_probit": [
+    8.08,
+    6.58,
+    9.58
+   ]
+  },
+  "check (cents)": {
+   "abs_err": {
+    "probit": [
+     0.84,
+     0.45,
+     1.23
+    ],
+    "probit_noshares": [
+     0.83,
+     0.51,
+     1.15
+    ],
+    "hb": [
+     0.69,
+     0.27,
+     1.11
+    ],
+    "picked": [
+     0.77,
+     0.39,
+     1.15
+    ]
+   },
+   "picked_minus_hb": [
+    0.08,
+    -0.06,
+    0.22
+   ],
+   "picked_minus_probit": [
+    -0.07,
+    -0.66,
+    0.51
+   ]
+  }
+ },
+ "twin_hungry": {
+  "n_surveys": 3,
+  "surveys": [
+   {
+    "seed": 1,
+    "picked": "probit",
+    "holdout_ll": {
+     "probit": -14865.3,
+     "probit_noshares": -14924.7,
+     "hb": -14933.9
+    },
+    "hb_own_ll": -14599.5,
+    "probit_minus_hb_per_resp": [
+     0.07,
+     0.04,
+     0.1
+    ],
+    "probit_minus_noshares_per_resp": [
+     0.06,
+     0.04,
+     0.08
+    ],
+    "shares": {
+     "group": 0.381,
+     "occasion": 0.148,
+     "item": 0.471
+    }
+   },
+   {
+    "seed": 2,
+    "picked": "probit",
+    "holdout_ll": {
+     "probit": -14774.8,
+     "probit_noshares": -14822.0,
+     "hb": -14844.2
+    },
+    "hb_own_ll": -14512.9,
+    "probit_minus_hb_per_resp": [
+     0.07,
+     0.04,
+     0.1
+    ],
+    "probit_minus_noshares_per_resp": [
+     0.05,
+     0.03,
+     0.07
+    ],
+    "shares": {
+     "group": 0.189,
+     "occasion": 0.138,
+     "item": 0.674
+    }
+   },
+   {
+    "seed": 3,
+    "picked": "probit",
+    "holdout_ll": {
+     "probit": -14891.8,
+     "probit_noshares": -14926.4,
+     "hb": -14945.0
+    },
+    "hb_own_ll": -14639.6,
+    "probit_minus_hb_per_resp": [
+     0.05,
+     0.02,
+     0.08
+    ],
+    "probit_minus_noshares_per_resp": [
+     0.03,
+     0.02,
+     0.05
+    ],
+    "shares": {
+     "group": 0.209,
+     "occasion": 0.137,
+     "item": 0.654
+    }
+   }
+  ],
+  "picks": {
+   "probit": 3,
+   "probit_noshares": 0,
+   "hb": 0
+  },
+  "cut diversion (pts)": {
+   "abs_err": {
+    "probit": [
+     4.82,
+     3.46,
+     6.18
+    ],
+    "probit_noshares": [
+     15.2,
+     14.42,
+     15.98
+    ],
+    "hb": [
+     13.43,
+     12.78,
+     14.08
+    ],
+    "picked": [
+     4.82,
+     3.46,
+     6.18
+    ]
+   },
+   "picked_minus_hb": [
+    -8.61,
+    -9.83,
+    -7.39
+   ],
+   "picked_minus_probit": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "price diversion (pts)": {
+   "abs_err": {
+    "probit": [
+     4.15,
+     3.11,
+     5.19
+    ],
+    "probit_noshares": [
+     13.49,
+     12.77,
+     14.21
+    ],
+    "hb": [
+     12.13,
+     11.45,
+     12.82
+    ],
+    "picked": [
+     4.15,
+     3.11,
+     5.19
+    ]
+   },
+   "picked_minus_hb": [
+    -7.98,
+    -8.94,
+    -7.02
+   ],
+   "picked_minus_probit": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "check (cents)": {
+   "abs_err": {
+    "probit": [
+     0.92,
+     0.48,
+     1.36
+    ],
+    "probit_noshares": [
+     3.3,
+     2.81,
+     3.79
+    ],
+    "hb": [
+     3.32,
+     2.49,
+     4.15
+    ],
+    "picked": [
+     0.92,
+     0.48,
+     1.36
+    ]
+   },
+   "picked_minus_hb": [
+    -2.4,
+    -3.44,
+    -1.36
+   ],
+   "picked_minus_probit": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  }
+ }
+}

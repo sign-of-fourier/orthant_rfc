@@ -1,0 +1,40 @@
+
+H0 k 8 N 300: take [0.15, 0.14, 0.19, 0.17, 0.2, 0.29, 0.39, 0.3]  local arms 2 s, PMVP 684 s (2 rounds), total 699 s
+  IL      flips ......  regret% 0.0 0.0 0.0 0.0 0.0 0.0  joint2 mae 0.20  xjoint mae 0.21
+  SCX     flips ......  regret% 0.0 0.0 0.0 0.0 0.0 0.0  joint2 mae 0.31  xjoint mae 0.22
+  IFM     flips ......  regret% 0.0 0.0 0.0 0.0 0.0 0.0  joint2 mae 0.28  xjoint mae 0.17
+  HB-IL   flips ......  regret% 0.0 0.0 0.0 0.0 0.0 0.0  joint2 mae 0.27  xjoint mae 0.32
+  HB-SCX  flips .....x  regret% 0.0 0.0 0.0 0.0 0.0 0.0  joint2 mae 0.41  xjoint mae 0.35
+  PMVP    flips ......  regret% 0.0 0.0 0.0 0.0 0.0 0.0  joint2 mae 0.28  xjoint mae 0.18  taste share nan (truth nan)
+
+H1 k 8 N 300: take [0.16, 0.14, 0.19, 0.19, 0.25, 0.29, 0.4, 0.33]  local arms 1 s, PMVP 131 s (3 rounds), total 147 s
+  IL      flips x..xx.  regret% 13.6 0.0 0.0 13.6 13.9 0.0  joint2 mae 1.12  xjoint mae 1.45
+  SCX     flips ....x.  regret% 0.0 0.0 0.0 0.0 13.9 0.0  joint2 mae 0.72  xjoint mae 1.49
+  IFM     flips ....x.  regret% 0.0 0.0 0.0 0.0 13.9 0.0  joint2 mae 0.76  xjoint mae 1.46
+  HB-IL   flips ......  regret% 0.0 0.0 0.0 0.0 0.0 0.0  joint2 mae 0.78  xjoint mae 0.85
+  HB-SCX  flips .x....  regret% 0.0 2.2 0.0 0.0 0.0 0.0  joint2 mae 1.41  xjoint mae 0.82
+  PMVP    flips .x....  regret% 0.0 22.8 0.0 0.0 0.0 0.0  joint2 mae 0.76  xjoint mae 0.80  taste share 1.01 (truth 1.00)
+
+H2 k 8 N 300: take [0.13, 0.15, 0.17, 0.16, 0.21, 0.28, 0.41, 0.33]  local arms 1 s, PMVP 105 s (4 rounds), total 120 s
+  IL      flips x.x..x  regret% 4.4 0.0 2.8 0.0 0.0 0.3  joint2 mae 1.03  xjoint mae 0.70
+  SCX     flips ......  regret% 0.0 0.0 0.0 0.0 0.0 0.0  joint2 mae 0.45  xjoint mae 0.69
+  IFM     flips ......  regret% 0.0 0.0 0.0 0.0 0.0 0.0  joint2 mae 0.47  xjoint mae 0.70
+  HB-IL   flips x.x...  regret% 4.4 0.0 2.8 0.0 0.0 0.0  joint2 mae 0.95  xjoint mae 0.48
+  HB-SCX  flips x.....  regret% 4.4 0.0 0.0 0.0 0.0 0.0  joint2 mae 0.59  xjoint mae 0.48
+  PMVP    flips ......  regret% 0.0 0.0 0.0 0.0 0.0 0.0  joint2 mae 0.44  xjoint mae 0.47  taste share 0.02 (truth 0.00)
+
+H3 k 8 N 300: take [0.12, 0.14, 0.19, 0.16, 0.19, 0.28, 0.37, 0.28]  local arms 1 s, PMVP 291 s (4 rounds), total 587 s
+  IL      flips ......  regret% 0.0 0.0 0.0 0.0 0.0 0.0  joint2 mae 2.03  xjoint mae 1.81
+  SCX     flips .....x  regret% 0.0 0.0 0.0 0.0 0.0 0.2  joint2 mae 0.83  xjoint mae 1.86
+  IFM     flips .....x  regret% 0.0 0.0 0.0 0.0 0.0 0.2  joint2 mae 0.76  xjoint mae 1.77
+  HB-IL   flips ..x...  regret% 0.0 0.0 0.7 0.0 0.0 0.0  joint2 mae 1.28  xjoint mae 0.84
+  HB-SCX  flips ..x...  regret% 0.0 0.0 0.7 0.0 0.0 0.0  joint2 mae 0.56  xjoint mae 0.97
+  PMVP    flips ......  regret% 0.0 0.0 0.0 0.0 0.0 0.0  joint2 mae 0.75  xjoint mae 0.84  taste share 0.63 (truth 0.72) coverage 0.84
+
+HLC k 8 N 300: take [0.16, 0.17, 0.22, 0.18, 0.25, 0.32, 0.41, 0.35]  local arms 1 s, PMVP 173 s (4 rounds), total 188 s
+  IL      flips xxx..x  regret% 23.7 17.7 4.3 0.0 0.0 0.4  joint2 mae 1.46  xjoint mae 0.38
+  SCX     flips ......  regret% 0.0 0.0 0.0 0.0 0.0 0.0  joint2 mae 0.35  xjoint mae 0.39
+  IFM     flips ......  regret% 0.0 0.0 0.0 0.0 0.0 0.0  joint2 mae 0.35  xjoint mae 0.40
+  HB-IL   flips xxx..x  regret% 23.7 17.7 4.3 0.0 0.0 0.4  joint2 mae 1.32  xjoint mae 0.22
+  HB-SCX  flips ......  regret% 0.0 0.0 0.0 0.0 0.0 0.0  joint2 mae 0.47  xjoint mae 0.20
+  PMVP    flips ......  regret% 0.0 0.0 0.0 0.0 0.0 0.0  joint2 mae 0.33  xjoint mae 0.27

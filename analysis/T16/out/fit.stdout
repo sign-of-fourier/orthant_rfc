@@ -1,6 +1,6 @@
 [02:07:26] data: 2338 households x 30 products; block rates 0.9-7.1%, window-1 4.4-22.2%
 ✓ Initialized. View run at 
-https://modal.com/apps/info-29741/main/ap-U8SKlnc5lnbEbhZF2jbIGv
+https://modal.com/apps/<workspace>/main/ap-U8SKlnc5lnbEbhZF2jbIGv
 Building image im-rIcy38nhaHHfFMpRZH56kF
 
 => Step 0: FROM base
@@ -35,4 +35,4 @@ Built image im-rIcy38nhaHHfFMpRZH56kF in 8.52s
 [02:56:32] HB real fit: {'seconds': 2927.906293153763, 'loglike_last': -25508.98826454062, 'drift_q3_q4': 0.0008326811276076939}
 Stopping app - local entrypoint completed.
 ✓ App completed. View run at 
-https://modal.com/apps/info-29741/main/ap-U8SKlnc5lnbEbhZF2jbIGv
+https://modal.com/apps/<workspace>/main/ap-U8SKlnc5lnbEbhZF2jbIGv

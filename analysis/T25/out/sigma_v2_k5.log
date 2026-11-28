@@ -1,5 +1,5 @@
 ✓ Initialized. View run at 
-https://modal.com/apps/info-29741/main/ap-5u6QIljjHcmtnAb0cDZ6vm
+https://modal.com/apps/<workspace>/main/ap-5u6QIljjHcmtnAb0cDZ6vm
 ✓ Created objects.
 ├── 🔨 Created mount 
 │   /home/ubuntu/projects/orthant_rfc/analysis/T25/out/lc_k5_c4.json
@@ -48,4 +48,4 @@ During handling of the above exception, another exception occurred:
 RuntimeError: aclose(): asynchronous generator is already running
 Stopping app - local entrypoint completed.
 ✓ App completed. View run at 
-https://modal.com/apps/info-29741/main/ap-5u6QIljjHcmtnAb0cDZ6vm
+https://modal.com/apps/<workspace>/main/ap-5u6QIljjHcmtnAb0cDZ6vm

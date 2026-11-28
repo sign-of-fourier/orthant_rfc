@@ -1,0 +1,49 @@
+{
+  "b": [
+    0.3,
+    0.1,
+    -0.2,
+    -0.4,
+    0.4,
+    -0.1,
+    0.2,
+    0.3,
+    -1.4,
+    0.0
+  ],
+  "sd": [
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.3,
+    0.3,
+    0.8
+  ],
+  "shares": {
+    "brand": 0.25,
+    "flavor": 0.35,
+    "pack": 0.2,
+    "product": 0.2
+  },
+  "tvar": 1.6449340668482264,
+  "names": [
+    "brand=Surge",
+    "brand=Apex",
+    "brand=Nova",
+    "brand=Bolt",
+    "flavor=Berry",
+    "flavor=Citrus",
+    "flavor=Mango",
+    "pack=500ml can",
+    "price",
+    "none"
+  ],
+  "N": 1000,
+  "T": 10,
+  "J": 12,
+  "seed": 20261104
+}

@@ -1,6 +1,6 @@
 [23:24:41] T14 B selftest: 300 households, 24999 trips (18749 training), X 47 columns
 ✓ Initialized. View run at 
-https://modal.com/apps/info-29741/main/ap-8G8wjiSZb7LG38vS5ROqJz
+https://modal.com/apps/<workspace>/main/ap-8G8wjiSZb7LG38vS5ROqJz
 ✓ Created objects.
 ├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T14/run_b.py
 ├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T3/t3.py
@@ -32,5 +32,5 @@ https://modal.com/apps/info-29741/main/ap-8G8wjiSZb7LG38vS5ROqJz
 [23:32:21] score_ctrl_S-MVP_0_ifm ok (460 s)
 Stopping app - local entrypoint completed.
 ✓ App completed. View run at 
-https://modal.com/apps/info-29741/main/ap-8G8wjiSZb7LG38vS5ROqJz
+https://modal.com/apps/<workspace>/main/ap-8G8wjiSZb7LG38vS5ROqJz
 [23:32:24] done (463 s); summary: python analysis/T14/run_b.py summary selftest

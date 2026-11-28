@@ -1,0 +1,167 @@
+✓ Initialized. View run at 
+https://modal.com/apps/<workspace>/main/ap-dBVKRkH6MC9kU4X0mA8DNa
+✓ Created objects.
+├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T41/others.py
+├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T41/apollo.R
+├── 🔨 Created function run_xlogit.
+└── 🔨 Created function run_apollo.
+
+==========
+== CUDA ==
+==========
+
+CUDA Version 12.4.1
+
+Container image Copyright (c) 2016-2023, NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+
+This container image and its contents are governed by the NVIDIA Deep Learning Container License.
+By pulling and using the container, you accept the terms and conditions of this license:
+https://developer.nvidia.com/ngc/nvidia-deep-learning-container-license
+
+A copy of this license is made available in this container at /NGC-DL-CONTAINER-LICENSE for your convenience.
+
+GPU processing enabled.
+GPU processing enabled.
+xlogit A: finished in 1.1 min; {np.str_('b_Surge'): 0.282, np.str_('b_Apex'): 0.154, np.str_('b_Nova'): -0.133, np.str_('b_Bolt'): -0.479, np.str_('b_Rush'): -0.59, np.str_('f_Berry'): 0.383, np.str_('f_Citrus'): 0.124, np.str_('f_Mango'): 0.297, np.str_('f_Cherry'): -0.062, np.str_('f_Lime'): -0.24, np.str_('p500'): 1.325, np.str_('price'): -2.333, np.str_('none'): -3.485, np.str_('sd.b_Surge'): 0.701, np.str_('sd.b_Apex'): 0.602, np.str_('sd.b_Nova'): 0.608, np.str_('sd.b_Bolt'): 0.637, np.str_('sd.b_Rush'): 0.662, np.str_('sd.f_Berry'): 0.727, np.str_('sd.f_Citrus'): 0.762, np.str_('sd.f_Mango'): 0.77, np.str_('sd.f_Cherry'): 0.714, np.str_('sd.f_Lime'): 0.71, np.str_('sd.p500'): 0.621, np.str_('sd.price'): 0.158, np.str_('sd.none'): 1.079}
+xlogit B: finished in 1.6 min; {np.str_('b_Surge'): 0.116, np.str_('b_Apex'): -0.146, np.str_('b_Nova'): -0.439, np.str_('b_Bolt'): -0.799, np.str_('b_Rush'): -0.987, np.str_('f_Berry'): 0.017, np.str_('f_Citrus'): -0.15, np.str_('f_Mango'): -0.001, np.str_('f_Cherry'): -0.506, np.str_('f_Lime'): -0.813, np.str_('p500'): 1.593, np.str_('price'): -2.826, np.str_('none'): -3.945, np.str_('sd.b_Surge'): 1.321, np.str_('sd.b_Apex'): 1.49, np.str_('sd.b_Nova'): 1.366, np.str_('sd.b_Bolt'): 1.27, np.str_('sd.b_Rush'): 1.378, np.str_('sd.f_Berry'): 1.936, np.str_('sd.f_Citrus'): 1.555, np.str_('sd.f_Mango'): 1.667, np.str_('sd.f_Cherry'): 1.634, np.str_('sd.f_Lime'): 1.78, np.str_('sd.p500'): 0.902}
+Container terminated due to preemption. For more details, see https://modal.com/docs/guide/preemption
+WARNING: Logs may not be continuous
+WARNING: Logs may not be continuous
+WARNING: Logs may not be continuous
+WARNING: Logs may not be continuous
+WARNING: Logs may not be continuous
+WARNING: Logs may not be continuous
+WARNING: Logs may not be continuous
+WARNING: Logs may not be continuous
+WARNING: Logs may not be continuous
+WARNING: Logs may not be continuous
+WARNING: Logs may not be continuous
+WARNING: Logs may not be continuous
+WARNING: Logs may not be continuous
+WARNING: Logs may not be continuous
+WARNING: Logs may not be continuous
+WARNING: Logs may not be continuous
+WARNING: Logs may not be continuous
+WARNING: Logs may not be continuous
+WARNING: Logs may not be continuous
+WARNING: Logs may not be continuous
+WARNING: Logs may not be continuous
+WARNING: Logs may not be continuous
+WARNING: Logs may not be continuous
+WARNING: Logs may not be continuous
+WARNING: Logs may not be continuous
+WARNING: Logs may not be continuous
+WARNING: Logs may not be continuous
+WARNING: Logs may not be continuous
+WARNING: Logs may not be continuous
+WARNING: Logs may not be continuous
+WARNING: Logs may not be continuous
+WARNING: Logs may not be continuous
+WARNING: Logs may not be continuous
+WARNING: Logs may not be continuous
+WARNING: Logs may not be continuous
+WARNING: Logs may not be continuous
+WARNING: Logs may not be continuous
+WARNING: Logs may not be continuous
+WARNING: Logs may not be continuous
+WARNING: Logs may not be continuous
+WARNING: Logs may not be continuous
+WARNING: Logs may not be continuous
+WARNING: Logs may not be continuous
+WARNING: Logs may not be continuous
+WARNING: Logs may not be continuous
+WARNING: Logs may not be continuous
+WARNING: Logs may not be continuous
+WARNING: Logs may not be continuous
+WARNING: Logs may not be continuous
+WARNING: Logs may not be continuous
+WARNING: Logs may not be continuous
+WARNING: Logs may not be continuous
+WARNING: Logs may not be continuous
+WARNING: Logs may not be continuous
+WARNING: Logs may not be continuous
+WARNING: Logs may not be continuous
+WARNING: Logs may not be continuous
+WARNING: Logs may not be continuous
+WARNING: Logs may not be continuous
+WARNING: Logs may not be continuous
+WARNING: Logs may not be continuous
+WARNING: Logs may not be continuous
+WARNING: Logs may not be continuous
+WARNING: Logs may not be continuous
+WARNING: Logs may not be continuous
+WARNING: Logs may not be continuous
+WARNING: Logs may not be continuous
+WARNING: Logs may not be continuous
+WARNING: Logs may not be continuous
+WARNING: Logs may not be continuous
+WARNING: Logs may not be continuous
+WARNING: Logs may not be continuous
+WARNING: Logs may not be continuous
+WARNING: Logs may not be continuous
+WARNING: Logs may not be continuous
+WARNING: Logs may not be continuous
+WARNING: Logs may not be continuous
+WARNING: Logs may not be continuous
+WARNING: Logs may not be continuous
+WARNING: Logs may not be continuous
+apollo: finished in 95.9 min
+matrix:
+            Estimate     BHHH se BHH t-ratio (0)
+mu_b2      -0.084999     0.06383        -1.33171
+mu_b3       0.001584     0.06880         0.02302
+mu_b4       0.057363     0.06935         0.82710
+mu_b5       0.022601     0.07211         0.31343
+mu_b6      -0.114571     0.07352        -1.55829
+mu_f2      -0.067938     0.06284        -1.08118
+mu_f3      -0.136158     0.06286        -2.16605
+mu_f4      -0.073632     0.06702        -1.09860
+mu_f5      -0.065685     0.06973        -0.94199
+mu_f6      -0.032051     0.06455        -0.49653
+mu_p        0.034445     0.05787         0.59516
+mu_price   -0.112623     0.06374        -1.76678
+mu_none    -0.066067     0.14702        -0.44939
+sd_b2       0.025748     0.12137         0.21214
+sd_b3       0.085732     0.15091         0.56811
+sd_b4       0.032358     0.13210         0.24494
+sd_b5      -0.003277     0.13719        -0.02388
+sd_b6       0.163905     0.12113         1.35313
+sd_f2      -0.033450     0.11397        -0.29351
+sd_f3       0.038776     0.12354         0.31386
+sd_f4      -0.103141     0.14303        -0.72111
+sd_f5      -0.298689     0.12047        -2.47931
+sd_f6      -0.046463     0.12806        -0.36283
+sd_p       -0.148572     0.05954        -2.49519
+sd_price    0.018843     0.02044         0.92187
+sd_none     1.316987     0.03305        39.85370
+s_brand    -0.099741     0.06863        -1.45331
+s_flavor    0.041334     0.07040         0.58714
+s_pack      0.071392     0.06880         1.03766
+
+Final LL: -75136.5074
+
+Calculating log-likelihood at equal shares (LL(0)) for applicable
+  models...
+Calculating log-likelihood at observed shares from estimation data
+  (LL(c)) for applicable models...
+Calculating LL of each model component...
+Calculating other model fit measures
+INFORMATION: Your model took more than 10 minutes to estimate, so it was saved to
+  file /tmp/w/t41_apollo_model.rds before calculating its covariance
+  matrix. If calculation of the covariance matrix fails or is stopped
+  before finishing, you can load the model up to this point using
+  apollo_loadModel. You may also want to inspect the approximate BHHH
+  standard errors shown above to determine whether you wish to continue
+  this process. 
+
+Your model was estimated using the BGW algorithm. Please acknowledge
+  this by citing Bunch et al. (1993) - DOI 10.1145/151271.151279
+    s_brand    s_flavor      s_pack 
+-0.09974070  0.04133416  0.07139195 
+variance shares brand / flavor / pack / own: 0.006 0.001 0.003 0.99 
+seconds 5737.4
+
+
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/<workspace>/main/ap-dBVKRkH6MC9kU4X0mA8DNa

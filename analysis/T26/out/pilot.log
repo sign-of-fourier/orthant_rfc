@@ -1,5 +1,5 @@
 ✓ Initialized. View run at 
-https://modal.com/apps/info-29741/main/ap-KwiuocXnlcViT7AIDx0CLR
+https://modal.com/apps/<workspace>/main/ap-KwiuocXnlcViT7AIDx0CLR
 Building image im-e1vP4O9yEu2mekSEQWG4GX
 
 => Step 0: FROM base
@@ -36,7 +36,7 @@ Built image im-e1vP4O9yEu2mekSEQWG4GX in 17.45s
 └── 🔨 Created function pilot.<locals>.run.
 Stopping app - local entrypoint completed.
 ✓ App completed. View run at 
-https://modal.com/apps/info-29741/main/ap-KwiuocXnlcViT7AIDx0CLR
+https://modal.com/apps/<workspace>/main/ap-KwiuocXnlcViT7AIDx0CLR
 [22:14:06] pilot wall 68 s
 [22:14:07] moderate: 445 genomes, 1543 shelves, reference best 56.330
 [22:14:07]   engine_low  sigma_top 0.7077  bias +3.8063  spearman50 0.970  ref-best rank 0  4.38 ms/shelf  full pass 7.9 min  setup 0.6 s

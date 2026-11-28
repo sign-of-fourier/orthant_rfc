@@ -1,0 +1,628 @@
+{
+ "id": "t61",
+ "title": "A short study about soft drinks",
+ "status": "open",
+ "attribute": "drink",
+ "pages": [
+  {
+   "id": "intro",
+   "type": "info",
+   "title": "A short study about soft drinks",
+   "text": [
+    "This study takes about 5 minutes. You'll see 12 drink coolers and choose the drink you would buy from each, then answer 5 short questions.",
+    "Who we are: the study is run by Quantecarlo, which makes software for survey research. It is market research about soft drinks; there are no right or wrong answers.",
+    "Your data: we receive your Prolific ID, your answers and the time spent on each page. We never ask for your name or contact details. Answers are used only for this study and may be published as totals across everyone who took part. We keep your Prolific ID only until payments are complete.",
+    "Taking part is voluntary. You can stop at any time by returning the study on Prolific.",
+    "By clicking Next, you agree to take part."
+   ]
+  },
+  {
+   "id": "t1",
+   "type": "choice",
+   "task": 1,
+   "design": "D1",
+   "prompt": "You're at a convenience store buying one cold 20-oz bottle for yourself. These are the drinks in the cooler today, at these prices. Which would you buy?",
+   "shuffle": true,
+   "none": "I wouldn't buy any of these",
+   "options": [
+    {
+     "label": "Coca-Cola",
+     "price": 2.59
+    },
+    {
+     "label": "Diet Coke",
+     "price": 2.89
+    },
+    {
+     "label": "Coke Zero Sugar",
+     "price": 2.59
+    },
+    {
+     "label": "Pepsi",
+     "price": 2.59
+    },
+    {
+     "label": "Pepsi Zero Sugar",
+     "price": 1.99
+    },
+    {
+     "label": "Sprite",
+     "price": 1.99
+    },
+    {
+     "label": "Dr Pepper",
+     "price": 2.29
+    },
+    {
+     "label": "Store-brand cola",
+     "price": 1.89
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "type": "choice",
+   "task": 2,
+   "design": "D2",
+   "prompt": "You're at a convenience store buying one cold 20-oz bottle for yourself. These are the drinks in the cooler today, at these prices. Which would you buy?",
+   "shuffle": true,
+   "none": "I wouldn't buy any of these",
+   "options": [
+    {
+     "label": "Coca-Cola",
+     "price": 2.89
+    },
+    {
+     "label": "Diet Coke",
+     "price": 1.99
+    },
+    {
+     "label": "Coke Zero Sugar",
+     "price": 2.29
+    },
+    {
+     "label": "Pepsi",
+     "price": 1.99
+    },
+    {
+     "label": "Pepsi Zero Sugar",
+     "price": 2.29
+    },
+    {
+     "label": "Sprite",
+     "price": 2.29
+    },
+    {
+     "label": "Dr Pepper",
+     "price": 2.29
+    },
+    {
+     "label": "Store-brand cola",
+     "price": 1.29
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "type": "choice",
+   "task": 3,
+   "design": "D3",
+   "prompt": "You're at a convenience store buying one cold 20-oz bottle for yourself. These are the drinks in the cooler today, at these prices. Which would you buy?",
+   "shuffle": true,
+   "none": "I wouldn't buy any of these",
+   "options": [
+    {
+     "label": "Coca-Cola",
+     "price": 2.29
+    },
+    {
+     "label": "Diet Coke",
+     "price": 2.59
+    },
+    {
+     "label": "Coke Zero Sugar",
+     "price": 2.29
+    },
+    {
+     "label": "Pepsi",
+     "price": 2.29
+    },
+    {
+     "label": "Pepsi Zero Sugar",
+     "price": 1.99
+    },
+    {
+     "label": "Sprite",
+     "price": 2.59
+    },
+    {
+     "label": "Dr Pepper",
+     "price": 1.99
+    },
+    {
+     "label": "Store-brand cola",
+     "price": 1.59
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "type": "choice",
+   "task": 4,
+   "design": "D4",
+   "prompt": "You're at a convenience store buying one cold 20-oz bottle for yourself. These are the drinks in the cooler today, at these prices. Which would you buy?",
+   "shuffle": true,
+   "none": "I wouldn't buy any of these",
+   "options": [
+    {
+     "label": "Coca-Cola",
+     "price": 1.99
+    },
+    {
+     "label": "Diet Coke",
+     "price": 2.29
+    },
+    {
+     "label": "Coke Zero Sugar",
+     "price": 1.99
+    },
+    {
+     "label": "Pepsi",
+     "price": 1.99
+    },
+    {
+     "label": "Pepsi Zero Sugar",
+     "price": 2.59
+    },
+    {
+     "label": "Sprite",
+     "price": 2.59
+    },
+    {
+     "label": "Dr Pepper",
+     "price": 2.59
+    },
+    {
+     "label": "Store-brand cola",
+     "price": 1.89
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "type": "choice",
+   "task": 5,
+   "design": "O1",
+   "prompt": "You're at a convenience store buying one cold 20-oz bottle for yourself. These are the drinks in the cooler today, at these prices. Which would you buy?",
+   "shuffle": true,
+   "none": "I wouldn't buy any of these",
+   "options": [
+    {
+     "label": "Diet Coke",
+     "price": 2.89
+    },
+    {
+     "label": "Coke Zero Sugar",
+     "price": 2.59
+    },
+    {
+     "label": "Pepsi",
+     "price": 2.59
+    },
+    {
+     "label": "Pepsi Zero Sugar",
+     "price": 1.99
+    },
+    {
+     "label": "Sprite",
+     "price": 1.99
+    },
+    {
+     "label": "Dr Pepper",
+     "price": 2.29
+    },
+    {
+     "label": "Store-brand cola",
+     "price": 1.89
+    }
+   ],
+   "note": "Today, Coca-Cola is sold out.",
+   "gone": "Coca-Cola"
+  },
+  {
+   "id": "t6",
+   "type": "choice",
+   "task": 6,
+   "design": "D5",
+   "prompt": "You're at a convenience store buying one cold 20-oz bottle for yourself. These are the drinks in the cooler today, at these prices. Which would you buy?",
+   "shuffle": true,
+   "none": "I wouldn't buy any of these",
+   "options": [
+    {
+     "label": "Coca-Cola",
+     "price": 1.99
+    },
+    {
+     "label": "Diet Coke",
+     "price": 2.59
+    },
+    {
+     "label": "Coke Zero Sugar",
+     "price": 1.99
+    },
+    {
+     "label": "Pepsi",
+     "price": 2.59
+    },
+    {
+     "label": "Pepsi Zero Sugar",
+     "price": 2.59
+    },
+    {
+     "label": "Sprite",
+     "price": 1.99
+    },
+    {
+     "label": "Dr Pepper",
+     "price": 2.59
+    },
+    {
+     "label": "Store-brand cola",
+     "price": 1.29
+    }
+   ]
+  },
+  {
+   "id": "att",
+   "type": "choice",
+   "check": "Sprite",
+   "shuffle": true,
+   "none": "I wouldn't buy any of these",
+   "prompt": "To show you're reading, please choose Sprite below, whatever its price.",
+   "options": [
+    {
+     "label": "Coca-Cola",
+     "price": 1.99
+    },
+    {
+     "label": "Diet Coke",
+     "price": 2.59
+    },
+    {
+     "label": "Coke Zero Sugar",
+     "price": 1.99
+    },
+    {
+     "label": "Pepsi",
+     "price": 2.59
+    },
+    {
+     "label": "Pepsi Zero Sugar",
+     "price": 2.59
+    },
+    {
+     "label": "Sprite",
+     "price": 1.99
+    },
+    {
+     "label": "Dr Pepper",
+     "price": 2.59
+    },
+    {
+     "label": "Store-brand cola",
+     "price": 1.29
+    }
+   ]
+  },
+  {
+   "id": "t7",
+   "type": "choice",
+   "task": 7,
+   "design": "O2",
+   "prompt": "You're at a convenience store buying one cold 20-oz bottle for yourself. These are the drinks in the cooler today, at these prices. Which would you buy?",
+   "shuffle": true,
+   "none": "I wouldn't buy any of these",
+   "options": [
+    {
+     "label": "Coca-Cola",
+     "price": 2.89
+    },
+    {
+     "label": "Coke Zero Sugar",
+     "price": 2.29
+    },
+    {
+     "label": "Pepsi",
+     "price": 1.99
+    },
+    {
+     "label": "Pepsi Zero Sugar",
+     "price": 2.29
+    },
+    {
+     "label": "Sprite",
+     "price": 2.29
+    },
+    {
+     "label": "Dr Pepper",
+     "price": 2.29
+    },
+    {
+     "label": "Store-brand cola",
+     "price": 1.29
+    }
+   ],
+   "note": "Today, Diet Coke is sold out.",
+   "gone": "Diet Coke"
+  },
+  {
+   "id": "t8",
+   "type": "choice",
+   "task": 8,
+   "design": "D6",
+   "prompt": "You're at a convenience store buying one cold 20-oz bottle for yourself. These are the drinks in the cooler today, at these prices. Which would you buy?",
+   "shuffle": true,
+   "none": "I wouldn't buy any of these",
+   "options": [
+    {
+     "label": "Coca-Cola",
+     "price": 2.29
+    },
+    {
+     "label": "Diet Coke",
+     "price": 2.29
+    },
+    {
+     "label": "Coke Zero Sugar",
+     "price": 2.89
+    },
+    {
+     "label": "Pepsi",
+     "price": 2.29
+    },
+    {
+     "label": "Pepsi Zero Sugar",
+     "price": 2.89
+    },
+    {
+     "label": "Sprite",
+     "price": 2.89
+    },
+    {
+     "label": "Dr Pepper",
+     "price": 1.99
+    },
+    {
+     "label": "Store-brand cola",
+     "price": 1.59
+    }
+   ]
+  },
+  {
+   "id": "t9",
+   "type": "choice",
+   "task": 9,
+   "design": "O3",
+   "prompt": "You're at a convenience store buying one cold 20-oz bottle for yourself. These are the drinks in the cooler today, at these prices. Which would you buy?",
+   "shuffle": true,
+   "none": "I wouldn't buy any of these",
+   "options": [
+    {
+     "label": "Coca-Cola",
+     "price": 2.29
+    },
+    {
+     "label": "Diet Coke",
+     "price": 2.59
+    },
+    {
+     "label": "Pepsi",
+     "price": 2.29
+    },
+    {
+     "label": "Pepsi Zero Sugar",
+     "price": 1.99
+    },
+    {
+     "label": "Sprite",
+     "price": 2.59
+    },
+    {
+     "label": "Dr Pepper",
+     "price": 1.99
+    },
+    {
+     "label": "Store-brand cola",
+     "price": 1.59
+    }
+   ],
+   "note": "Today, Coke Zero Sugar is sold out.",
+   "gone": "Coke Zero Sugar"
+  },
+  {
+   "id": "t10",
+   "type": "choice",
+   "task": 10,
+   "design": "D7",
+   "prompt": "You're at a convenience store buying one cold 20-oz bottle for yourself. These are the drinks in the cooler today, at these prices. Which would you buy?",
+   "shuffle": true,
+   "none": "I wouldn't buy any of these",
+   "options": [
+    {
+     "label": "Coca-Cola",
+     "price": 2.59
+    },
+    {
+     "label": "Diet Coke",
+     "price": 1.99
+    },
+    {
+     "label": "Coke Zero Sugar",
+     "price": 2.59
+    },
+    {
+     "label": "Pepsi",
+     "price": 2.89
+    },
+    {
+     "label": "Pepsi Zero Sugar",
+     "price": 2.29
+    },
+    {
+     "label": "Sprite",
+     "price": 2.29
+    },
+    {
+     "label": "Dr Pepper",
+     "price": 2.89
+    },
+    {
+     "label": "Store-brand cola",
+     "price": 2.19
+    }
+   ]
+  },
+  {
+   "id": "t11",
+   "type": "choice",
+   "task": 11,
+   "design": "O4",
+   "prompt": "You're at a convenience store buying one cold 20-oz bottle for yourself. These are the drinks in the cooler today, at these prices. Which would you buy?",
+   "shuffle": true,
+   "none": "I wouldn't buy any of these",
+   "options": [
+    {
+     "label": "Coca-Cola",
+     "price": 1.99
+    },
+    {
+     "label": "Diet Coke",
+     "price": 2.29
+    },
+    {
+     "label": "Coke Zero Sugar",
+     "price": 1.99
+    },
+    {
+     "label": "Pepsi Zero Sugar",
+     "price": 2.59
+    },
+    {
+     "label": "Sprite",
+     "price": 2.59
+    },
+    {
+     "label": "Dr Pepper",
+     "price": 2.59
+    },
+    {
+     "label": "Store-brand cola",
+     "price": 1.89
+    }
+   ],
+   "note": "Today, Pepsi is sold out.",
+   "gone": "Pepsi"
+  },
+  {
+   "id": "t12",
+   "type": "choice",
+   "task": 12,
+   "design": "R5",
+   "prompt": "You're at a convenience store buying one cold 20-oz bottle for yourself. These are the drinks in the cooler today, at these prices. Which would you buy?",
+   "shuffle": true,
+   "none": "I wouldn't buy any of these",
+   "options": [
+    {
+     "label": "Coca-Cola",
+     "price": 1.99
+    },
+    {
+     "label": "Diet Coke",
+     "price": 2.59
+    },
+    {
+     "label": "Coke Zero Sugar",
+     "price": 1.99
+    },
+    {
+     "label": "Pepsi",
+     "price": 2.59
+    },
+    {
+     "label": "Pepsi Zero Sugar",
+     "price": 2.59
+    },
+    {
+     "label": "Sprite",
+     "price": 1.99
+    },
+    {
+     "label": "Dr Pepper",
+     "price": 2.59
+    },
+    {
+     "label": "Store-brand cola",
+     "price": 1.29
+    }
+   ]
+  },
+  {
+   "id": "freq",
+   "type": "single",
+   "prompt": "How often do you drink soda?",
+   "options": [
+    "Daily",
+    "A few times a week",
+    "About once a week",
+    "Less than once a week",
+    "Never"
+   ]
+  },
+  {
+   "id": "kind",
+   "type": "single",
+   "prompt": "When you drink soda, which kind do you usually choose?",
+   "options": [
+    "Regular (with sugar)",
+    "Diet or zero sugar",
+    "Both about equally",
+    "I don't drink soda"
+   ]
+  },
+  {
+   "id": "usual",
+   "type": "single",
+   "prompt": "Which of these do you buy most often?",
+   "options": [
+    "Coca-Cola",
+    "Diet Coke",
+    "Coke Zero Sugar",
+    "Pepsi",
+    "Pepsi Zero Sugar",
+    "Sprite",
+    "Dr Pepper",
+    "Store-brand cola",
+    "None of these"
+   ]
+  },
+  {
+   "id": "where",
+   "type": "single",
+   "prompt": "Where do you most often buy a single cold bottle of soda?",
+   "options": [
+    "Convenience store or gas station",
+    "Grocery store or supermarket",
+    "Vending machine",
+    "Restaurant or fast food",
+    "Somewhere else",
+    "I don't buy single bottles"
+   ]
+  },
+  {
+   "id": "confusing",
+   "type": "text",
+   "optional": true,
+   "prompt": "Was anything in this survey confusing or unclear? (optional)"
+  }
+ ]
+}

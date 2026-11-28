@@ -1,5 +1,5 @@
 ✓ Initialized. View run at 
-https://modal.com/apps/info-29741/main/ap-hY08Xfk7Ok4oVVz4uFv5Zc
+https://modal.com/apps/<workspace>/main/ap-hY08Xfk7Ok4oVVz4uFv5Zc
 ✓ Created objects.
 ├── 🔨 Created mount 
 │   /home/ubuntu/projects/orthant_rfc/analysis/cpu_pertask/timing_sizes.py
@@ -24,4 +24,4 @@ MNP Newton finish: +2.24 nats, 17 steps, 18 evaluations
 {"key": "A", "N": 3000, "J": 12, "T": 10, "units": 4320000, "eval_s": 3.2747864723205566, "total_s": 487.0753254890442, "timings": {"logit": 0.4891164302825928, "mnp_fit": 72.0183973312378, "mnp_finish": 274.60863995552063, "mnp_se": 2.5682363510131836, "posterior": 8.366990566253662, "holdout": 128.8554756641388}, "iterations": 23, "warnings": ["How much the pull of 'none' differs from person to person is not estimated on this compute (it needs each respondent's whole set of answers, which large runs use); shares and forecasts are unaffected."], "log": ["logit: LL -56713.3 (0.49s)", "MNP: LL -56260.2, 23 iterations, 2 order rounds, CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH (72s)", "MNP Newton finish: +3.55 nats, 13 steps, 14 evaluations"], "peak_rss_mb": 4796.33203125}
 Stopping app - local entrypoint completed.
 ✓ App completed. View run at 
-https://modal.com/apps/info-29741/main/ap-hY08Xfk7Ok4oVVz4uFv5Zc
+https://modal.com/apps/<workspace>/main/ap-hY08Xfk7Ok4oVVz4uFv5Zc

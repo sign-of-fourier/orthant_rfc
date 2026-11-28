@@ -1,0 +1,111 @@
+Note that running a local entrypoint in detached mode only keeps the last triggered Modal function alive after the parent process has been killed or disconnected.
+✓ Initialized. View run at 
+https://modal.com/apps/<workspace>/main/ap-vA2DhfSQBMLeSEqcnAa0rG
+✓ Created objects.
+├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T67/t67.py
+├── 🔨 Created mount /home/ubuntu/projects/boaz/modal/orthant.py
+└── 🔨 Created function case.
+╭─ Modal Deprecation Warning (2025-06-27) ─────────────────────────────────────╮
+│ Function.starmap currently leaks an internal exception wrapping type         │
+│ (modal.exceptions.UserCodeException) when `return_exceptions=True` is set.   │
+│ In the future, this will change, and the underlying exception will be        │
+│ returned directly.                                                           │
+│ To opt into the future behavior and silence this warning, add                │
+│ `wrap_returned_exceptions=False`:                                            │
+│                                                                              │
+│     f.starmap(..., return_exceptions=True, wrap_returned_exceptions=False)   │
+│                                                                              │
+│ Source: /home/ubuntu/projects/orthant_rfc/analysis/T67/t67.py:330            │
+│   for res in case.starmap(grid, return_exceptions=True):                     │
+╰──────────────────────────────────────────────────────────────────────────────╯
+J=5 r12=0.5 N=1000 params=8
+/root/t67.py:194: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  lls += float(ll.sum())
+  GHK fit (L-BFGS)J=8 r12=0.5 N=1000 params=11
+
+J=12 r12=0.5 N=2000 params=15
+J=20 r12=0.5 N=2000 params=23
+/root/t67.py:194: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  lls += float(ll.sum())
+  GHK fit (L-BFGS)
+  GHK reference (L-BFGS)
+/root/t67.py:194: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  lls += float(ll.sum())
+  GHK fit (L-BFGS)
+J=12 r12=0.7 N=2000 params=15
+  analytic root from the reference
+    it 0: decrement 1.9e-07, mu 3e-04, max|step| 1.2e-04  (0 s)
+  analytic fit from the start (timing)
+    it 0: decrement 2.2e+00, mu 3e-04, max|step| 2.8e-01  (0 s)
+    it 1: decrement 6.4e-02, mu 6e-05, max|step| 1.0e-01  (0 s)
+    it 2: decrement 3.2e-03, mu 2e-05, max|step| 1.5e-02  (0 s)
+    it 3: decrement 2.3e-04, mu 4e-06, max|step| 5.3e-03  (0 s)
+{"ghk": {"status": "converged", "iters": 20, "evals": 23, "seconds": 3.0922155380249023}, "ref": {"status": "converged", "iters": 14, "evals": 17, "seconds": 4.674631595611572}, "analytic_onestep_se": {"max": 0.0013096318868734587, "mean": 0.0007528503701558775}, "analytic": {"status": "converged", "iters": 1, "evals": 2, "seconds": 0.22658014297485352}, "analytic_from_start": {"status": "converged", "iters": 4, "evals": 5, "seconds": 0.28081274032592773}, "analytic_vs_ref_se": {"max": 0.001294311779995861, "mean": 0.0007429382087776177}, "analytic_from_start_vs_ref_se": {"max": 0.009923795337878887, "mean": 0.0075166051236215}, "ghk_vs_ref_se": {"max": 0.005216137567186368, "mean": 0.0018097873974149644}, "start_vs_ref_se": {"max": 3.5029093354830607, "mean": 1.6900162013071292}, "truth_vs_ref_se": {"max": 1.3768600765702712, "mean": 0.8830956721624006}}
+wrote J5_r0.5.json: analytic root vs ref {'max': 0.001294311779995861, 'mean': 0.0007429382087776177} (converged), one-step {'max': 0.0013096318868734587, 'mean': 0.0007528503701558775}, ref converged; fit from start analytic 0 s (converged) / GHK 3 s; per eval analytic 0.9 s / GHK 0.3 s
+  GHK reference (L-BFGS)
+/root/t67.py:194: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  lls += float(ll.sum())
+  GHK fit (L-BFGS)
+/root/t67.py:194: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  lls += float(ll.sum())
+wrote J8_r0.5.json: analytic root vs ref {'max': 0.00255899253272606, 'mean': 0.001549741797571294} (converged), one-step {'max': 0.003308340701800824, 'mean': 0.001881991641646003}, ref converged; fit from start analytic 1 s (converged) / GHK 11 s; per eval analytic 2.0 s / GHK 1.0 s
+  analytic root from the reference
+    it 0: decrement 2.8e-06, mu 3e-04, max|step| 6.4e-04  (1 s)
+    it 1: decrement 2.4e-07, mu 6e-05, max|step| 2.5e-04  (1 s)
+  analytic fit from the start (timing)
+    it 0: decrement 5.7e+00, mu 3e-04, max|step| 2.5e-01  (1 s)
+    it 1: decrement 2.0e-01, mu 6e-05, max|step| 1.1e-01  (1 s)
+    it 2: decrement 3.9e-03, mu 2e-05, max|step| 4.4e-02  (1 s)
+    it 3: decrement 2.3e-04, mu 4e-06, max|step| 6.9e-03  (1 s)
+{"ghk": {"status": "converged", "iters": 30, "evals": 34, "seconds": 11.160222291946411}, "ref": {"status": "converged", "iters": 19, "evals": 24, "seconds": 15.188415765762329}, "analytic_onestep_se": {"max": 0.003308340701800824, "mean": 0.001881991641646003}, "analytic": {"status": "converged", "iters": 2, "evals": 3, "seconds": 0.9515578746795654}, "analytic_from_start": {"status": "converged", "iters": 4, "evals": 5, "seconds": 1.3309788703918457}, "analytic_vs_ref_se": {"max": 0.00255899253272606, "mean": 0.001549741797571294}, "analytic_from_start_vs_ref_se": {"max": 0.00926632344423285, "mean": 0.006460976485612965}, "ghk_vs_ref_se": {"max": 0.018326437643558718, "mean": 0.005056600300293042}, "start_vs_ref_se": {"max": 4.133285620792765, "mean": 1.4446979107855695}, "truth_vs_ref_se": {"max": 2.0611731659807866, "mean": 0.770697229041755}}
+  GHK fit (L-BFGS)
+  GHK reference (L-BFGS)
+  GHK reference (L-BFGS)
+  analytic root from the reference
+    it 0: decrement 2.3e-05, mu 3e-04, max|step| 1.1e-03  (7 s)
+    it 1: decrement 4.9e-06, mu 6e-05, max|step| 5.9e-04  (11 s)
+    it 2: decrement 1.2e-06, mu 2e-05, max|step| 2.8e-04  (15 s)
+    it 3: decrement 3.1e-07, mu 4e-06, max|step| 1.4e-04  (19 s)
+  analytic fit from the start (timing)
+    it 0: decrement 2.1e+01, mu 3e-04, max|step| 4.2e-01  (8 s)
+    it 1: decrement 5.2e+00, mu 6e-05, max|step| 1.2e-01  (11 s)
+  GHK reference (L-BFGS)
+  analytic root from the reference
+    it 2: decrement 1.5e+00, mu 2e-05, max|step| 7.3e-02  (15 s)
+    it 3: decrement 1.4e-01, mu 4e-06, max|step| 6.7e-02  (18 s)
+    it 4: decrement 3.6e-03, mu 1e-06, max|step| 1.3e-02  (22 s)
+    it 0: decrement 6.9e-05, mu 3e-04, max|step| 3.1e-03  (9 s)
+    it 5: decrement 2.3e-04, mu 1e-06, max|step| 3.6e-03  (26 s)
+{"ghk": {"status": "converged", "iters": 35, "evals": 37, "seconds": 33.7567298412323}, "ref": {"status": "converged", "iters": 21, "evals": 24, "seconds": 57.052759885787964}, "analytic_onestep_se": {"max": 0.007988769674993793, "mean": 0.002996006755798357}, "analytic": {"status": "converged", "iters": 4, "evals": 5, "seconds": 18.668080806732178}, "analytic_from_start": {"status": "converged", "iters": 6, "evals": 7, "seconds": 25.660888195037842}, "analytic_vs_ref_se": {"max": 0.005182651144651712, "mean": 0.0024328012785446097}, "analytic_from_start_vs_ref_se": {"max": 0.011900372448132824, "mean": 0.005205829651730497}, "ghk_vs_ref_se": {"max": 0.027095068413955935, "mean": 0.014725672364568653}, "start_vs_ref_se": {"max": 5.444267144808228, "mean": 1.8273755516649637}, "truth_vs_ref_se": {"max": 2.586241710836183, "mean": 0.8613014390030487}}
+wrote J12_r0.5.json: analytic root vs ref {'max': 0.005182651144651712, 'mean': 0.0024328012785446097} (converged), one-step {'max': 0.007988769674993793, 'mean': 0.002996006755798357}, ref converged; fit from start analytic 26 s (converged) / GHK 34 s; per eval analytic 5.1 s / GHK 2.1 s
+    it 1: decrement 1.3e-05, mu 6e-05, max|step| 1.1e-03  (14 s)
+    it 2: decrement 2.9e-06, mu 2e-05, max|step| 5.0e-04  (18 s)
+    it 3: decrement 6.7e-07, mu 4e-06, max|step| 2.3e-04  (23 s)
+  analytic fit from the start (timing)
+    it 0: decrement 1.3e+01, mu 3e-04, max|step| 2.5e-01  (9 s)
+    it 1: decrement 8.2e-01, mu 6e-05, max|step| 8.2e-02  (15 s)
+    it 2: decrement 3.9e-02, mu 2e-05, max|step| 3.6e-02  (22 s)
+    it 3: decrement 2.4e-03, mu 4e-06, max|step| 9.1e-03  (33 s)
+    it 4: decrement 2.5e-04, mu 1e-06, max|step| 2.8e-03  (46 s)
+{"ghk": {"status": "converged", "iters": 35, "evals": 40, "seconds": 30.7850821018219}, "ref": {"status": "converged", "iters": 22, "evals": 30, "seconds": 82.35664224624634}, "analytic_onestep_se": {"max": 0.020456343246226593, "mean": 0.008190153850925573}, "analytic": {"status": "converged", "iters": 4, "evals": 5, "seconds": 22.845455646514893}, "analytic_from_start": {"status": "converged", "iters": 5, "evals": 6, "seconds": 45.959991455078125}, "analytic_vs_ref_se": {"max": 0.014713821394138635, "mean": 0.004985727449332479}, "analytic_from_start_vs_ref_se": {"max": 0.0117519106581147, "mean": 0.0035977426934281024}, "ghk_vs_ref_se": {"max": 0.05155297377440249, "mean": 0.011110512236421104}, "start_vs_ref_se": {"max": 3.0502601459674183, "mean": 0.9761330735075212}, "truth_vs_ref_se": {"max": 1.6831127488627038, "mean": 0.701195016834164}}
+  analytic root from the reference
+    it 0: decrement 2.0e-03, mu 3e-04, max|step| 6.5e-02  (51 s)
+    it 1: decrement 2.6e-04, mu 6e-05, max|step| 1.6e-02  (78 s)
+    it 2: decrement 3.5e-05, mu 2e-05, max|step| 6.6e-03  (103 s)
+    it 3: decrement 4.8e-06, mu 4e-06, max|step| 2.4e-03  (128 s)
+    it 4: decrement 6.6e-07, mu 1e-06, max|step| 8.8e-04  (155 s)
+  analytic fit from the start (timing)
+    it 0: decrement 1.8e+01, mu 3e-04, max|step| 3.7e-01  (51 s)
+    it 1: decrement 7.3e-01, mu 6e-05, max|step| 1.5e-01  (76 s)
+    it 2: decrement 1.2e-02, mu 2e-05, max|step| 1.1e-01  (101 s)
+    it 3: decrement 6.5e-04, mu 4e-06, max|step| 1.9e-02  (126 s)
+wrote J20_r0.5.json: analytic root vs ref {'max': 0.12512654519124716, 'mean': 0.02582359808257272} (converged), one-step {'max': 0.15227193284771512, 'mean': 0.03900892452493577}, ref converged; fit from start analytic 126 s (converged) / GHK 100 s; per eval analytic 28.9 s / GHK 5.0 s
+wrote J12_r0.7.json: analytic root vs ref {'max': 0.014713821394138635, 'mean': 0.004985727449332479} (converged), one-step {'max': 0.020456343246226593, 'mean': 0.008190153850925573}, ref converged; fit from start analytic 46 s (converged) / GHK 31 s; per eval analytic 6.5 s / GHK 2.0 s
+{"ghk": {"status": "converged", "iters": 61, "evals": 66, "seconds": 99.9780502319336}, "ref": {"status": "converged", "iters": 35, "evals": 47, "seconds": 221.11684346199036}, "analytic_onestep_se": {"max": 0.15227193284771512, "mean": 0.03900892452493577}, "analytic": {"status": "converged", "iters": 5, "evals": 6, "seconds": 154.72713208198547}, "analytic_from_start": {"status": "converged", "iters": 4, "evals": 5, "seconds": 126.32857346534729}, "analytic_vs_ref_se": {"max": 0.12512654519124716, "mean": 0.02582359808257272}, "analytic_from_start_vs_ref_se": {"max": 0.11092040488716536, "mean": 0.020434935813995983}, "ghk_vs_ref_se": {"max": 0.11995185364860325, "mean": 0.05412868344252979}, "start_vs_ref_se": {"max": 5.218725893506517, "mean": 1.7175075952457712}, "truth_vs_ref_se": {"max": 2.4386840144196826, "mean": 1.2455777014724279}}
+✓ App completed. View run at 
+https://modal.com/apps/<workspace>/main/ap-vA2DhfSQBMLeSEqcnAa0rG

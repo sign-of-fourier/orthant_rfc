@@ -1,0 +1,114 @@
+
+## H1_6 (k = 6)
+| method | µs / row | max |ΔP| pts | median |ΔP| pts |
+|---|---|---|---|
+| engine order 0 | 6 | 1.6787 | 0.33502 |
+| engine order 1 | 21 | 0.3476 | 0.08392 |
+| engine order 2 | 62 | 0.0343 | 0.01266 |
+| OVUS | 35 | 0.0443 | 0.00555 |
+| GHK M 16 | 8 | 0.1729 | 0.02463 |
+| GHK M 32 | 12 | 0.0842 | 0.00994 |
+| GHK M 64 | 25 | 0.0779 | 0.00257 |
+| GHK M 128 | 43 | 0.0192 | 0.00364 |
+| GHK M 256 | 81 | 0.0145 | 0.00109 |
+| GHK M 512 | 158 | 0.0057 | 0.00031 |
+| GHK M 1024 | 318 | 0.0017 | 0.00043 |
+| GHK M 2048 | 745 | 0.0006 | 0.00007 |
+| GHK M 4096 | 1533 | 0.0003 | 0.00006 |
+- target max ≤ 0.05 pts: fastest OVUS at 35 µs/row; meets: OVUS (35), GHK M 128 (43), engine order 2 (62), GHK M 256 (81), GHK M 512 (158), GHK M 1024 (318), GHK M 2048 (745), GHK M 4096 (1533)
+- target max ≤ 0.01 pts: fastest GHK M 512 at 158 µs/row; meets: GHK M 512 (158), GHK M 1024 (318), GHK M 2048 (745), GHK M 4096 (1533)
+
+## H1_8 (k = 8)
+| method | µs / row | max |ΔP| pts | median |ΔP| pts |
+|---|---|---|---|
+| engine order 0 | 8 | 1.5233 | 0.12628 |
+| engine order 1 | 25 | 0.4366 | 0.05022 |
+| engine order 2 | 81 | 0.0642 | 0.01513 |
+| OVUS | 54 | 0.0761 | 0.00314 |
+| GHK M 16 | 12 | 0.3738 | 0.01418 |
+| GHK M 32 | 18 | 0.1907 | 0.00302 |
+| GHK M 64 | 35 | 0.0748 | 0.00283 |
+| GHK M 128 | 61 | 0.0798 | 0.00253 |
+| GHK M 256 | 118 | 0.0308 | 0.00074 |
+| GHK M 512 | 212 | 0.0114 | 0.00018 |
+| GHK M 1024 | 451 | 0.0040 | 0.00007 |
+| GHK M 2048 | 1043 | 0.0017 | 0.00015 |
+| GHK M 4096 | 2018 | 0.0008 | 0.00007 |
+- target max ≤ 0.05 pts: fastest GHK M 256 at 118 µs/row; meets: GHK M 256 (118), GHK M 512 (212), GHK M 1024 (451), GHK M 2048 (1043), GHK M 4096 (2018)
+- target max ≤ 0.01 pts: fastest GHK M 1024 at 451 µs/row; meets: GHK M 1024 (451), GHK M 2048 (1043), GHK M 4096 (2018)
+
+## H1_12 (k = 12)
+| method | µs / row | max |ΔP| pts | median |ΔP| pts |
+|---|---|---|---|
+| engine order 0 | 14 | 0.7122 | 0.02514 |
+| engine order 1 | 37 | 0.2299 | 0.00487 |
+| engine order 2 | 125 | 0.0119 | 0.00091 |
+| OVUS | 86 | 0.0332 | 0.00037 |
+| GHK M 16 | 19 | 0.2345 | 0.00234 |
+| GHK M 32 | 34 | 0.1458 | 0.00158 |
+| GHK M 64 | 54 | 0.0474 | 0.00049 |
+| GHK M 128 | 96 | 0.0282 | 0.00031 |
+| GHK M 256 | 185 | 0.0180 | 0.00012 |
+| GHK M 512 | 354 | 0.0081 | 0.00006 |
+| GHK M 1024 | 777 | 0.0037 | 0.00002 |
+| GHK M 2048 | 1699 | 0.0009 | 0.00001 |
+| GHK M 4096 | 3543 | 0.0009 | 0.00001 |
+- target max ≤ 0.05 pts: fastest GHK M 64 at 54 µs/row; meets: GHK M 64 (54), OVUS (86), GHK M 128 (96), engine order 2 (125), GHK M 256 (185), GHK M 512 (354), GHK M 1024 (777), GHK M 2048 (1699), GHK M 4096 (3543)
+- target max ≤ 0.01 pts: fastest GHK M 512 at 354 µs/row; meets: GHK M 512 (354), GHK M 1024 (777), GHK M 2048 (1699), GHK M 4096 (3543)
+
+## H3_6 (k = 6)
+| method | µs / row | max |ΔP| pts | median |ΔP| pts |
+|---|---|---|---|
+| engine order 0 | 8 | 1.7556 | 0.18478 |
+| engine order 1 | 19 | 0.4521 | 0.10939 |
+| engine order 2 | 60 | 0.0393 | 0.01110 |
+| OVUS | 37 | 0.0600 | 0.00660 |
+| GHK M 16 | 8 | 0.2647 | 0.01861 |
+| GHK M 32 | 14 | 0.1423 | 0.01094 |
+| GHK M 64 | 25 | 0.0950 | 0.00333 |
+| GHK M 128 | 44 | 0.0271 | 0.00392 |
+| GHK M 256 | 81 | 0.0123 | 0.00114 |
+| GHK M 512 | 155 | 0.0070 | 0.00029 |
+| GHK M 1024 | 321 | 0.0022 | 0.00038 |
+| GHK M 2048 | 658 | 0.0005 | 0.00009 |
+| GHK M 4096 | 1495 | 0.0004 | 0.00005 |
+- target max ≤ 0.05 pts: fastest GHK M 128 at 44 µs/row; meets: GHK M 128 (44), engine order 2 (60), GHK M 256 (81), GHK M 512 (155), GHK M 1024 (321), GHK M 2048 (658), GHK M 4096 (1495)
+- target max ≤ 0.01 pts: fastest GHK M 512 at 155 µs/row; meets: GHK M 512 (155), GHK M 1024 (321), GHK M 2048 (658), GHK M 4096 (1495)
+
+## H3_8 (k = 8)
+| method | µs / row | max |ΔP| pts | median |ΔP| pts |
+|---|---|---|---|
+| engine order 0 | 9 | 1.6378 | 0.21821 |
+| engine order 1 | 24 | 0.3693 | 0.04344 |
+| engine order 2 | 79 | 0.0375 | 0.00640 |
+| OVUS | 53 | 0.0629 | 0.00353 |
+| GHK M 16 | 12 | 0.2908 | 0.02351 |
+| GHK M 32 | 18 | 0.1631 | 0.00446 |
+| GHK M 64 | 35 | 0.0693 | 0.00468 |
+| GHK M 128 | 58 | 0.0783 | 0.00344 |
+| GHK M 256 | 111 | 0.0342 | 0.00105 |
+| GHK M 512 | 214 | 0.0118 | 0.00020 |
+| GHK M 1024 | 448 | 0.0040 | 0.00011 |
+| GHK M 2048 | 1068 | 0.0018 | 0.00021 |
+| GHK M 4096 | 2008 | 0.0009 | 0.00010 |
+- target max ≤ 0.05 pts: fastest engine order 2 at 79 µs/row; meets: engine order 2 (79), GHK M 256 (111), GHK M 512 (214), GHK M 1024 (448), GHK M 2048 (1068), GHK M 4096 (2008)
+- target max ≤ 0.01 pts: fastest GHK M 1024 at 448 µs/row; meets: GHK M 1024 (448), GHK M 2048 (1068), GHK M 4096 (2008)
+
+## H3_12 (k = 12)
+| method | µs / row | max |ΔP| pts | median |ΔP| pts |
+|---|---|---|---|
+| engine order 0 | 13 | 0.8318 | 0.03851 |
+| engine order 1 | 36 | 0.4096 | 0.00684 |
+| engine order 2 | 120 | 0.0203 | 0.00154 |
+| OVUS | 83 | 0.0414 | 0.00044 |
+| GHK M 16 | 21 | 0.2051 | 0.00281 |
+| GHK M 32 | 34 | 0.1151 | 0.00166 |
+| GHK M 64 | 56 | 0.0639 | 0.00056 |
+| GHK M 128 | 98 | 0.0255 | 0.00041 |
+| GHK M 256 | 189 | 0.0166 | 0.00016 |
+| GHK M 512 | 359 | 0.0072 | 0.00007 |
+| GHK M 1024 | 798 | 0.0029 | 0.00003 |
+| GHK M 2048 | 1724 | 0.0012 | 0.00002 |
+| GHK M 4096 | 3611 | 0.0008 | 0.00001 |
+- target max ≤ 0.05 pts: fastest OVUS at 83 µs/row; meets: OVUS (83), GHK M 128 (98), engine order 2 (120), GHK M 256 (189), GHK M 512 (359), GHK M 1024 (798), GHK M 2048 (1724), GHK M 4096 (3611)
+- target max ≤ 0.01 pts: fastest GHK M 512 at 359 µs/row; meets: GHK M 512 (359), GHK M 1024 (798), GHK M 2048 (1724), GHK M 4096 (3611)

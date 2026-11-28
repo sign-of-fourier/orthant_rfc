@@ -1,5 +1,5 @@
 ✓ Initialized. View run at 
-https://modal.com/apps/info-29741/main/ap-jLIGtENxIKgzmw9cCnboo1
+https://modal.com/apps/<workspace>/main/ap-jLIGtENxIKgzmw9cCnboo1
 ✓ Created objects.
 ├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T31/t31.py
 ├── 🔨 Created function bhat_fit.

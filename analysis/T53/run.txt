@@ -147,4 +147,4 @@
 }
 Stopping app - local entrypoint completed.
 ✓ App completed. View run at 
-https://modal.com/apps/markshipman4273/main/ap-kExCFO9n3ozy10goDu2OiK
+https://modal.com/apps/<workspace>/main/ap-kExCFO9n3ozy10goDu2OiK

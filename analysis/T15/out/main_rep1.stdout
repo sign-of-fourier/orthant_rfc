@@ -1,0 +1,32 @@
+✓ Initialized. View run at 
+https://modal.com/apps/<workspace>/main/ap-yQKLJ35j7i4HmWTHxh6IF4
+✓ Created objects.
+├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T15/main.py
+├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T1/hb.R
+├── 🔨 Created mount PythonPackage:modal_gp_api, PythonPackage:macml, 
+│   PythonPackage:t4, PythonPackage:mvp_gpu, PythonPackage:t15, 
+│   PythonPackage:t15_engine
+├── 🔨 Created function hb_fit.
+├── 🔨 Created function incumbent_search.
+├── 🔨 Created function mvp_search.
+├── 🔨 Created function mvp_fit.
+├── 🔨 Created function truth_best.
+└── 🔨 Created function truth_score.
+Stopping app - local entrypoint completed.
+[modal-client] 2026-10-16T21:00:15+0000 Timed out waiting for final app logs.
+✓ App completed. View run at 
+https://modal.com/apps/<workspace>/main/ap-yQKLJ35j7i4HmWTHxh6IF4
+S1 rep 1: wall 38 min; HB 235 s (drift 0.0001), RFC-S sl 0.355 g 1.079 MAE 0.0056
+instance       incumbent regret / s    pipeline regret / s    accurate regret / s
+D1_k6                2.92% /    795         0.00% /      2         0.00% /      1
+D1_k8                2.18% /    192         0.00% /      0         0.00% /      0
+D1_k10               0.26% /    272         0.00% /      0         0.00% /      0
+D2_base              0.08% /    157         0.00% /      1         0.00% /      1
+D2_cost+20           0.09% /    186         0.10% /      1         0.10% /      1
+D2_cost-20           0.11% /    127         0.05% /      1         0.05% /      1
+D3_base              0.23% /    249         0.00% /      0         0.00% /      1
+D3_cost+20           0.27% /    273         0.27% /      0         0.27% /      1
+D3_F2                0.23% /    264         0.00% /      0         0.00% /      1
+D4_base              0.24% /    624         0.00% /      3         0.00% /      3
+D4_cost+20           0.00% /    441         0.08% /      3         0.08% /      2
+D4_F2                0.30% /    460         0.00% /      3         0.00% /      3

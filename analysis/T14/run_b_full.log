@@ -1,6 +1,6 @@
 [15:09:01] T14 B full: 1869 households, 149789 trips (112319 training), X 45 columns, max |z| train 15.4 holdout 15.4
 ✓ Initialized. View run at 
-https://modal.com/apps/info-29741/main/ap-TGXh6cLf7U7K4w032wmLWc
+https://modal.com/apps/<workspace>/main/ap-TGXh6cLf7U7K4w032wmLWc
 ✓ Created objects.
 ├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T14/run_b.py
 ├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T3/t3.py
@@ -151,5 +151,5 @@ Container terminated due to preemption. Your Function will be restarted with the
 [16:42:02] score_ctrl_S-MVP_6_ifm ok (5590 s)
 Stopping app - local entrypoint completed.
 ✓ App completed. View run at 
-https://modal.com/apps/info-29741/main/ap-TGXh6cLf7U7K4w032wmLWc
+https://modal.com/apps/<workspace>/main/ap-TGXh6cLf7U7K4w032wmLWc
 [16:42:04] done (5592 s); summary: python analysis/T14/run_b.py summary full

@@ -1,5 +1,5 @@
 ✓ Initialized. View run at 
-https://modal.com/apps/info-29741/main/ap-nvp19K7Ca7sGoyCUCfLZX7
+https://modal.com/apps/<workspace>/main/ap-nvp19K7Ca7sGoyCUCfLZX7
 ✓ Created objects.
 ├── 🔨 Created mount 
 │   /home/ubuntu/projects/orthant_rfc/analysis/cpu_pertask/modal_cpu.py
@@ -185,4 +185,4 @@ N=1000: one eval 4.55 s
 }
 Stopping app - local entrypoint completed.
 ✓ App completed. View run at 
-https://modal.com/apps/info-29741/main/ap-nvp19K7Ca7sGoyCUCfLZX7
+https://modal.com/apps/<workspace>/main/ap-nvp19K7Ca7sGoyCUCfLZX7

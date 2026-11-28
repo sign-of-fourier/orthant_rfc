@@ -1,0 +1,509 @@
+✓ Initialized. View run at 
+https://modal.com/apps/<workspace>/main/ap-SkrN20Ph72C7x85ULHObN6
+✓ Created objects.
+├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T39/modal_run.py
+├── 🔨 Created mount PythonPackage:conjoint, PythonPackage:t39
+├── 🔨 Created function pmvp_fn.
+└── 🔨 Created function hb_fn.
+spawned 450 jobs
+[1/450] PMVP_H0_30_1000_0.pkl: 127 s, 2 rounds, converged True
+[2/450] PMVP_H0_30_1000_1.pkl: 145 s, 2 rounds, converged True
+[3/450] PMVP_H0_30_1000_2.pkl: 126 s, 2 rounds, converged True
+[4/450] PMVP_H0_30_1000_3.pkl: 327 s, 2 rounds, converged True
+[5/450] PMVP_H0_30_1000_4.pkl: 100 s, 2 rounds, converged True
+[6/450] PMVP_H1_30_1000_0.pkl: 140 s, 4 rounds, converged True
+[7/450] PMVP_H1_30_1000_1.pkl: 146 s, 4 rounds, converged True
+[8/450] PMVP_H1_30_1000_2.pkl: 133 s, 4 rounds, converged True
+[9/450] PMVP_H1_30_1000_3.pkl: 131 s, 4 rounds, converged True
+[10/450] PMVP_H1_30_1000_4.pkl: 138 s, 4 rounds, converged True
+[11/450] PMVP_H2_30_1000_0.pkl: 141 s, 4 rounds, converged True
+[12/450] PMVP_H2_30_1000_1.pkl: 148 s, 4 rounds, converged True
+[13/450] PMVP_H2_30_1000_2.pkl: 138 s, 4 rounds, converged True
+[14/450] PMVP_H2_30_1000_3.pkl: 148 s, 4 rounds, converged True
+[15/450] PMVP_H2_30_1000_4.pkl: 144 s, 4 rounds, converged True
+[16/450] PMVP_H3_30_1000_0.pkl: 183 s, 4 rounds, converged True
+[17/450] PMVP_H3_30_1000_1.pkl: 172 s, 4 rounds, converged True
+[18/450] PMVP_H3_30_1000_2.pkl: 167 s, 4 rounds, converged True
+[19/450] PMVP_H3_30_1000_3.pkl: 230 s, 4 rounds, converged True
+[20/450] PMVP_H3_30_1000_4.pkl: 171 s, 4 rounds, converged True
+[21/450] PMVP_HLC_30_1000_0.pkl: 184 s, 4 rounds, converged True
+[22/450] PMVP_HLC_30_1000_1.pkl: 197 s, 4 rounds, converged True
+[23/450] PMVP_HLC_30_1000_2.pkl: 190 s, 4 rounds, converged True
+[24/450] PMVP_HLC_30_1000_3.pkl: 187 s, 4 rounds, converged True
+Traceback (most recent call last):
+  File "/pkg/modal/_runtime/container_io_manager.py", line 947, in handle_input_exception
+    yield
+  File "/pkg/modal/_container_entrypoint.py", line 172, in run_input_sync
+    values = io_context.call_function_sync()
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pkg/modal/_runtime/container_io_manager.py", line 225, in call_function_sync
+    expected_value_or_values = self.finalized_function.callable(*args, **kwargs)
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/modal_run.py", line 44, in pmvp_fn
+    res = t39.pmvp_job_local(logp, Y, k, se=(kind == "H3" and k <= 12), device="cuda")
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/t39.py", line 660, in pmvp_job_local
+    fit = fit_pmvp(lik, th_start(Y, spec), log=log)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/t39.py", line 229, in fit_pmvp
+    r = minimize(f, th0, jac=True, method="L-BFGS-B", options=dict(maxiter=max_iter, gtol=1e-5, ftol=1e-12, maxcor=20))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/scipy/optimize/_minimize.py", line 784, in minimize
+    res = _minimize_lbfgsb(fun, x0, args, jac, bounds,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/scipy/optimize/_lbfgsb_py.py", line 420, in _minimize_lbfgsb
+    f, g = func_and_grad(x)
+           ^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/scipy/optimize/_differentiable_functions.py", line 412, in fun_and_grad
+    self._update_fun()
+  File "/usr/local/lib/python3.12/site-packages/scipy/optimize/_differentiable_functions.py", line 362, in _update_fun
+    fx = self._wrapped_fun(self.x)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/scipy/_lib/_util.py", line 544, in __call__
+    fx = self.f(np.copy(x), *self.args)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/scipy/optimize/_optimize.py", line 80, in __call__
+    self._compute_if_needed(x, *args)
+  File "/usr/local/lib/python3.12/site-packages/scipy/optimize/_optimize.py", line 74, in _compute_if_needed
+    fg = self.fun(x, *args)
+         ^^^^^^^^^^^^^^^^^^
+  File "/root/t39.py", line 223, in f
+    ll, g = lik(th)
+            ^^^^^^^
+  File "/root/t39.py", line 208, in __call__
+    ll = self._chunk_ll(th, r)
+         ^^^^^^^^^^^^^^^^^^^^^
+  File "/root/t39.py", line 196, in _chunk_ll
+    L = torch.linalg.cholesky(cov)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch._C._LinAlgError: linalg.cholesky: (Batch element 0): The factorization could not be completed because the input is not positive-definite (the leading minor of order 17 is not positive-definite).
+[25/450] PMVP_HLC_30_1000_4.pkl: 206 s, 4 rounds, converged True
+[26/450] ERROR _LinAlgError: linalg.cholesky: (Batch element 0): The factorization could not be completed because the input is not positive-definite (the leading minor of order 17 is not positive-definite).
+[27/450] PMVP_H0_30_300_1.pkl: 37 s, 2 rounds, converged True
+[28/450] PMVP_H0_30_300_2.pkl: 114 s, 2 rounds, converged True
+[29/450] PMVP_H0_30_300_3.pkl: 33 s, 2 rounds, converged True
+[30/450] PMVP_H0_30_300_4.pkl: 45 s, 3 rounds, converged True
+[31/450] PMVP_H1_30_300_0.pkl: 49 s, 4 rounds, converged True
+[32/450] PMVP_H1_30_300_1.pkl: 47 s, 4 rounds, converged True
+[33/450] PMVP_H1_30_300_2.pkl: 46 s, 4 rounds, converged True
+[34/450] PMVP_H1_30_300_3.pkl: 55 s, 4 rounds, converged True
+[35/450] PMVP_H1_30_300_4.pkl: 47 s, 4 rounds, converged True
+[36/450] PMVP_H2_30_300_0.pkl: 58 s, 4 rounds, converged True
+[37/450] PMVP_H2_30_300_1.pkl: 342 s, 4 rounds, converged False
+[38/450] PMVP_H2_30_300_2.pkl: 58 s, 4 rounds, converged True
+[39/450] PMVP_H2_30_300_3.pkl: 54 s, 4 rounds, converged True
+[40/450] PMVP_H2_30_300_4.pkl: 55 s, 4 rounds, converged True
+[41/450] PMVP_H3_30_300_0.pkl: 91 s, 4 rounds, converged True
+[42/450] PMVP_H3_30_300_1.pkl: 63 s, 4 rounds, converged True
+[43/450] PMVP_H3_30_300_2.pkl: 70 s, 4 rounds, converged True
+[44/450] PMVP_H3_30_300_3.pkl: 81 s, 4 rounds, converged True
+[45/450] PMVP_H3_30_300_4.pkl: 61 s, 4 rounds, converged True
+[46/450] PMVP_HLC_30_300_0.pkl: 82 s, 4 rounds, converged True
+[47/450] PMVP_HLC_30_300_1.pkl: 78 s, 4 rounds, converged True
+[48/450] PMVP_HLC_30_300_2.pkl: 52 s, 3 rounds, converged True
+[49/450] PMVP_HLC_30_300_3.pkl: 65 s, 4 rounds, converged True
+[50/450] PMVP_HLC_30_300_4.pkl: 81 s, 4 rounds, converged True
+[51/450] PMVP_H0_12_1000_0.pkl: 104 s, 2 rounds, converged False
+[52/450] PMVP_H0_12_1000_1.pkl: 49 s, 2 rounds, converged True
+[53/450] PMVP_H0_12_1000_2.pkl: 39 s, 2 rounds, converged True
+[54/450] PMVP_H0_12_1000_3.pkl: 101 s, 2 rounds, converged True
+[55/450] PMVP_H0_12_1000_4.pkl: 106 s, 2 rounds, converged False
+[56/450] PMVP_H1_12_1000_0.pkl: 14 s, 4 rounds, converged True
+[57/450] PMVP_H1_12_1000_1.pkl: 14 s, 4 rounds, converged True
+[58/450] PMVP_H1_12_1000_2.pkl: 15 s, 4 rounds, converged True
+[59/450] PMVP_H1_12_1000_3.pkl: 14 s, 4 rounds, converged True
+[60/450] PMVP_H1_12_1000_4.pkl: 16 s, 4 rounds, converged True
+[61/450] PMVP_H2_12_1000_0.pkl: 14 s, 4 rounds, converged True
+[62/450] PMVP_H2_12_1000_1.pkl: 14 s, 4 rounds, converged True
+[63/450] PMVP_H2_12_1000_2.pkl: 13 s, 4 rounds, converged True
+[64/450] PMVP_H2_12_1000_3.pkl: 13 s, 4 rounds, converged True
+[65/450] PMVP_H2_12_1000_4.pkl: 10 s, 3 rounds, converged True
+[66/450] PMVP_H3_12_1000_0.pkl: 19 s, 4 rounds, converged True
+[67/450] PMVP_H3_12_1000_1.pkl: 20 s, 4 rounds, converged True
+[68/450] PMVP_H3_12_1000_2.pkl: 18 s, 4 rounds, converged True
+[69/450] PMVP_H3_12_1000_3.pkl: 18 s, 4 rounds, converged True
+[70/450] PMVP_H3_12_1000_4.pkl: 17 s, 4 rounds, converged True
+[71/450] PMVP_HLC_12_1000_0.pkl: 13 s, 3 rounds, converged True
+[72/450] PMVP_HLC_12_1000_1.pkl: 17 s, 4 rounds, converged True
+[73/450] PMVP_HLC_12_1000_2.pkl: 14 s, 4 rounds, converged True
+[74/450] PMVP_HLC_12_1000_3.pkl: 17 s, 4 rounds, converged True
+[75/450] PMVP_HLC_12_1000_4.pkl: 17 s, 4 rounds, converged True
+[76/450] PMVP_H0_12_300_0.pkl: 33 s, 2 rounds, converged True
+[77/450] PMVP_H0_12_300_1.pkl: 38 s, 2 rounds, converged False
+[78/450] PMVP_H0_12_300_2.pkl: 14 s, 2 rounds, converged True
+[79/450] PMVP_H0_12_300_3.pkl: 20 s, 2 rounds, converged True
+[80/450] PMVP_H0_12_300_4.pkl: 32 s, 2 rounds, converged True
+[81/450] PMVP_H1_12_300_0.pkl: 5 s, 4 rounds, converged True
+[82/450] PMVP_H1_12_300_1.pkl: 6 s, 4 rounds, converged True
+[83/450] PMVP_H1_12_300_2.pkl: 5 s, 4 rounds, converged True
+[84/450] PMVP_H1_12_300_3.pkl: 6 s, 4 rounds, converged True
+[85/450] PMVP_H1_12_300_4.pkl: 5 s, 4 rounds, converged True
+[86/450] PMVP_H2_12_300_0.pkl: 6 s, 4 rounds, converged True
+[87/450] PMVP_H2_12_300_1.pkl: 5 s, 4 rounds, converged True
+[88/450] PMVP_H2_12_300_2.pkl: 5 s, 4 rounds, converged True
+[89/450] PMVP_H2_12_300_3.pkl: 4 s, 3 rounds, converged True
+[90/450] PMVP_H2_12_300_4.pkl: 5 s, 4 rounds, converged True
+[91/450] PMVP_H3_12_300_0.pkl: 12 s, 4 rounds, converged True
+[92/450] PMVP_H3_12_300_1.pkl: 19 s, 4 rounds, converged True
+[93/450] PMVP_H3_12_300_2.pkl: 8 s, 3 rounds, converged True
+[94/450] PMVP_H3_12_300_3.pkl: 9 s, 4 rounds, converged True
+[95/450] PMVP_H3_12_300_4.pkl: 9 s, 4 rounds, converged True
+[96/450] PMVP_HLC_12_300_0.pkl: 6 s, 4 rounds, converged True
+[97/450] PMVP_HLC_12_300_1.pkl: 8 s, 4 rounds, converged True
+[98/450] PMVP_HLC_12_300_2.pkl: 9 s, 4 rounds, converged True
+[99/450] PMVP_HLC_12_300_3.pkl: 11 s, 3 rounds, converged True
+[100/450] PMVP_HLC_12_300_4.pkl: 8 s, 3 rounds, converged True
+[101/450] PMVP_H0_8_1000_0.pkl: 42 s, 2 rounds, converged False
+[102/450] PMVP_H0_8_1000_1.pkl: 22 s, 2 rounds, converged True
+[103/450] PMVP_H0_8_1000_2.pkl: 39 s, 2 rounds, converged False
+[104/450] PMVP_H0_8_1000_3.pkl: 23 s, 2 rounds, converged True
+[105/450] PMVP_H0_8_1000_4.pkl: 15 s, 2 rounds, converged True
+[106/450] PMVP_H1_8_1000_0.pkl: 5 s, 4 rounds, converged True
+[107/450] PMVP_H1_8_1000_1.pkl: 5 s, 4 rounds, converged True
+[108/450] PMVP_H1_8_1000_2.pkl: 5 s, 4 rounds, converged True
+[109/450] PMVP_H1_8_1000_3.pkl: 5 s, 4 rounds, converged True
+[110/450] PMVP_H1_8_1000_4.pkl: 5 s, 4 rounds, converged True
+[111/450] PMVP_H2_8_1000_0.pkl: 3 s, 4 rounds, converged True
+[112/450] PMVP_H2_8_1000_1.pkl: 3 s, 4 rounds, converged True
+[113/450] PMVP_H2_8_1000_2.pkl: 2 s, 3 rounds, converged True
+[114/450] PMVP_H2_8_1000_3.pkl: 3 s, 4 rounds, converged True
+[115/450] PMVP_H2_8_1000_4.pkl: 3 s, 3 rounds, converged True
+[116/450] PMVP_H3_8_1000_0.pkl: 5 s, 3 rounds, converged True
+[117/450] PMVP_H3_8_1000_1.pkl: 7 s, 4 rounds, converged True
+[118/450] PMVP_H3_8_1000_2.pkl: 6 s, 4 rounds, converged True
+[119/450] PMVP_H3_8_1000_3.pkl: 6 s, 4 rounds, converged True
+[120/450] PMVP_H3_8_1000_4.pkl: 6 s, 4 rounds, converged True
+[121/450] PMVP_HLC_8_1000_0.pkl: 3 s, 2 rounds, converged True
+[122/450] PMVP_HLC_8_1000_1.pkl: 5 s, 4 rounds, converged True
+[123/450] PMVP_HLC_8_1000_2.pkl: 5 s, 4 rounds, converged True
+[124/450] PMVP_HLC_8_1000_3.pkl: 3 s, 2 rounds, converged True
+[125/450] PMVP_HLC_8_1000_4.pkl: 3 s, 2 rounds, converged True
+[126/450] PMVP_H0_8_300_0.pkl: 10 s, 2 rounds, converged True
+[127/450] PMVP_H0_8_300_1.pkl: 17 s, 2 rounds, converged True
+[128/450] PMVP_H0_8_300_2.pkl: 14 s, 2 rounds, converged True
+[129/450] PMVP_H0_8_300_3.pkl: 11 s, 2 rounds, converged True
+[130/450] PMVP_H0_8_300_4.pkl: 14 s, 2 rounds, converged True
+[131/450] PMVP_H1_8_300_0.pkl: 3 s, 4 rounds, converged True
+[132/450] PMVP_H1_8_300_1.pkl: 3 s, 4 rounds, converged True
+[133/450] PMVP_H1_8_300_2.pkl: 2 s, 3 rounds, converged True
+[134/450] PMVP_H1_8_300_3.pkl: 3 s, 4 rounds, converged True
+[135/450] PMVP_H1_8_300_4.pkl: 4 s, 4 rounds, converged True
+[136/450] PMVP_H2_8_300_0.pkl: 2 s, 4 rounds, converged True
+[137/450] PMVP_H2_8_300_1.pkl: 2 s, 3 rounds, converged True
+[138/450] PMVP_H2_8_300_2.pkl: 2 s, 4 rounds, converged True
+[139/450] PMVP_H2_8_300_3.pkl: 2 s, 4 rounds, converged True
+[140/450] PMVP_H2_8_300_4.pkl: 2 s, 4 rounds, converged True
+[141/450] PMVP_H3_8_300_0.pkl: 5 s, 4 rounds, converged True
+[142/450] PMVP_H3_8_300_1.pkl: 8 s, 4 rounds, converged True
+[143/450] PMVP_H3_8_300_2.pkl: 7 s, 4 rounds, converged True
+[144/450] PMVP_H3_8_300_3.pkl: 4 s, 4 rounds, converged True
+[145/450] PMVP_H3_8_300_4.pkl: 5 s, 4 rounds, converged True
+[146/450] PMVP_HLC_8_300_0.pkl: 2 s, 2 rounds, converged True
+[147/450] PMVP_HLC_8_300_1.pkl: 3 s, 3 rounds, converged True
+[148/450] PMVP_HLC_8_300_2.pkl: 3 s, 4 rounds, converged True
+[149/450] PMVP_HLC_8_300_3.pkl: 3 s, 3 rounds, converged True
+[150/450] PMVP_HLC_8_300_4.pkl: 4 s, 4 rounds, converged True
+[151/450] HB-IL_H0_8_300_0.pkl: 26 s, accept 0.30
+[152/450] HB-SCX_H0_8_300_0.pkl: 26 s, accept 0.30
+[153/450] HB-IL_H0_8_300_1.pkl: 16 s, accept 0.30
+[154/450] HB-SCX_H0_8_300_1.pkl: 24 s, accept 0.30
+[155/450] HB-IL_H0_8_300_2.pkl: 25 s, accept 0.30
+[156/450] HB-SCX_H0_8_300_2.pkl: 26 s, accept 0.30
+[157/450] HB-IL_H0_8_300_3.pkl: 24 s, accept 0.30
+[158/450] HB-SCX_H0_8_300_3.pkl: 24 s, accept 0.30
+[159/450] HB-IL_H0_8_300_4.pkl: 24 s, accept 0.21
+[160/450] HB-SCX_H0_8_300_4.pkl: 21 s, accept 0.30
+[161/450] HB-IL_H0_8_1000_0.pkl: 53 s, accept 0.33
+[162/450] HB-SCX_H0_8_1000_0.pkl: 84 s, accept 0.33
+[163/450] HB-IL_H0_8_1000_1.pkl: 79 s, accept 0.32
+[164/450] HB-SCX_H0_8_1000_1.pkl: 60 s, accept 0.32
+[165/450] HB-IL_H0_8_1000_2.pkl: 51 s, accept 0.32
+[166/450] HB-SCX_H0_8_1000_2.pkl: 76 s, accept 0.32
+[167/450] HB-IL_H0_8_1000_3.pkl: 46 s, accept 0.32
+[168/450] HB-SCX_H0_8_1000_3.pkl: 70 s, accept 0.32
+[169/450] HB-IL_H0_8_1000_4.pkl: 48 s, accept 0.33
+[170/450] HB-SCX_H0_8_1000_4.pkl: 63 s, accept 0.33
+[171/450] HB-IL_H0_12_300_0.pkl: 29 s, accept 0.28
+[172/450] HB-SCX_H0_12_300_0.pkl: 31 s, accept 0.28
+[173/450] HB-IL_H0_12_300_1.pkl: 18 s, accept 0.28
+[174/450] HB-SCX_H0_12_300_1.pkl: 27 s, accept 0.28
+[175/450] HB-IL_H0_12_300_2.pkl: 30 s, accept 0.28
+[176/450] HB-SCX_H0_12_300_2.pkl: 18 s, accept 0.28
+[177/450] HB-IL_H0_12_300_3.pkl: 27 s, accept 0.28
+[178/450] HB-SCX_H0_12_300_3.pkl: 28 s, accept 0.28
+[179/450] HB-IL_H0_12_300_4.pkl: 18 s, accept 0.28
+[180/450] HB-SCX_H0_12_300_4.pkl: 27 s, accept 0.28
+[181/450] HB-IL_H0_12_1000_0.pkl: 68 s, accept 0.31
+[182/450] HB-SCX_H0_12_1000_0.pkl: 107 s, accept 0.31
+[183/450] HB-IL_H0_12_1000_1.pkl: 61 s, accept 0.31
+[184/450] HB-SCX_H0_12_1000_1.pkl: 92 s, accept 0.31
+[185/450] HB-IL_H0_12_1000_2.pkl: 65 s, accept 0.31
+[186/450] HB-SCX_H0_12_1000_2.pkl: 82 s, accept 0.31
+[187/450] HB-IL_H0_12_1000_3.pkl: 47 s, accept 0.31
+[188/450] HB-SCX_H0_12_1000_3.pkl: 92 s, accept 0.31
+[189/450] HB-IL_H0_12_1000_4.pkl: 61 s, accept 0.31
+[190/450] HB-SCX_H0_12_1000_4.pkl: 93 s, accept 0.31
+[191/450] HB-IL_H0_30_300_0.pkl: 38 s, accept 0.31
+[192/450] HB-SCX_H0_30_300_0.pkl: 38 s, accept 0.31
+[193/450] HB-IL_H0_30_300_1.pkl: 37 s, accept 0.31
+[194/450] HB-SCX_H0_30_300_1.pkl: 47 s, accept 0.31
+[195/450] HB-IL_H0_30_300_2.pkl: 56 s, accept 0.31
+[196/450] HB-SCX_H0_30_300_2.pkl: 40 s, accept 0.31
+[197/450] HB-IL_H0_30_300_3.pkl: 54 s, accept 0.31
+[198/450] HB-SCX_H0_30_300_3.pkl: 49 s, accept 0.31
+[199/450] HB-IL_H0_30_300_4.pkl: 57 s, accept 0.31
+[200/450] HB-SCX_H0_30_300_4.pkl: 52 s, accept 0.31
+[201/450] HB-IL_H0_30_1000_0.pkl: 113 s, accept 0.35
+[202/450] HB-SCX_H0_30_1000_0.pkl: 132 s, accept 0.35
+[203/450] HB-IL_H0_30_1000_1.pkl: 131 s, accept 0.35
+[204/450] HB-SCX_H0_30_1000_1.pkl: 122 s, accept 0.26
+[205/450] HB-IL_H0_30_1000_2.pkl: 127 s, accept 0.26
+[206/450] HB-SCX_H0_30_1000_2.pkl: 127 s, accept 0.26
+[207/450] HB-IL_H0_30_1000_3.pkl: 119 s, accept 0.26
+[208/450] HB-SCX_H0_30_1000_3.pkl: 111 s, accept 0.35
+[209/450] HB-IL_H0_30_1000_4.pkl: 123 s, accept 0.35
+[210/450] HB-SCX_H0_30_1000_4.pkl: 141 s, accept 0.26
+[211/450] HB-IL_H1_8_300_0.pkl: 24 s, accept 0.26
+[212/450] HB-SCX_H1_8_300_0.pkl: 17 s, accept 0.28
+[213/450] HB-IL_H1_8_300_1.pkl: 25 s, accept 0.35
+[214/450] HB-SCX_H1_8_300_1.pkl: 18 s, accept 0.28
+[215/450] HB-IL_H1_8_300_2.pkl: 16 s, accept 0.27
+[216/450] HB-SCX_H1_8_300_2.pkl: 17 s, accept 0.29
+[217/450] HB-IL_H1_8_300_3.pkl: 16 s, accept 0.27
+[218/450] HB-SCX_H1_8_300_3.pkl: 16 s, accept 0.29
+[219/450] HB-IL_H1_8_300_4.pkl: 22 s, accept 0.36
+[220/450] HB-SCX_H1_8_300_4.pkl: 16 s, accept 0.29
+[221/450] HB-IL_H1_8_1000_0.pkl: 31 s, accept 0.27
+[222/450] HB-SCX_H1_8_1000_0.pkl: 41 s, accept 0.29
+[223/450] HB-IL_H1_8_1000_1.pkl: 32 s, accept 0.36
+[224/450] HB-SCX_H1_8_1000_1.pkl: 40 s, accept 0.29
+[225/450] HB-IL_H1_8_1000_2.pkl: 33 s, accept 0.28
+[226/450] HB-SCX_H1_8_1000_2.pkl: 31 s, accept 0.29
+[227/450] HB-IL_H1_8_1000_3.pkl: 42 s, accept 0.28
+[228/450] HB-SCX_H1_8_1000_3.pkl: 37 s, accept 0.29
+[229/450] HB-IL_H1_8_1000_4.pkl: 43 s, accept 0.28
+[230/450] HB-SCX_H1_8_1000_4.pkl: 42 s, accept 0.30
+[231/450] HB-IL_H1_12_300_0.pkl: 26 s, accept 0.33
+[232/450] HB-SCX_H1_12_300_0.pkl: 18 s, accept 0.34
+[233/450] HB-IL_H1_12_300_1.pkl: 26 s, accept 0.32
+[234/450] HB-SCX_H1_12_300_1.pkl: 27 s, accept 0.34
+[235/450] HB-IL_H1_12_300_2.pkl: 21 s, accept 0.33
+[236/450] HB-SCX_H1_12_300_2.pkl: 28 s, accept 0.35
+[237/450] HB-IL_H1_12_300_3.pkl: 30 s, accept 0.33
+[238/450] HB-SCX_H1_12_300_3.pkl: 27 s, accept 0.26
+[239/450] HB-IL_H1_12_300_4.pkl: 19 s, accept 0.33
+[240/450] HB-SCX_H1_12_300_4.pkl: 26 s, accept 0.35
+[241/450] HB-IL_H1_12_1000_0.pkl: 60 s, accept 0.24
+[242/450] HB-SCX_H1_12_1000_0.pkl: 52 s, accept 0.26
+[243/450] HB-IL_H1_12_1000_1.pkl: 41 s, accept 0.25
+[244/450] HB-SCX_H1_12_1000_1.pkl: 53 s, accept 0.26
+[245/450] HB-IL_H1_12_1000_2.pkl: 56 s, accept 0.33
+[246/450] HB-SCX_H1_12_1000_2.pkl: 46 s, accept 0.26
+[247/450] HB-IL_H1_12_1000_3.pkl: 58 s, accept 0.24
+[248/450] HB-SCX_H1_12_1000_3.pkl: 40 s, accept 0.26
+[249/450] HB-IL_H1_12_1000_4.pkl: 39 s, accept 0.24
+[250/450] HB-SCX_H1_12_1000_4.pkl: 41 s, accept 0.26
+[251/450] HB-IL_H1_30_300_0.pkl: 38 s, accept 0.29
+[252/450] HB-SCX_H1_30_300_0.pkl: 50 s, accept 0.31
+[253/450] HB-IL_H1_30_300_1.pkl: 40 s, accept 0.29
+[254/450] HB-SCX_H1_30_300_1.pkl: 53 s, accept 0.31
+[255/450] HB-IL_H1_30_300_2.pkl: 40 s, accept 0.29
+[256/450] HB-SCX_H1_30_300_2.pkl: 56 s, accept 0.31
+[257/450] HB-IL_H1_30_300_3.pkl: 40 s, accept 0.28
+[258/450] HB-SCX_H1_30_300_3.pkl: 53 s, accept 0.31
+[259/450] HB-IL_H1_30_300_4.pkl: 57 s, accept 0.29
+[260/450] HB-SCX_H1_30_300_4.pkl: 50 s, accept 0.31
+[261/450] HB-IL_H1_30_1000_0.pkl: 133 s, accept 0.30
+[262/450] HB-SCX_H1_30_1000_0.pkl: 147 s, accept 0.32
+[263/450] HB-IL_H1_30_1000_1.pkl: 108 s, accept 0.30
+[264/450] HB-SCX_H1_30_1000_1.pkl: 129 s, accept 0.33
+[265/450] HB-IL_H1_30_1000_2.pkl: 119 s, accept 0.30
+[266/450] HB-SCX_H1_30_1000_2.pkl: 124 s, accept 0.32
+[267/450] HB-IL_H1_30_1000_3.pkl: 127 s, accept 0.30
+[268/450] HB-SCX_H1_30_1000_3.pkl: 136 s, accept 0.32
+[269/450] HB-IL_H1_30_1000_4.pkl: 123 s, accept 0.30
+[270/450] HB-SCX_H1_30_1000_4.pkl: 156 s, accept 0.32
+[271/450] HB-IL_H2_8_300_0.pkl: 16 s, accept 0.30
+[272/450] HB-SCX_H2_8_300_0.pkl: 16 s, accept 0.30
+[273/450] HB-IL_H2_8_300_1.pkl: 23 s, accept 0.30
+[274/450] HB-SCX_H2_8_300_1.pkl: 24 s, accept 0.30
+[275/450] HB-IL_H2_8_300_2.pkl: 15 s, accept 0.30
+[276/450] HB-SCX_H2_8_300_2.pkl: 15 s, accept 0.29
+[277/450] HB-IL_H2_8_300_3.pkl: 16 s, accept 0.30
+[278/450] HB-SCX_H2_8_300_3.pkl: 17 s, accept 0.30
+[279/450] HB-IL_H2_8_300_4.pkl: 23 s, accept 0.30
+[280/450] HB-SCX_H2_8_300_4.pkl: 18 s, accept 0.30
+[281/450] HB-IL_H2_8_1000_0.pkl: 40 s, accept 0.31
+[282/450] HB-SCX_H2_8_1000_0.pkl: 48 s, accept 0.30
+[283/450] HB-IL_H2_8_1000_1.pkl: 30 s, accept 0.31
+[284/450] HB-SCX_H2_8_1000_1.pkl: 33 s, accept 0.31
+[285/450] HB-IL_H2_8_1000_2.pkl: 38 s, accept 0.31
+[286/450] HB-SCX_H2_8_1000_2.pkl: 41 s, accept 0.30
+[287/450] HB-IL_H2_8_1000_3.pkl: 30 s, accept 0.30
+[288/450] HB-SCX_H2_8_1000_3.pkl: 38 s, accept 0.30
+[289/450] HB-IL_H2_8_1000_4.pkl: 43 s, accept 0.30
+[290/450] HB-SCX_H2_8_1000_4.pkl: 41 s, accept 0.30
+[291/450] HB-IL_H2_12_300_0.pkl: 26 s, accept 0.27
+[292/450] HB-SCX_H2_12_300_0.pkl: 18 s, accept 0.36
+[293/450] HB-IL_H2_12_300_1.pkl: 26 s, accept 0.28
+[294/450] HB-SCX_H2_12_300_1.pkl: 29 s, accept 0.37
+[295/450] HB-IL_H2_12_300_2.pkl: 29 s, accept 0.27
+[296/450] HB-SCX_H2_12_300_2.pkl: 18 s, accept 0.36
+[297/450] HB-IL_H2_12_300_3.pkl: 30 s, accept 0.28
+[298/450] HB-SCX_H2_12_300_3.pkl: 27 s, accept 0.27
+[299/450] HB-IL_H2_12_300_4.pkl: 19 s, accept 0.28
+[300/450] HB-SCX_H2_12_300_4.pkl: 19 s, accept 0.27
+[301/450] HB-IL_H2_12_1000_0.pkl: 48 s, accept 0.28
+[302/450] HB-SCX_H2_12_1000_0.pkl: 59 s, accept 0.27
+[303/450] HB-IL_H2_12_1000_1.pkl: 42 s, accept 0.28
+[304/450] HB-SCX_H2_12_1000_1.pkl: 58 s, accept 0.28
+[305/450] HB-IL_H2_12_1000_2.pkl: 54 s, accept 0.28
+[306/450] HB-SCX_H2_12_1000_2.pkl: 54 s, accept 0.28
+[307/450] HB-IL_H2_12_1000_3.pkl: 42 s, accept 0.28
+[308/450] HB-SCX_H2_12_1000_3.pkl: 55 s, accept 0.28
+[309/450] HB-IL_H2_12_1000_4.pkl: 52 s, accept 0.28
+[310/450] HB-SCX_H2_12_1000_4.pkl: 60 s, accept 0.28
+[311/450] HB-IL_H2_30_300_0.pkl: 34 s, accept 0.32
+[312/450] HB-SCX_H2_30_300_0.pkl: 36 s, accept 0.33
+[313/450] HB-IL_H2_30_300_1.pkl: 38 s, accept 0.33
+[314/450] HB-SCX_H2_30_300_1.pkl: 40 s, accept 0.33
+[315/450] HB-IL_H2_30_300_2.pkl: 37 s, accept 0.33
+[316/450] HB-SCX_H2_30_300_2.pkl: 52 s, accept 0.33
+[317/450] HB-IL_H2_30_300_3.pkl: 54 s, accept 0.33
+[318/450] HB-SCX_H2_30_300_3.pkl: 42 s, accept 0.33
+[319/450] HB-IL_H2_30_300_4.pkl: 52 s, accept 0.32
+[320/450] HB-SCX_H2_30_300_4.pkl: 60 s, accept 0.33
+[321/450] HB-IL_H2_30_1000_0.pkl: 131 s, accept 0.34
+[322/450] HB-SCX_H2_30_1000_0.pkl: 124 s, accept 0.34
+[323/450] HB-IL_H2_30_1000_1.pkl: 129 s, accept 0.34
+[324/450] HB-SCX_H2_30_1000_1.pkl: 113 s, accept 0.34
+[325/450] HB-IL_H2_30_1000_2.pkl: 135 s, accept 0.25
+[326/450] HB-SCX_H2_30_1000_2.pkl: 120 s, accept 0.34
+[327/450] HB-IL_H2_30_1000_3.pkl: 86 s, accept 0.34
+[328/450] HB-SCX_H2_30_1000_3.pkl: 135 s, accept 0.34
+[329/450] HB-IL_H2_30_1000_4.pkl: 118 s, accept 0.34
+[330/450] HB-SCX_H2_30_1000_4.pkl: 113 s, accept 0.24
+[331/450] HB-IL_H3_8_300_0.pkl: 18 s, accept 0.33
+[332/450] HB-SCX_H3_8_300_0.pkl: 18 s, accept 0.25
+[333/450] HB-IL_H3_8_300_1.pkl: 23 s, accept 0.32
+[334/450] HB-SCX_H3_8_300_1.pkl: 16 s, accept 0.33
+[335/450] HB-IL_H3_8_300_2.pkl: 15 s, accept 0.32
+[336/450] HB-SCX_H3_8_300_2.pkl: 16 s, accept 0.24
+[337/450] HB-IL_H3_8_300_3.pkl: 24 s, accept 0.31
+[338/450] HB-SCX_H3_8_300_3.pkl: 24 s, accept 0.33
+[339/450] HB-IL_H3_8_300_4.pkl: 23 s, accept 0.31
+[340/450] HB-SCX_H3_8_300_4.pkl: 16 s, accept 0.33
+[341/450] HB-IL_H3_8_1000_0.pkl: 40 s, accept 0.32
+[342/450] HB-SCX_H3_8_1000_0.pkl: 31 s, accept 0.34
+[343/450] HB-IL_H3_8_1000_1.pkl: 42 s, accept 0.32
+[344/450] HB-SCX_H3_8_1000_1.pkl: 34 s, accept 0.34
+[345/450] HB-IL_H3_8_1000_2.pkl: 29 s, accept 0.32
+[346/450] HB-SCX_H3_8_1000_2.pkl: 31 s, accept 0.34
+[347/450] HB-IL_H3_8_1000_3.pkl: 38 s, accept 0.32
+[348/450] HB-SCX_H3_8_1000_3.pkl: 31 s, accept 0.25
+[349/450] HB-IL_H3_8_1000_4.pkl: 33 s, accept 0.32
+[350/450] HB-SCX_H3_8_1000_4.pkl: 40 s, accept 0.34
+[351/450] HB-IL_H3_12_300_0.pkl: 25 s, accept 0.29
+[352/450] HB-SCX_H3_12_300_0.pkl: 27 s, accept 0.30
+[353/450] HB-IL_H3_12_300_1.pkl: 19 s, accept 0.30
+[354/450] HB-SCX_H3_12_300_1.pkl: 29 s, accept 0.31
+[355/450] HB-IL_H3_12_300_2.pkl: 26 s, accept 0.29
+[356/450] HB-SCX_H3_12_300_2.pkl: 28 s, accept 0.30
+[357/450] HB-IL_H3_12_300_3.pkl: 19 s, accept 0.29
+[358/450] HB-SCX_H3_12_300_3.pkl: 27 s, accept 0.31
+[359/450] HB-IL_H3_12_300_4.pkl: 28 s, accept 0.28
+[360/450] HB-SCX_H3_12_300_4.pkl: 27 s, accept 0.30
+[361/450] HB-IL_H3_12_1000_0.pkl: 58 s, accept 0.30
+[362/450] HB-SCX_H3_12_1000_0.pkl: 52 s, accept 0.32
+[363/450] HB-IL_H3_12_1000_1.pkl: 51 s, accept 0.30
+[364/450] HB-SCX_H3_12_1000_1.pkl: 54 s, accept 0.32
+[365/450] HB-IL_H3_12_1000_2.pkl: 56 s, accept 0.30
+[366/450] HB-SCX_H3_12_1000_2.pkl: 54 s, accept 0.32
+[367/450] HB-IL_H3_12_1000_3.pkl: 39 s, accept 0.30
+[368/450] HB-SCX_H3_12_1000_3.pkl: 36 s, accept 0.32
+[369/450] HB-IL_H3_12_1000_4.pkl: 61 s, accept 0.30
+[370/450] HB-SCX_H3_12_1000_4.pkl: 39 s, accept 0.32
+[371/450] HB-IL_H3_30_300_0.pkl: 43 s, accept 0.33
+[372/450] HB-SCX_H3_30_300_0.pkl: 43 s, accept 0.35
+[373/450] HB-IL_H3_30_300_1.pkl: 39 s, accept 0.34
+[374/450] HB-SCX_H3_30_300_1.pkl: 51 s, accept 0.35
+[375/450] HB-IL_H3_30_300_2.pkl: 51 s, accept 0.33
+[376/450] HB-SCX_H3_30_300_2.pkl: 50 s, accept 0.35
+[377/450] HB-IL_H3_30_300_3.pkl: 49 s, accept 0.33
+[378/450] HB-SCX_H3_30_300_3.pkl: 53 s, accept 0.35
+[379/450] HB-IL_H3_30_300_4.pkl: 42 s, accept 0.33
+[380/450] HB-SCX_H3_30_300_4.pkl: 37 s, accept 0.35
+[381/450] HB-IL_H3_30_1000_0.pkl: 123 s, accept 0.26
+[382/450] HB-SCX_H3_30_1000_0.pkl: 129 s, accept 0.28
+[383/450] HB-IL_H3_30_1000_1.pkl: 105 s, accept 0.26
+[384/450] HB-SCX_H3_30_1000_1.pkl: 121 s, accept 0.28
+[385/450] HB-IL_H3_30_1000_2.pkl: 108 s, accept 0.36
+[386/450] HB-SCX_H3_30_1000_2.pkl: 116 s, accept 0.28
+[387/450] HB-IL_H3_30_1000_3.pkl: 119 s, accept 0.26
+[388/450] HB-SCX_H3_30_1000_3.pkl: 121 s, accept 0.28
+[389/450] HB-IL_H3_30_1000_4.pkl: 115 s, accept 0.27
+[390/450] HB-SCX_H3_30_1000_4.pkl: 129 s, accept 0.28
+[391/450] HB-IL_HLC_8_300_0.pkl: 18 s, accept 0.27
+[392/450] HB-SCX_HLC_8_300_0.pkl: 16 s, accept 0.27
+[393/450] HB-IL_HLC_8_300_1.pkl: 23 s, accept 0.36
+[394/450] HB-SCX_HLC_8_300_1.pkl: 23 s, accept 0.27
+[395/450] HB-IL_HLC_8_300_2.pkl: 16 s, accept 0.35
+[396/450] HB-SCX_HLC_8_300_2.pkl: 23 s, accept 0.26
+[397/450] HB-IL_HLC_8_300_3.pkl: 16 s, accept 0.26
+[398/450] HB-SCX_HLC_8_300_3.pkl: 19 s, accept 0.27
+[399/450] HB-IL_HLC_8_300_4.pkl: 19 s, accept 0.26
+[400/450] HB-SCX_HLC_8_300_4.pkl: 26 s, accept 0.27
+[401/450] HB-IL_HLC_8_1000_0.pkl: 43 s, accept 0.28
+[402/450] HB-SCX_HLC_8_1000_0.pkl: 42 s, accept 0.28
+[403/450] HB-IL_HLC_8_1000_1.pkl: 38 s, accept 0.28
+[404/450] HB-SCX_HLC_8_1000_1.pkl: 25 s, accept 0.28
+[405/450] HB-IL_HLC_8_1000_2.pkl: 26 s, accept 0.28
+[406/450] HB-SCX_HLC_8_1000_2.pkl: 32 s, accept 0.29
+[407/450] HB-IL_HLC_8_1000_3.pkl: 28 s, accept 0.28
+[408/450] HB-SCX_HLC_8_1000_3.pkl: 43 s, accept 0.28
+[409/450] HB-IL_HLC_8_1000_4.pkl: 30 s, accept 0.28
+[410/450] HB-SCX_HLC_8_1000_4.pkl: 38 s, accept 0.29
+[411/450] HB-IL_HLC_12_300_0.pkl: 26 s, accept 0.33
+[412/450] HB-SCX_HLC_12_300_0.pkl: 26 s, accept 0.34
+[413/450] HB-IL_HLC_12_300_1.pkl: 18 s, accept 0.33
+[414/450] HB-SCX_HLC_12_300_1.pkl: 30 s, accept 0.34
+[415/450] HB-IL_HLC_12_300_2.pkl: 27 s, accept 0.34
+[416/450] HB-SCX_HLC_12_300_2.pkl: 24 s, accept 0.25
+[417/450] HB-IL_HLC_12_300_3.pkl: 26 s, accept 0.34
+[418/450] HB-SCX_HLC_12_300_3.pkl: 30 s, accept 0.34
+[419/450] HB-IL_HLC_12_300_4.pkl: 26 s, accept 0.24
+[420/450] HB-SCX_HLC_12_300_4.pkl: 27 s, accept 0.34
+[421/450] HB-IL_HLC_12_1000_0.pkl: 51 s, accept 0.35
+[422/450] HB-SCX_HLC_12_1000_0.pkl: 36 s, accept 0.27
+[423/450] HB-IL_HLC_12_1000_1.pkl: 50 s, accept 0.26
+[424/450] HB-SCX_HLC_12_1000_1.pkl: 42 s, accept 0.27
+[425/450] HB-IL_HLC_12_1000_2.pkl: 55 s, accept 0.26
+[426/450] HB-SCX_HLC_12_1000_2.pkl: 59 s, accept 0.27
+[427/450] HB-IL_HLC_12_1000_3.pkl: 58 s, accept 0.26
+[428/450] HB-SCX_HLC_12_1000_3.pkl: 50 s, accept 0.27
+[429/450] HB-IL_HLC_12_1000_4.pkl: 53 s, accept 0.26
+[430/450] HB-SCX_HLC_12_1000_4.pkl: 35 s, accept 0.27
+[431/450] HB-IL_HLC_30_300_0.pkl: 37 s, accept 0.28
+[432/450] HB-SCX_HLC_30_300_0.pkl: 37 s, accept 0.29
+[433/450] HB-IL_HLC_30_300_1.pkl: 51 s, accept 0.28
+[434/450] HB-SCX_HLC_30_300_1.pkl: 50 s, accept 0.29
+[435/450] HB-IL_HLC_30_300_2.pkl: 59 s, accept 0.27
+[436/450] HB-SCX_HLC_30_300_2.pkl: 48 s, accept 0.28
+[437/450] HB-IL_HLC_30_300_3.pkl: 50 s, accept 0.37
+[438/450] HB-SCX_HLC_30_300_3.pkl: 39 s, accept 0.29
+[439/450] HB-IL_HLC_30_300_4.pkl: 51 s, accept 0.28
+[440/450] HB-SCX_HLC_30_300_4.pkl: 53 s, accept 0.29
+[441/450] HB-IL_HLC_30_1000_0.pkl: 114 s, accept 0.31
+[442/450] HB-SCX_HLC_30_1000_0.pkl: 110 s, accept 0.32
+[443/450] HB-IL_HLC_30_1000_1.pkl: 134 s, accept 0.31
+[444/450] HB-SCX_HLC_30_1000_1.pkl: 117 s, accept 0.32
+[445/450] HB-IL_HLC_30_1000_2.pkl: 121 s, accept 0.31
+[446/450] HB-SCX_HLC_30_1000_2.pkl: 87 s, accept 0.32
+[447/450] HB-IL_HLC_30_1000_3.pkl: 129 s, accept 0.31
+[448/450] HB-SCX_HLC_30_1000_3.pkl: 120 s, accept 0.32
+[449/450] HB-IL_HLC_30_1000_4.pkl: 153 s, accept 0.31
+[450/450] HB-SCX_HLC_30_1000_4.pkl: 126 s, accept 0.32
+Stopping app - local entrypoint completed.
+[modal-client] 2026-10-28T16:31:01+0000 Timed out waiting for final app logs.
+✓ App completed. View run at 
+https://modal.com/apps/<workspace>/main/ap-SkrN20Ph72C7x85ULHObN6

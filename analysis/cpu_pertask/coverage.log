@@ -1,0 +1,31 @@
+✓ Initialized. View run at 
+https://modal.com/apps/<workspace>/main/ap-kRnbV76oxuVbb1njUrVWgh
+✓ Created objects.
+├── 🔨 Created mount 
+│   /home/ubuntu/projects/orthant_rfc/analysis/cpu_pertask/coverage.py
+├── 🔨 Created mount PythonPackage:hess_diag, PythonPackage:finish_h1
+├── 🔨 Created mount PythonPackage:conjoint
+└── 🔨 Created function one.
+111 144 s 21 / 23 params, 20 / 21 shares
+105 153 s 18 / 23 params, 21 / 21 shares
+116 164 s 22 / 23 params, 21 / 21 shares
+103 175 s 16 / 23 params, 21 / 21 shares
+110 174 s 19 / 23 params, 19 / 21 shares
+104 178 s 19 / 23 params, 21 / 21 shares
+107 176 s 21 / 23 params, 21 / 21 shares
+119 176 s 19 / 23 params, 20 / 21 shares
+117 179 s 21 / 23 params, 21 / 21 shares
+109 182 s 21 / 23 params, 21 / 21 shares
+112 183 s 20 / 23 params, 19 / 21 shares
+115 184 s 21 / 23 params, 17 / 21 shares
+106 189 s 16 / 23 params, 21 / 21 shares
+114 188 s 19 / 23 params, 21 / 21 shares
+120 189 s 20 / 23 params, 19 / 21 shares
+101 197 s 22 / 23 params, 21 / 21 shares
+113 203 s 21 / 23 params, 21 / 21 shares
+102 207 s 14 / 23 params, 20 / 21 shares
+108 222 s 17 / 23 params, 21 / 21 shares
+118 254 s 21 / 23 params, 19 / 21 shares
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/<workspace>/main/ap-kRnbV76oxuVbb1njUrVWgh

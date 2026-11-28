@@ -1,0 +1,70 @@
+
+## H1 k = 6: median P 4.48e-02, min P 9.1e-04, reference SE(log P) max 8.7e-06
+| method | µs / orthant | |ΔP| median | |ΔP| max | |Δlog P| median | |Δlog P| max | P ≤ 0 |
+|---|---|---|---|---|---|---|
+| engine order 1 | 18 | 8.4e-04 | 3.5e-03 | 0.018 | 0.14 | 0 |
+| engine order 2 | 63 | 1.3e-04 | 3.4e-04 | 0.003 | 0.03 | 0 |
+| engine released (high) | 17 | 8.4e-04 | 3.5e-03 | 0.018 | 0.14 | 0 |
+| OVUS (batched) | 103 | 5.6e-05 | 4.4e-04 | 0.001 | 0.02 | 0 |
+/home/ubuntu/miniconda3/lib/python3.12/site-packages/numpy/_core/_methods.py:219: RuntimeWarning: Degrees of freedom <= 0 for slice
+  ret = _var(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+/home/ubuntu/miniconda3/lib/python3.12/site-packages/numpy/_core/_methods.py:208: RuntimeWarning: invalid value encountered in divide
+  ret = um.true_divide(
+| GHK M = 256 | 432 | 1.3e-05 | 6.7e-05 | 0.000 | 0.00 | 0 |
+| GHK M = 1,024 | 830 | 2.1e-06 | 1.6e-05 | 0.000 | 0.00 | 0 |
+| GHK M = 4,096 | 2757 | 8.8e-07 | 9.0e-06 | 0.000 | 0.00 | 0 |
+
+## H1 k = 8: median P 1.47e-02, min P 2.2e-04, reference SE(log P) max 1.8e-05
+| method | µs / orthant | |ΔP| median | |ΔP| max | |Δlog P| median | |Δlog P| max | P ≤ 0 |
+|---|---|---|---|---|---|---|
+| engine order 1 | 26 | 5.0e-04 | 4.4e-03 | 0.029 | 0.28 | 0 |
+| engine order 2 | 81 | 1.5e-04 | 6.4e-04 | 0.009 | 0.09 | 0 |
+| engine released (high) | 21 | 5.0e-04 | 4.4e-03 | 0.029 | 0.28 | 0 |
+| OVUS (batched) | 130 | 3.1e-05 | 7.6e-04 | 0.002 | 0.04 | 0 |
+| GHK M = 256 | 630 | 9.2e-06 | 1.7e-04 | 0.001 | 0.00 | 0 |
+| GHK M = 1,024 | 1565 | 2.6e-06 | 4.9e-05 | 0.000 | 0.00 | 0 |
+| GHK M = 4,096 | 4102 | 5.7e-07 | 1.2e-05 | 0.000 | 0.00 | 0 |
+
+## H1 k = 12: median P 1.08e-03, min P 5.4e-06, reference SE(log P) max 4.6e-05
+| method | µs / orthant | |ΔP| median | |ΔP| max | |Δlog P| median | |Δlog P| max | P ≤ 0 |
+|---|---|---|---|---|---|---|
+| engine order 1 | 39 | 4.9e-05 | 2.3e-03 | 0.041 | 1.00 | 0 |
+| engine order 2 | 122 | 9.1e-06 | 1.2e-04 | 0.007 | 0.14 | 0 |
+| engine released (high) | 38 | 4.9e-05 | 2.3e-03 | 0.041 | 1.01 | 0 |
+| OVUS (batched) | 108 | 3.7e-06 | 3.3e-04 | 0.003 | 0.04 | 0 |
+| GHK M = 256 | 490 | 1.3e-06 | 9.4e-05 | 0.001 | 0.02 | 0 |
+| GHK M = 1,024 | 1060 | 4.3e-07 | 2.7e-05 | 0.000 | 0.00 | 0 |
+| GHK M = 4,096 | 3076 | 1.9e-07 | 2.0e-05 | 0.000 | 0.00 | 0 |
+
+## H3 k = 6: median P 4.49e-02, min P 6.0e-04, reference SE(log P) max 6.6e-06
+| method | µs / orthant | |ΔP| median | |ΔP| max | |Δlog P| median | |Δlog P| max | P ≤ 0 |
+|---|---|---|---|---|---|---|
+| engine order 1 | 22 | 1.1e-03 | 4.5e-03 | 0.019 | 0.18 | 0 |
+| engine order 2 | 62 | 1.1e-04 | 3.9e-04 | 0.002 | 0.04 | 0 |
+| engine released (high) | 16 | 1.1e-03 | 4.5e-03 | 0.019 | 0.18 | 0 |
+| OVUS (batched) | 48 | 6.6e-05 | 6.0e-04 | 0.002 | 0.03 | 0 |
+| GHK M = 256 | 211 | 1.3e-05 | 1.0e-04 | 0.000 | 0.00 | 0 |
+| GHK M = 1,024 | 426 | 2.5e-06 | 2.5e-05 | 0.000 | 0.00 | 0 |
+| GHK M = 4,096 | 1249 | 1.3e-06 | 8.8e-06 | 0.000 | 0.00 | 0 |
+
+## H3 k = 8: median P 2.69e-02, min P 1.8e-04, reference SE(log P) max 1.2e-05
+| method | µs / orthant | |ΔP| median | |ΔP| max | |Δlog P| median | |Δlog P| max | P ≤ 0 |
+|---|---|---|---|---|---|---|
+| engine order 1 | 25 | 4.3e-04 | 3.7e-03 | 0.017 | 0.27 | 0 |
+| engine order 2 | 78 | 6.4e-05 | 3.8e-04 | 0.002 | 0.04 | 0 |
+| engine released (high) | 22 | 4.3e-04 | 3.7e-03 | 0.017 | 0.27 | 0 |
+| OVUS (batched) | 62 | 3.5e-05 | 6.3e-04 | 0.002 | 0.05 | 0 |
+| GHK M = 256 | 255 | 1.6e-05 | 1.4e-04 | 0.001 | 0.00 | 0 |
+| GHK M = 1,024 | 557 | 2.7e-06 | 3.4e-05 | 0.000 | 0.00 | 0 |
+| GHK M = 4,096 | 1716 | 9.6e-07 | 9.4e-06 | 0.000 | 0.00 | 0 |
+
+## H3 k = 12: median P 1.06e-03, min P 5.6e-06, reference SE(log P) max 1.2e-04
+| method | µs / orthant | |ΔP| median | |ΔP| max | |Δlog P| median | |Δlog P| max | P ≤ 0 |
+|---|---|---|---|---|---|---|
+| engine order 1 | 39 | 6.8e-05 | 4.1e-03 | 0.065 | 681.18 | 1 |
+| engine order 2 | 126 | 1.5e-05 | 2.0e-04 | 0.013 | 0.51 | 0 |
+| engine released (high) | 39 | 6.8e-05 | 4.1e-03 | 0.065 | 681.18 | 1 |
+| OVUS (batched) | 96 | 4.4e-06 | 4.1e-04 | 0.004 | 0.06 | 0 |
+| GHK M = 256 | 491 | 1.5e-06 | 1.2e-04 | 0.002 | 0.02 | 0 |
+| GHK M = 1,024 | 966 | 5.3e-07 | 1.1e-05 | 0.000 | 0.01 | 0 |
+| GHK M = 4,096 | 2929 | 1.7e-07 | 1.3e-05 | 0.000 | 0.00 | 0 |

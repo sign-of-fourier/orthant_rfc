@@ -1,6 +1,6 @@
 {'D1_k6': 38760, 'D1_k8': 125970, 'D1_k10': 184756, 'D2_base': 20000, 'D2_cost+20': 20000, 'D2_cost-20': 20000, 'D3_base': 7776, 'D3_cost+20': 7776, 'D3_F2': 7776, 'D4_base': 20000, 'D4_cost+20': 20000, 'D4_F2': 20000}
 ✓ Initialized. View run at 
-https://modal.com/apps/info-29741/main/ap-IpepOeqzjf5Tj70Alc1r4A
+https://modal.com/apps/<workspace>/main/ap-IpepOeqzjf5Tj70Alc1r4A
 ✓ Created objects.
 ├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T15/t15.py
 ├── 🔨 Created mount PythonPackage:modal_gp_api
@@ -9,7 +9,7 @@ https://modal.com/apps/info-29741/main/ap-IpepOeqzjf5Tj70Alc1r4A
 └── 🔨 Created function step0b.
 Stopping app - local entrypoint completed.
 ✓ App completed. View run at 
-https://modal.com/apps/info-29741/main/ap-IpepOeqzjf5Tj70Alc1r4A
+https://modal.com/apps/<workspace>/main/ap-IpepOeqzjf5Tj70Alc1r4A
 {
  "stopped": null,
  "spent": 1.0871285219124167,

@@ -1,0 +1,290 @@
+{
+ "delta 0.0 / A100": {
+  "n": 0,
+  "dist": NaN,
+  "alone": {
+   "mae": NaN,
+   "cover": NaN,
+   "width": NaN
+  },
+  "shrunk": {
+   "mae": NaN,
+   "cover": NaN,
+   "width": NaN
+  },
+  "separate": {
+   "mae": NaN,
+   "cover": NaN,
+   "width": NaN
+  },
+  "lumped": {
+   "mae": NaN,
+   "cover": NaN,
+   "width": NaN
+  }
+ },
+ "delta 0.0 / A300": {
+  "n": 0,
+  "dist": NaN,
+  "alone": {
+   "mae": NaN,
+   "cover": NaN,
+   "width": NaN
+  },
+  "shrunk": {
+   "mae": NaN,
+   "cover": NaN,
+   "width": NaN
+  },
+  "separate": {
+   "mae": NaN,
+   "cover": NaN,
+   "width": NaN
+  },
+  "lumped": {
+   "mae": NaN,
+   "cover": NaN,
+   "width": NaN
+  }
+ },
+ "delta 0.0 / C1": {
+  "n": 0,
+  "dist": NaN,
+  "alone": {
+   "mae": NaN,
+   "cover": NaN,
+   "width": NaN
+  },
+  "shrunk": {
+   "mae": NaN,
+   "cover": NaN,
+   "width": NaN
+  },
+  "separate": {
+   "mae": NaN,
+   "cover": NaN,
+   "width": NaN
+  },
+  "lumped": {
+   "mae": NaN,
+   "cover": NaN,
+   "width": NaN
+  }
+ },
+ "delta 0.25 / A100": {
+  "n": 0,
+  "dist": NaN,
+  "alone": {
+   "mae": NaN,
+   "cover": NaN,
+   "width": NaN
+  },
+  "shrunk": {
+   "mae": NaN,
+   "cover": NaN,
+   "width": NaN
+  },
+  "separate": {
+   "mae": NaN,
+   "cover": NaN,
+   "width": NaN
+  },
+  "lumped": {
+   "mae": NaN,
+   "cover": NaN,
+   "width": NaN
+  }
+ },
+ "delta 0.25 / A300": {
+  "n": 0,
+  "dist": NaN,
+  "alone": {
+   "mae": NaN,
+   "cover": NaN,
+   "width": NaN
+  },
+  "shrunk": {
+   "mae": NaN,
+   "cover": NaN,
+   "width": NaN
+  },
+  "separate": {
+   "mae": NaN,
+   "cover": NaN,
+   "width": NaN
+  },
+  "lumped": {
+   "mae": NaN,
+   "cover": NaN,
+   "width": NaN
+  }
+ },
+ "delta 0.25 / C1": {
+  "n": 0,
+  "dist": NaN,
+  "alone": {
+   "mae": NaN,
+   "cover": NaN,
+   "width": NaN
+  },
+  "shrunk": {
+   "mae": NaN,
+   "cover": NaN,
+   "width": NaN
+  },
+  "separate": {
+   "mae": NaN,
+   "cover": NaN,
+   "width": NaN
+  },
+  "lumped": {
+   "mae": NaN,
+   "cover": NaN,
+   "width": NaN
+  }
+ },
+ "delta 0.5 / A100": {
+  "n": 1,
+  "dist": 7.623555,
+  "alone": {
+   "mae": 1.345,
+   "cover": 1.0,
+   "width": 10.56
+  },
+  "shrunk": {
+   "mae": 1.918,
+   "cover": 1.0,
+   "width": 10.32
+  },
+  "separate": {
+   "mae": 2.18,
+   "cover": 1.0,
+   "width": 8.63
+  },
+  "lumped": {
+   "mae": 7.742,
+   "cover": 0.2,
+   "width": 1.9
+  }
+ },
+ "delta 0.5 / A300": {
+  "n": 1,
+  "dist": 3.231837500000002,
+  "alone": {
+   "mae": 1.08,
+   "cover": 0.8,
+   "width": 16.12
+  },
+  "shrunk": {
+   "mae": 2.522,
+   "cover": 0.8,
+   "width": 16.88
+  },
+  "separate": {
+   "mae": 1.204,
+   "cover": 1.0,
+   "width": 5.24
+  },
+  "lumped": {
+   "mae": 3.044,
+   "cover": 0.4,
+   "width": 1.9
+  }
+ },
+ "delta 0.5 / C1": {
+  "n": 1,
+  "dist": 6.361645,
+  "alone": {
+   "mae": 1.051,
+   "cover": 1.0,
+   "width": 12.55
+  },
+  "shrunk": {
+   "mae": 0.971,
+   "cover": 1.0,
+   "width": 12.77
+  },
+  "separate": {
+   "mae": 0.846,
+   "cover": 1.0,
+   "width": 3.84
+  },
+  "lumped": {
+   "mae": 6.244,
+   "cover": 0.0,
+   "width": 1.9
+  }
+ },
+ "delta 1.0 / A100": {
+  "n": 0,
+  "dist": NaN,
+  "alone": {
+   "mae": NaN,
+   "cover": NaN,
+   "width": NaN
+  },
+  "shrunk": {
+   "mae": NaN,
+   "cover": NaN,
+   "width": NaN
+  },
+  "separate": {
+   "mae": NaN,
+   "cover": NaN,
+   "width": NaN
+  },
+  "lumped": {
+   "mae": NaN,
+   "cover": NaN,
+   "width": NaN
+  }
+ },
+ "delta 1.0 / A300": {
+  "n": 0,
+  "dist": NaN,
+  "alone": {
+   "mae": NaN,
+   "cover": NaN,
+   "width": NaN
+  },
+  "shrunk": {
+   "mae": NaN,
+   "cover": NaN,
+   "width": NaN
+  },
+  "separate": {
+   "mae": NaN,
+   "cover": NaN,
+   "width": NaN
+  },
+  "lumped": {
+   "mae": NaN,
+   "cover": NaN,
+   "width": NaN
+  }
+ },
+ "delta 1.0 / C1": {
+  "n": 0,
+  "dist": NaN,
+  "alone": {
+   "mae": NaN,
+   "cover": NaN,
+   "width": NaN
+  },
+  "shrunk": {
+   "mae": NaN,
+   "cover": NaN,
+   "width": NaN
+  },
+  "separate": {
+   "mae": NaN,
+   "cover": NaN,
+   "width": NaN
+  },
+  "lumped": {
+   "mae": NaN,
+   "cover": NaN,
+   "width": NaN
+  }
+ }
+}

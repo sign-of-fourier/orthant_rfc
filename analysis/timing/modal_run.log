@@ -1,5 +1,5 @@
 ✓ Initialized. View run at 
-https://modal.com/apps/info-29741/main/ap-HoxhGRRMVfssEdRQmkQ8wI
+https://modal.com/apps/<workspace>/main/ap-HoxhGRRMVfssEdRQmkQ8wI
 ✓ Created objects.
 ├── 🔨 Created mount 
 │   /home/ubuntu/projects/orthant_rfc/analysis/timing/timing_app.py
@@ -14,4 +14,4 @@ https://modal.com/apps/info-29741/main/ap-HoxhGRRMVfssEdRQmkQ8wI
 {"cfg": {"name": "F", "J": 60, "N": 2500, "T": 15, "M": 1024}, "data_s": 6.885823488235474, "build_s": 9.891070365905762, "n_theta": 37, "order_s": 36.33834266662598, "eval_s": [26.761101007461548, 26.824856758117676], "peak_gb": 10.858344078063965, "eval64_s": 43.92465543746948, "prgrad_s": 43.15571141242981, "hb_s_per_1000": 2.436265468597412}
 Stopping app - local entrypoint completed.
 ✓ App completed. View run at 
-https://modal.com/apps/info-29741/main/ap-HoxhGRRMVfssEdRQmkQ8wI
+https://modal.com/apps/<workspace>/main/ap-HoxhGRRMVfssEdRQmkQ8wI

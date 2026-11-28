@@ -1,7 +1,7 @@
 """T56: respondent covariates in the CBC model (C4): recovery on a known truth, and group shares vs the usual
 practice (HB logit utilities filtered to the group). Modal CPU (the box is shared).
 
-    cd analysis/T56 && MODAL_PROFILE=markshipman4273 PYTHONPATH=~/projects/conjoint/src modal run t56.py
+    cd analysis/T56 && PYTHONPATH=~/projects/conjoint/src modal run t56.py
     python t56.py summary
 """
 import json

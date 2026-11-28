@@ -1,0 +1,149 @@
+✓ Initialized. View run at 
+https://modal.com/apps/<workspace>/main/ap-syJ65CQXM3ppsq9po7mI42
+✓ Created objects.
+├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T53/t53.py
+├── 🔨 Created mount PythonPackage:conjoint
+└── 🔨 Created function one.
+[
+ {
+  "cond": "A",
+  "seed": 900,
+  "converged": true,
+  "lc_converged": true,
+  "bic_probit": {
+   "1": 6899.2386281347735,
+   "3": 6899.9332353132595,
+   "2": 6863.510261677931,
+   "4": 6899.574767247323
+  },
+  "bic_logit": {
+   "1": 7106.781750233077,
+   "2": 6886.724785480624,
+   "3": 6839.728795766458,
+   "4": 6847.400450528075
+  },
+  "holdout": {
+   "probit1": {
+    "ll": -369.872767568013,
+    "hit": 0.49
+   },
+   "hb": {
+    "ll": -365.75401230115654,
+    "hit": 0.4766666666666667
+   },
+   "lc_probit": {
+    "ll": -355.328971603897,
+    "hit": 0.4866666666666667
+   },
+   "lc_logit": {
+    "ll": -361.9774995678415,
+    "hit": 0.4866666666666667
+   }
+  },
+  "ari": {
+   "lc_probit": 0.4560481910953729,
+   "lc_logit": 0.6148996005317767
+  },
+  "size": {
+   "lc_probit": {
+    "err": 0.12302594136576143,
+    "cover": 0.3333333333333333
+   },
+   "lc_logit": {
+    "err": 0.026116210933683326
+   }
+  },
+  "b_mae": {
+   "lc_probit": 1.101780920455362
+  },
+  "class_shares": {
+   "lc_probit": 0.07084151001820944,
+   "lc_logit": 0.03310788889452779,
+   "lc_probit_cover": 0.5238095238095237
+  },
+  "pop_shares": {
+   "lc_probit": 0.014645802875915296,
+   "lc_logit": 0.016943419377272888,
+   "probit1": 0.023673670812335037,
+   "hb": 0.01671699368460152
+  },
+  "seconds": 516.4242007732391,
+  "lc_seconds": 130.31910252571106
+ },
+ {
+  "cond": "B",
+  "seed": 1000,
+  "converged": true,
+  "lc_converged": true,
+  "bic_probit": {
+   "1": 6819.617977468434,
+   "3": 6798.558184673035
+  },
+  "bic_logit": {
+   "1": 7035.051347730628,
+   "2": 6769.698605896605,
+   "3": 6760.876289126396,
+   "4": 6786.302917466794
+  },
+  "holdout": {
+   "probit1": {
+    "ll": -357.55070728604716,
+    "hit": 0.48333333333333334
+   },
+   "hb": {
+    "ll": -356.4477369887718,
+    "hit": 0.49
+   },
+   "lc_probit": {
+    "ll": -352.73413328646956,
+    "hit": 0.5133333333333333
+   },
+   "lc_logit": {
+    "ll": -356.6986668810383,
+    "hit": 0.5233333333333333
+   },
+   "lc_probit_by_class": {
+    "ll": -354.56621960068424,
+    "hit": 0.5133333333333333
+   }
+  },
+  "ari": {
+   "lc_probit": 0.43306742521437963,
+   "lc_logit": 0.6470562877022148,
+   "lc_probit_by_class": 0.43493569800426274
+  },
+  "size": {
+   "lc_probit": {
+    "err": 0.1748699164757984,
+    "cover": 1.0
+   },
+   "lc_logit": {
+    "err": 0.06420590242959616
+   }
+  },
+  "b_mae": {
+   "lc_probit": 0.3571534987019899
+  },
+  "class_shares": {
+   "lc_probit": 0.05407146902749976,
+   "lc_logit": 0.025845223783354895,
+   "lc_probit_cover": 0.9047619047619048,
+   "lc_probit_by_class": 0.055826329600876606
+  },
+  "pop_shares": {
+   "lc_probit": 0.013825333186390534,
+   "lc_logit": 0.014423545786548055,
+   "probit1": 0.01934397239891408,
+   "hb": 0.008390674141644395
+  },
+  "bic_by_class": {
+   "shared": 6798.558184673035,
+   "by_class": 6822.436758348967
+  },
+  "seconds": 326.4865758419037,
+  "lc_seconds": 116.50846910476685
+ }
+]
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/<workspace>/main/ap-syJ65CQXM3ppsq9po7mI42

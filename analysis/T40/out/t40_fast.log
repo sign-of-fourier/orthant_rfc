@@ -1,0 +1,72 @@
+
+## H1_6 (k = 6, median P 4.5e-02)
+| method | µs / row | max |ΔP| pts | median |ΔP| pts | max |Δlog P| | median |Δlog P| | P ≤ 0 |
+|---|---|---|---|---|---|---|
+| engine order 2 | 60 | 3.43e-02 | 1.27e-02 | 0.033 | 0.0030 | 0 |
+| engine order 2, dup_corr 0 | 56 | 3.43e-02 | 1.27e-02 | 0.033 | 0.0030 | 0 |
+| fast engine order 1 | 17 | 2.51e-01 | 8.44e-02 | 0.127 | 0.0166 | 0 |
+| fast engine (order 2) | 61 | 3.27e-02 | 1.41e-02 | 0.032 | 0.0029 | 0 |
+| OVUS | 35 | 4.43e-02 | 5.55e-03 | 0.022 | 0.0012 | 0 |
+
+## H1_8 (k = 8, median P 1.5e-02)
+| method | µs / row | max |ΔP| pts | median |ΔP| pts | max |Δlog P| | median |Δlog P| | P ≤ 0 |
+|---|---|---|---|---|---|---|
+| engine order 2 | 78 | 6.42e-02 | 1.51e-02 | 0.085 | 0.0091 | 0 |
+| engine order 2, dup_corr 0 | 79 | 6.42e-02 | 1.51e-02 | 0.085 | 0.0091 | 0 |
+| fast engine order 1 | 29 | 2.72e-01 | 4.97e-02 | 0.274 | 0.0259 | 0 |
+| fast engine (order 2) | 86 | 6.48e-02 | 1.54e-02 | 0.086 | 0.0090 | 0 |
+| OVUS | 52 | 7.61e-02 | 3.14e-03 | 0.043 | 0.0024 | 0 |
+
+## H1_12 (k = 12, median P 1.1e-03)
+| method | µs / row | max |ΔP| pts | median |ΔP| pts | max |Δlog P| | median |Δlog P| | P ≤ 0 |
+|---|---|---|---|---|---|---|
+| engine order 2 | 126 | 1.19e-02 | 9.06e-04 | 0.137 | 0.0066 | 0 |
+| engine order 2, dup_corr 0 | 119 | 1.19e-02 | 9.06e-04 | 0.137 | 0.0066 | 0 |
+| fast engine order 1 | 46 | 1.59e-01 | 4.89e-03 | 1.053 | 0.0422 | 0 |
+| fast engine (order 2) | 139 | 1.41e-02 | 9.43e-04 | 0.134 | 0.0064 | 0 |
+| OVUS | 84 | 3.32e-02 | 3.68e-04 | 0.038 | 0.0032 | 0 |
+
+## H3_6 (k = 6, median P 4.5e-02)
+| method | µs / row | max |ΔP| pts | median |ΔP| pts | max |Δlog P| | median |Δlog P| | P ≤ 0 |
+|---|---|---|---|---|---|---|
+| engine order 2 | 58 | 3.93e-02 | 1.11e-02 | 0.035 | 0.0022 | 0 |
+| engine order 2, dup_corr 0 | 57 | 3.93e-02 | 1.11e-02 | 0.035 | 0.0022 | 0 |
+| fast engine order 1 | 21 | 3.02e-01 | 9.05e-02 | 0.199 | 0.0181 | 0 |
+| fast engine (order 2) | 60 | 3.60e-02 | 1.21e-02 | 0.035 | 0.0024 | 0 |
+| OVUS | 36 | 6.00e-02 | 6.60e-03 | 0.025 | 0.0015 | 0 |
+
+## H3_8 (k = 8, median P 2.7e-02)
+| method | µs / row | max |ΔP| pts | median |ΔP| pts | max |Δlog P| | median |Δlog P| | P ≤ 0 |
+|---|---|---|---|---|---|---|
+| engine order 2 | 77 | 3.75e-02 | 6.40e-03 | 0.039 | 0.0022 | 0 |
+| engine order 2, dup_corr 0 | 80 | 3.75e-02 | 6.40e-03 | 0.039 | 0.0022 | 0 |
+| fast engine order 1 | 29 | 2.19e-01 | 3.80e-02 | 0.254 | 0.0133 | 0 |
+| fast engine (order 2) | 83 | 3.26e-02 | 6.45e-03 | 0.040 | 0.0022 | 0 |
+| OVUS | 48 | 6.29e-02 | 3.53e-03 | 0.049 | 0.0015 | 0 |
+
+## H3_12 (k = 12, median P 1.1e-03)
+| method | µs / row | max |ΔP| pts | median |ΔP| pts | max |Δlog P| | median |Δlog P| | P ≤ 0 |
+|---|---|---|---|---|---|---|
+| engine order 2 | 123 | 2.03e-02 | 1.54e-03 | 0.507 | 0.0132 | 0 |
+| engine order 2, dup_corr 0 | 126 | 2.03e-02 | 1.54e-03 | 0.507 | 0.0132 | 0 |
+| fast engine order 1 | 50 | 2.73e-01 | 6.75e-03 | 681.177 | 0.0683 | 1 |
+| fast engine (order 2) | 139 | 2.03e-02 | 1.65e-03 | 0.497 | 0.0137 | 0 |
+| OVUS | 87 | 4.14e-02 | 4.42e-04 | 0.064 | 0.0041 | 0 |
+
+## H1_24 (k = 24, median P 2.7e-06)
+| method | µs / row | max |ΔP| pts | median |ΔP| pts | max |Δlog P| | median |Δlog P| | P ≤ 0 |
+|---|---|---|---|---|---|---|
+| engine order 2 | 304 | 6.48e-04 | 3.02e-06 | 0.098 | 0.0101 | 0 |
+| engine order 2, dup_corr 0 | 295 | 6.48e-04 | 3.02e-06 | 0.098 | 0.0101 | 0 |
+| fast engine order 1 | 151 | 5.44e-03 | 1.79e-05 | 0.555 | 0.0656 | 0 |
+| fast engine (order 2) | 366 | 5.72e-04 | 3.29e-06 | 0.102 | 0.0115 | 0 |
+| OVUS | 184 | 2.10e-03 | 8.69e-07 | 0.047 | 0.0039 | 0 |
+
+## H3_24 (k = 24, median P 3.4e-06)
+| method | µs / row | max |ΔP| pts | median |ΔP| pts | max |Δlog P| | median |Δlog P| | P ≤ 0 |
+|---|---|---|---|---|---|---|
+| engine order 2 | 300 | 5.87e-03 | 9.04e-06 | 0.295 | 0.0198 | 0 |
+| engine order 2, dup_corr 0 | 302 | 5.87e-03 | 9.04e-06 | 0.295 | 0.0198 | 0 |
+| fast engine order 1 | 153 | 3.71e-02 | 3.64e-05 | 1.047 | 0.0848 | 0 |
+| fast engine (order 2) | 373 | 4.48e-03 | 8.47e-06 | 0.294 | 0.0191 | 0 |
+| OVUS | 183 | 2.74e-03 | 1.44e-06 | 0.029 | 0.0044 | 0 |

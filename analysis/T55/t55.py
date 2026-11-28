@@ -1,6 +1,6 @@
 """T55: claims / concept tests, the ordered-probit model vs raw top box (TEST.md). Modal CPU (the box is busy).
 
-    cd analysis/T55 && MODAL_PROFILE=markshipman4273 PYTHONPATH=~/projects/conjoint/src modal run t55.py
+    cd analysis/T55 && PYTHONPATH=~/projects/conjoint/src modal run t55.py
     python t55.py summary
 """
 import json

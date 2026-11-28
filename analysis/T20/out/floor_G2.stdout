@@ -1,0 +1,5 @@
+G2 N=200 rep 0: 648 s; cost regret T5 8.91, wide 8.91, G 0.00*, G-pop 0.00, G-dec 8.91*
+G2 N=200 rep 1: 428 s; cost regret T5 8.91, wide 8.91, G 0.00*, G-pop 2.01*, G-dec 8.91*
+G2 N=200 rep 2: 553 s; cost regret T5 0.00, wide 0.00, G 4.25*, G-pop 0.00*, G-dec 0.00*
+G2 N=200 rep 3: 426 s; cost regret T5 0.00, wide 0.00, G 0.00, G-pop 0.00*, G-dec 0.00
+G2 N=200 rep 4: 490 s; cost regret T5 2.01, wide 2.01, G 0.00*, G-pop 0.00*, G-dec 2.01

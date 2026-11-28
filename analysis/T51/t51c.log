@@ -1,5 +1,5 @@
 ✓ Initialized. View run at 
-https://modal.com/apps/info-29741/main/ap-O7DrzKVzNc4MoLYeqai8My
+https://modal.com/apps/<workspace>/main/ap-O7DrzKVzNc4MoLYeqai8My
 ✓ Created objects.
 ├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T51/any_auc.py
 ├── 🔨 Created mount PythonPackage:evaluate
@@ -25,4 +25,4 @@ https://modal.com/apps/info-29741/main/ap-O7DrzKVzNc4MoLYeqai8My
 24 one_factor ovus {'seconds': 11.590408325195312, 'auc': 0.7230414624340834, 'at_or_below_0': 0}
 Stopping app - local entrypoint completed.
 ✓ App completed. View run at 
-https://modal.com/apps/info-29741/main/ap-O7DrzKVzNc4MoLYeqai8My
+https://modal.com/apps/<workspace>/main/ap-O7DrzKVzNc4MoLYeqai8My

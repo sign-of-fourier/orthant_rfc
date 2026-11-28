@@ -1,0 +1,14 @@
+✓ Initialized. View run at 
+https://modal.com/apps/<workspace>/main/ap-V2SUiv0YXUSnYHdK4Zkouc
+✓ Created objects.
+├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T41/t41.py
+├── 🔨 Created mount PythonPackage:conjoint
+└── 🔨 Created function fit_h100.
+logit: LL -70981.1 (0.98s)
+MNP: LL -67205.2, 114 iterations, 4 order rounds, ABNORMAL:  (312s)
+MNP float64 finish: LL -67205.4, CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL (371s)
+HB logit: acceptance 0.27 (24s)
+[16:58:30] fit uneven r0: 7.6 min ({"logit": 1, "mnp_fit": 371, "mnp_se": 54, "hb": 24})
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/<workspace>/main/ap-V2SUiv0YXUSnYHdK4Zkouc

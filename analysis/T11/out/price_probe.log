@@ -1,5 +1,5 @@
 ✓ Initialized. View run at 
-https://modal.com/apps/info-29741/main/ap-XSu64UCR9F7lP9J4tnBXWM
+https://modal.com/apps/<workspace>/main/ap-XSu64UCR9F7lP9J4tnBXWM
 ✓ Created objects.
 ├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T11/t11.py
 ├── 🔨 Created mount PythonPackage:modal_gp_api, PythonPackage:macml, 
@@ -8,4 +8,4 @@ https://modal.com/apps/info-29741/main/ap-XSu64UCR9F7lP9J4tnBXWM
 └── 🔨 Created function dataset_gpu.
 Stopping app - local entrypoint completed.
 ✓ App completed. View run at 
-https://modal.com/apps/info-29741/main/ap-XSu64UCR9F7lP9J4tnBXWM
+https://modal.com/apps/<workspace>/main/ap-XSu64UCR9F7lP9J4tnBXWM

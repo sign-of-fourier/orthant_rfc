@@ -1,5 +1,5 @@
 ✓ Initialized. View run at 
-https://modal.com/apps/markshipman4273/main/ap-tvTixLpYhMA1JB4fYkJvPt
+https://modal.com/apps/<workspace>/main/ap-tvTixLpYhMA1JB4fYkJvPt
 ✓ Created objects.
 ├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T53/t53.py
 ├── 🔨 Created mount PythonPackage:conjoint
@@ -177,4 +177,4 @@ https://modal.com/apps/markshipman4273/main/ap-tvTixLpYhMA1JB4fYkJvPt
 }
 Stopping app - local entrypoint completed.
 ✓ App completed. View run at 
-https://modal.com/apps/markshipman4273/main/ap-tvTixLpYhMA1JB4fYkJvPt
+https://modal.com/apps/<workspace>/main/ap-tvTixLpYhMA1JB4fYkJvPt

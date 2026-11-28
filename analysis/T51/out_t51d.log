@@ -1,5 +1,5 @@
 ✓ Initialized. View run at 
-https://modal.com/apps/info-29741/main/ap-pFnspGtN3bGoyn3vpQTNMO
+https://modal.com/apps/<workspace>/main/ap-pFnspGtN3bGoyn3vpQTNMO
 ✓ Created objects.
 ├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T51/ifm_any.py
 ├── 🔨 Created mount PythonPackage:evaluate
@@ -29,4 +29,4 @@ https://modal.com/apps/info-29741/main/ap-pFnspGtN3bGoyn3vpQTNMO
 {"d": 9, "structure": "two_factor", "n_train": 20000, "n_hold": 350000, "any_rate": 0.3535457142857143, "true_min_eig": 0.3579125698326875, "fit_s": 6.452789306640625, "raw_min_eig": 0.293580946362976, "fit_min_eig": 0.293580946362976, "projected": false, "max_abs_R_err": 0.10697305154437878, "fit_cond": 9.129103958875127, "library_vs_direct_max_abs": 0.0, "engine_vs_ovus_p_max_abs": 0.0021313739647406127} {'est': -4.797997264716081e-06, 'ci': [-1.083904957872861e-05, 1.3435952423673813e-06]}
 Stopping app - local entrypoint completed.
 ✓ App completed. View run at 
-https://modal.com/apps/info-29741/main/ap-pFnspGtN3bGoyn3vpQTNMO
+https://modal.com/apps/<workspace>/main/ap-pFnspGtN3bGoyn3vpQTNMO

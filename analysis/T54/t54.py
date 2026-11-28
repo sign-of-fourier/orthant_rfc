@@ -2,7 +2,7 @@
 None row = max volume - units bought; volume = share x max volume) and MDCEV, on a known truth with a money budget.
 Modal CPU (the box is shared).
 
-    cd analysis/T54 && MODAL_PROFILE=markshipman4273 PYTHONPATH=~/projects/conjoint/src modal run t54.py
+    cd analysis/T54 && PYTHONPATH=~/projects/conjoint/src modal run t54.py
     modal run t54.py --surveys 1 --tiny          # wiring check
 """
 import json
