@@ -78,3 +78,50 @@ T27 (engine faster) used older builds and do not hold on 0.3.5.
 d = 48 and more accurate than OVUS from d = 12, but fails on grouped covariances from d = 24. GHK at 1,024 points is
 the most accurate of all and 4-16x slower than "highest". Claims about these two covariance kinds, these d and this
 box (shared; spreads in the table).
+
+## Addendum (2026-11-28): drawn choices, and the "P ≈ 0" failure
+
+**What the run above missed.** `problems()` fixes the chosen alternative at 0 whatever the utilities, so many rows
+are choices the model would almost never make: median reference P at grouped d = 24 is 0.0027, against 0.19 when
+the choice is drawn from the model. Rows like that weigh the readout toward tiny probabilities.
+
+**The failure.** The "P ≈ 0" rows are exact 0.0 returns (no negatives, no NaN) on rows whose reference P is about
+1e-6; their |dP| is about 3e-6. They start at d = 16 (5.8% of rows), and "highest" has them too (1-2%); the 90th
+percentile hid both. Weighted by how often each row's choice would be observed (weight ∝ its P), they are 3e-5 to
+3e-4 of the data. With choices drawn from the model (same grouped Ω; 2,000 rows at d = 16 and 24, 600 at d = 48),
+neither setting returned a zero; smallest P 6e-5 to 4e-4.
+
+The zero is still a defect for fitting (a trial parameter can make the observed choice tiny, and log 0 ends the
+fit), so multivariate-probit **0.3.6** recomputes any row the engine puts at or below 0 with OVUS. On the T68 rows
+above, 0.3.6 returns no zeros, and the grouped 90th-percentile |d log P| for "high" falls from ~680 to 0.6 (d = 16)
+- 5.4 (d = 48).
+
+**Rerun with drawn choices** (`python t68.py ref|time|summary --drawn`; choice = argmax(v + ε), ε ~ N(0, Ω); same
+d, rows, reference and timing rules; engine 0.3.5, 1 thread; `out/drawn/time_t1.csv`, `out/drawn/summary.md`).
+Times are unchanged. Median |dP|, drawn choices:
+
+| d | kind | "high" | "highest" | OVUS | GHK 1,024 |
+|---|---|---|---|---|---|
+| 6 | random | 1.8e-3 | 3.4e-4 | 1.2e-3 | 8.6e-6 |
+| 16 | random | 1.1e-3 | 2.1e-4 | 2.3e-3 | 2.9e-5 |
+| 32 | random | 5.5e-4 | 9.5e-5 | 2.3e-3 | 5.7e-5 |
+| 64 | random | 2.5e-4 | 3.9e-5 | 2.6e-3 | 7.6e-5 |
+| 6 | grouped | 1.9e-3 | 3.7e-4 | 8.3e-4 | 5.2e-6 |
+| 16 | grouped | 3.3e-3 | 7.5e-4 | 1.7e-3 | 2.8e-5 |
+| 32 | grouped | 3.4e-3 | 8.4e-4 | 2.0e-3 | 4.8e-5 |
+| 64 | grouped | 3.6e-3 | 1.1e-3 | 1.9e-3 | 8.9e-5 |
+
+Reference SE is 3e-7 to 2e-5, below every entry. Reading, changed from the fixed-choice run:
+
+- **Random Ω:** engine against OVUS holds, smaller: at d = 64 "high" 10× and "highest" 67× lower median |dP| (fixed
+  choice had 20× and 230×). "high" is behind OVUS at d = 6-8 and ahead from d = 12.
+- **Grouped Ω:** "high" is **less accurate than OVUS at every d** (by 1-2e-3 absolute); "highest" is about 2× more
+  accurate than OVUS (by 5e-4 to 1e-3). Tails (90th pct |d log P|) are about equal across the three from d = 24
+  (0.03-0.08). The fixed-choice run's grouped advantage came from its tiny-P rows.
+- **GHK 1,024** is the most accurate at d ≤ 32 in both kinds (40-70× below "highest" at d = 6, 1.7× at random
+  d = 32) and on grouped Ω at every d (12× at d = 64); on random Ω "highest" ties it at d = 48 and beats it at
+  d = 64 (3.9e-5 vs 7.6e-5). GHK takes about 4× "highest"'s time throughout.
+- **"surgical"** at d = 6-12: 1.7-8.4e-5 against GHK's 5-19e-6 at about 1.5-8× GHK's time. Still no case on
+  probability error.
+- These match the 2026-10-26 high-d comparison (order 2 20-70× tighter than OVUS on random Ω, ~2× on shared
+  components), which drew its choices.

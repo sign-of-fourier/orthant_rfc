@@ -3,6 +3,7 @@
     python t68.py ref                 # rows + reference GHK (M = 2^16 / 2^15, 8 scramblings) -> out/ref_<kind>_<d>.npz
     python t68.py time --threads 1    # time and error of every method -> out/time_t<threads>.csv
     python t68.py summary             # -> out/summary.md
+    add --drawn to any command        # choices drawn from the model, results under out/drawn/
     python t68.py tiny                # wiring check: d = 6, 50 rows, small reference
 
 Needs multivariate-probit 0.3.5 with a key ($ORTHANT_KEY or ~/.orthant/key); the script never reads or prints it.
@@ -22,6 +23,9 @@ from scipy.special import ndtr, ndtri
 from scipy.stats import qmc
 
 OUT = Path(__file__).parent / "out"
+DRAWN = "--drawn" in sys.argv                                              # choices drawn from the model (out/drawn/)
+if DRAWN:
+    OUT = OUT / "drawn"
 DS = (6, 8, 12, 16, 24, 32, 48, 64)
 KINDS = ("random", "grouped")
 REPS = 5
@@ -51,6 +55,8 @@ def omega(rng, J, kind):
 
 
 def problems(d, kind, n, seed):
+    if DRAWN:
+        return problems_drawn(d, kind, n, seed)
     rng = np.random.default_rng([68, d, KINDS.index(kind), seed])
     J = d + 1
     D = np.hstack([np.ones((d, 1)), -np.eye(d)])                           # eps_0 - eps_j <= v_0 - v_j ... sign below
@@ -61,6 +67,21 @@ def problems(d, kind, n, seed):
         # D' = -D (same covariance), so Sigma = D Omega D'
         up[i] = v[0] - v[1:]
         cov[i] = D @ omega(rng, J, kind) @ D.T
+    return up, cov
+
+
+def problems_drawn(d, kind, n, seed):
+    """As problems(), but the chosen alternative is drawn from the model, c = argmax(v + eps), eps ~ N(0, Omega),
+    so rows are weighted as in real MNP data (problems() always chooses alternative 0, over-weighting tiny P)."""
+    rng = np.random.default_rng([681, d, KINDS.index(kind), seed])
+    J = d + 1
+    up, cov = np.empty((n, d)), np.empty((n, d, d))
+    for i in range(n):
+        Om, v = omega(rng, J, kind), rng.standard_normal(J)
+        c = int(np.argmax(v + rng.multivariate_normal(np.zeros(J), Om)))
+        o = [j for j in range(J) if j != c]
+        M = np.zeros((d, J)); M[np.arange(d), o] = 1.0; M[:, c] = -1.0       # rows e_j - e_c <= v_c - v_j
+        up[i], cov[i] = v[c] - v[o], M @ Om @ M.T
     return up, cov
 
 
@@ -171,7 +192,7 @@ def run_time(ds=DS, tag=None):
 def summary():
     import pandas as pd
     df = pd.concat([pd.read_csv(f) for f in sorted(OUT.glob("time_t*.csv")) if "tiny" not in f.name])
-    lines = ["# T68 summary", "", "µs per row (median of 5; min-max), median |dP|, 90th pct |d log P|; reference SE.", ""]
+    lines = ["# T68 summary" + (" (drawn choices)" if DRAWN else ""), "", "µs per row (median of 5; min-max), median |dP|, 90th pct |d log P|; reference SE.", ""]
     for (kind, t), g in df.groupby(["kind", "threads"]):
         lines += [f"## {kind}, {t} thread(s)", "", "| d | method | µs/row | min-max | median abs dP | q90 abs dlogP | ref SE |",
                   "|---|---|---|---|---|---|---|"]

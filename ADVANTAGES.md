@@ -9,8 +9,10 @@ Kept for history; check a number against its TEST.md before using it.
 1.5-2.1×, scoring 5-6×) were timed against per-row OVUS. Against batched OVUS the evidence is mixed: the engine was
 faster in T21, T24 and T27 (to d = 32), and an untested 2026-11-05 benchmark had OVUS 3-14× faster; all predate
 engine 0.3.5. T68 (0.3.5, same rows): batched OVUS is faster than "high" to d ≈ 32, "high" faster from d = 48
-(1.2-1.6x), "highest" slower at every d; the engine is more accurate than OVUS from d = 12; GHK at 1,024 points is
-more accurate than every engine setting to d = 32. T27's equal-accuracy speed vs GHK was not rechecked.
+(1.2-1.6x), "highest" slower at every d. Accuracy with choices drawn from the model (T68 addendum): on random Ω the
+engine is more accurate than OVUS from d = 12 (10x "high", 67x "highest" at d = 64); on grouped Ω "high" is less
+accurate than OVUS and "highest" about 2x more. GHK at 1,024 points is more accurate than every engine setting to
+d = 32. T27's equal-accuracy speed vs GHK was not rechecked.
 As a search screen a shared-draw simulator beat the engine (T26); the platform's fits use GHK (T18, T46). Current
 map: conjoint `docs/MARKETING_STRATEGY.md` "Orthant engine: where it is the best choice".
 

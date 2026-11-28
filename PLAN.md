@@ -89,7 +89,11 @@ T38 open.
   from d = 48 (1.2-1.6x); "highest" is slower than OVUS at every d (2.6-14x). The engine is more accurate than OVUS
   from d = 12 (20-230x at d = 64), but "high" returns P ≈ 0 on ≥ 10% of grouped rows from d = 24. GHK at 1,024
   points is more accurate than every engine setting to d = 32 and equal to "highest" at 48-64, at 4-16x its time;
-  "surgical" loses to GHK-1024 on both time and error at d = 6-12. [Write-up](analysis/T68/TEST.md).
+  "surgical" loses to GHK-1024 on both time and error at d = 6-12. **Addendum (same day):** the rows fixed the chosen
+  alternative instead of drawing it, over-weighting tiny P. The "P ≈ 0" rows are exact zeros at reference P ~1e-6
+  (from d = 16, "highest" too), absent with drawn choices; multivariate-probit 0.3.6 recomputes rows <= 0 with OVUS.
+  Rerun with drawn choices: random Ω engine vs OVUS 10x ("high") / 67x ("highest") at d = 64; grouped Ω "high" is
+  less accurate than OVUS at every d, "highest" about 2x more accurate. [Write-up](analysis/T68/TEST.md).
 - **T66 · Full-likelihood fit (Gibbs data augmentation) vs the pairwise fit (PPL), large menus (registered
   2026-11-21, step 0).** Does PPL lose efficiency as k grows? T39's full fit (PMVP) lost from simulated-ML bias, so
   the arm is an unbiased Gibbs fit of the same panel probit. Step 0 (H1, k = 30, one dataset, ~$0.07): no bias
