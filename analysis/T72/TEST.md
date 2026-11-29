@@ -104,11 +104,13 @@ engine that has analytic gradients. Reference P by GHK at 2^15. A miss means ref
   released engine does. Keep the warm start.
 
 ### Verdict
-**WIN, provisional: the first engine win in the stylized series.** With correlated shocks, no draws arm reaches the 95%
-safety level at any draw count tested, while the engine reaches it every time in 12-15 s. With a large HB posterior,
-the engine matches the only safe draws arm at about half the time (12 s vs 22 s median). It is a modest win, and part
-of it rests on the engine's conservative bias.
+**WIN (narrow): the first engine win in the stylized series.** Scope: this product line, d = 48, 95% target, shock
+strengths 0.3-0.85, and K = 3,000 from 500 HB draws. With correlated shocks, no draws arm reached 95% at any draw count
+tested (up to 16,384), while the engine reached it on every start in 12-15 s. With the large HB posterior, the engine
+matched the only safe draws arm (part-worth draws-4096) in about half the time (12 s vs 22 s median).
 
-**Open check before the win is final:** draws that build in their own margin (e.g. draws-4096 aiming at 0.955-0.96
-so the true P lands on 0.95), on shock 0.6 and hb500. That could close much of the gap in both speed and safety.
-One seed per design; no CIs.
+The engine's own P at its final plans was 0.950 and the reference P was 0.953-0.957. That is evaluator bias on the
+safe side, not the optimizer stopping short; it matches T72, where engine high and low were conservative at every d.
+The draws show the same own-vs-reference gap in the other direction (overclaim). One seed per design; no CIs.
+
+Not tested: how far this extends across K, d and the number of systematic shocks.

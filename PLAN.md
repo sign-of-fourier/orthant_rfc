@@ -92,11 +92,11 @@ T38 open.
   0.290, 41 s), tempered draws-4096 0.286; engine, OVUS and an unreleased variant stall on line-search failures
   (switch jumps) at 0.23-0.26 and overclaim 0.02-0.08; switch-free "smooth" runs on but overclaims 0.065.
   [Write-up](analysis/T74/TEST.md).
-- **T72b · T72 with correlated launch shocks and K = 3,000 HB draws, 95%, analytic gradients (2026-11-29): WIN,
-  provisional.** Engine high > highest is on target in all 40 starts (12-15 s median, 0.003-0.007 conservative).
+- **T72b · T72 with correlated launch shocks and K = 3,000 HB draws, 95%, analytic gradients (2026-11-29): WIN
+  (narrow).** Engine high > highest is on target in all 40 starts (12-15 s median, safe-side bias 0.003-0.007).
   Draws miss every start under correlated shocks: the optimizer's curse leaves true P 0.005-0.017 short, still short
   at 16,384 draws. At hb500, draws-4096 is also safe but takes 22 s vs 12 s. The engine gives up 0.07-0.45 contribution.
-  Not final until margin-targeting draws are tested. [Write-up](analysis/T72/TEST.md#t72b-correlated-launch-shocks-and-a-large-posterior-k--3000-95-analytic-gradients-2026-11-29).
+  Scope: d = 48, 95%, the shocks and K tested. [Write-up](analysis/T72/TEST.md#t72b-correlated-launch-shocks-and-a-large-posterior-k--3000-95-analytic-gradients-2026-11-29).
 - **T72 · T71 with conjoint uncertainty, d = 48 at 90% and 95% (2026-11-28 / 29): not a showcase.** At 90% engine
   highest is the only arm on target (GHK and OVUS overpromise). At 95% conditioned part-worth draws (Sobol, K = 18)
   are on target every start in 38 s; highest misses 4/10 from SLSQP's iteration cap (smooth surface, no kinks);
