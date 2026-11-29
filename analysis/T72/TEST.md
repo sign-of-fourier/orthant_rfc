@@ -73,3 +73,42 @@ under the forecast model).
 T72 is not an engine showcase: the part-worths can be drawn up front, and conditioned draws match the engine on safety
 and contribution at 95%. The engine's 90% edge was over GHK and OVUS, not over the strong draws arm. Carry forward:
 warm start high > highest for joint designs (T74).
+
+## T72b: correlated launch shocks and a large posterior (K = 3,000), 95%, analytic gradients (2026-11-29)
+Same product line, d = 48, target P(every SKU clears its hurdle) >= 0.95, 10 SLSQP starts per config. Every arm now
+gets exact gradients of its own P instead of finite differences. Two changes take away the draws' T72 advantage:
+- **Correlated launch shocks:** the launch noise has a correlated part (strength 0.3 / 0.6 / 0.85). The draws can no
+  longer integrate it exactly. They draw the part-worths and the shock factor together (66 Sobol dims) and integrate
+  only the independent nugget exactly.
+- **hb500:** 500 HB posterior draws over the part-worths (K = 3,000), not an 18-parameter normal. Two draws arms:
+  part-worth draws ("full"), and draws of a 48-dim Cholesky factor of the forecast covariance ("chol").
+
+Engine arm: warm start high > highest (carried forward from the staged run above), on an unreleased build of the
+engine that has analytic gradients. Reference P by GHK at 2^15. A miss means reference P < 0.9485.
+
+| config | engine high > highest: time median (max), misses, P mean (min) | best draws arm |
+|---|---|---|
+| shock 0.3 | 12 s (20), 0/10, 0.954 (0.952) | draws-1024: 7 s, 10/10 miss, P 0.943. draws-4096: 16 s, 10/10 miss, P 0.945 |
+| shock 0.6 | 13 s (25), 0/10, 0.954 (0.952) | draws-1024: 8 s, 10/10 miss, P 0.938. draws-4096: 16 s, 10/10 miss, P 0.943. draws-16384 (3 starts): 20-31 s, P 0.947-0.948, still short |
+| shock 0.85 | 15 s (23), 0/10, 0.957 (0.954) | draws-1024: 8 s, 10/10 miss, P 0.933. draws-4096: 16 s, 10/10 miss, P 0.941 |
+| hb500 (K = 3,000) | 12 s (14), 0/10, 0.953 (0.952) | draws-4096 full: 22 s (38), 0/10 miss, P 0.950. Cholesky draws (1024 / 4096): 10/10 miss, P 0.937 / 0.946 |
+
+- **Why the draws miss:** every draws arm reports exactly 0.950 at its final plan. SLSQP exploits the fixed draw set
+  (optimizer's curse), so true P comes out 0.005-0.017 short. The shortfall grows with shock strength, and quadrupling
+  the draws to 16,384 still leaves it about 0.002 short.
+- **Engine:** delivers the 95% on all 40 starts, at 12-15 s median, and is conservative by 0.003-0.007. That margin
+  costs contribution: about 0.2-0.45 below the draws arms at the shocks, and 0.07 below draws-4096 full at hb500
+  (119.99 vs 120.06). Part of the draws' extra contribution is the overclaim itself.
+- Engine highest from a cold start: 15-23 s, with 3 misses in 40 starts. One of them (shock 0.6, P 0.851) came from a
+  start that ran through many near-duplicate evaluations, which this gradient build does not yet handle the way the
+  released engine does. Keep the warm start.
+
+### Verdict
+**WIN, provisional: the first engine win in the stylized series.** With correlated shocks, no draws arm reaches the 95%
+safety level at any draw count tested, while the engine reaches it every time in 12-15 s. With a large HB posterior,
+the engine matches the only safe draws arm at about half the time (12 s vs 22 s median). It is a modest win, and part
+of it rests on the engine's conservative bias.
+
+**Open check before the win is final:** draws that build in their own margin (e.g. draws-4096 aiming at 0.955-0.96
+so the true P lands on 0.95), on shock 0.6 and hb500. That could close much of the gap in both speed and safety.
+One seed per design; no CIs.
