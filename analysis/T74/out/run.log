@@ -1,0 +1,53 @@
+seed 0: best 2.796, tau 3.756, start q-PI 0.030
+  engine high                    4.6 s  iters  23  claimed q-PI 0.3868  true 0.3058
+  engine highest                12.3 s  iters  14  claimed q-PI 0.3381  true 0.3065
+  engine ovus                    4.5 s  iters  22  claimed q-PI 0.3714  true 0.3558
+  GHK-256 fixed                 14.3 s  iters 100  claimed q-PI 0.4133  true 0.3774
+  GHK-1024 fixed                40.8 s  iters 100  claimed q-PI 0.4183  true 0.4024
+  draws 1024 (BoTorch-style)     0.3 s  iters   1  claimed q-PI 0.0361  true 0.0310
+  draws 1024, temp 0.05         14.3 s  iters 100  claimed q-PI 0.4148  true 0.3519
+  draws 4096 (BoTorch-style)    15.9 s  iters  31  claimed q-PI 0.2566  true 0.2508
+  draws 4096, temp 0.05         29.8 s  iters 100  claimed q-PI 0.4218  true 0.3968
+  engine high > highest         13.5 s  iters   2  claimed q-PI 0.3498  true 0.3055
+  unreleased engine variant                17.6 s  iters  29  claimed q-PI 0.3944  true 0.3531
+seed 1: best 3.399, tau 4.085, start q-PI 0.030
+  engine high                    6.4 s  iters  16  claimed q-PI 0.1950  true 0.1367
+  engine highest                 9.1 s  iters  20  claimed q-PI 0.1673  true 0.1568
+  engine ovus                    3.7 s  iters  11  claimed q-PI 0.1291  true 0.1136
+  GHK-256 fixed                 13.6 s  iters 100  claimed q-PI 0.2432  true 0.1643
+  GHK-1024 fixed                41.2 s  iters 100  claimed q-PI 0.2069  true 0.1782
+  draws 1024 (BoTorch-style)     0.7 s  iters   4  claimed q-PI 0.0264  true 0.0303
+  draws 1024, temp 0.05         14.8 s  iters 100  claimed q-PI 0.2143  true 0.1492
+  draws 4096 (BoTorch-style)    54.1 s  iters 100  claimed q-PI 0.0930  true 0.0899
+  draws 4096, temp 0.05         29.2 s  iters 100  claimed q-PI 0.2148  true 0.1755
+  engine high > highest         15.7 s  iters   2  claimed q-PI 0.1582  true 0.1352
+  unreleased engine variant                10.1 s  iters  27  claimed q-PI 0.1843  true 0.1647
+seed 2: best 2.549, tau 3.837, start q-PI 0.030
+  engine high                    5.6 s  iters  20  claimed q-PI 0.3347  true 0.2465
+  engine highest                17.5 s  iters  18  claimed q-PI 0.3169  true 0.2525
+  engine ovus                    2.6 s  iters  15  claimed q-PI 0.2974  true 0.2666
+  GHK-256 fixed                 14.4 s  iters 100  claimed q-PI 0.3407  true 0.2776
+  GHK-1024 fixed                38.3 s  iters 100  claimed q-PI 0.3167  true 0.2891
+  draws 1024 (BoTorch-style)     0.6 s  iters   4  claimed q-PI 0.0352  true 0.0301
+  draws 1024, temp 0.05         14.5 s  iters 100  claimed q-PI 0.3403  true 0.2635
+  draws 4096 (BoTorch-style)    45.1 s  iters 100  claimed q-PI 0.1945  true 0.1837
+  draws 4096, temp 0.05         30.6 s  iters 100  claimed q-PI 0.3178  true 0.2850
+  engine high > highest          9.6 s  iters   0  claimed q-PI 0.2768  true 0.2465
+  unreleased engine variant                13.1 s  iters  20  claimed q-PI 0.3147  true 0.2531
+# T74 results (multivariate-probit 0.3.6, 2 threads, Q = 32, DIM = 6, 300 tested)
+
+secs = optimizer wall time (median over seeds); true q-PI = reference chance at least one of the batch beats the bestseller by the margin (mean); gap = best true q-PI over arms (same seed) minus this arm's (mean); overclaim = the arm's own final q-PI minus the true one (mean, max).
+
+| arm | secs | iters | true q-PI | gap | overclaim mean | overclaim max |
+|---|---|---|---|---|---|---|
+| engine high | 5.6 | 20 | 0.2297 | 0.0602 | +0.0758 | +0.0883 |
+| engine highest | 12.3 | 18 | 0.2386 | 0.0513 | +0.0355 | +0.0644 |
+| engine ovus | 3.7 | 15 | 0.2453 | 0.0446 | +0.0206 | +0.0307 |
+| GHK-256 fixed | 14.3 | 100 | 0.2731 | 0.0168 | +0.0592 | +0.0788 |
+| GHK-1024 fixed | 40.8 | 100 | 0.2899 | 0.0000 | +0.0241 | +0.0287 |
+| draws 1024 (BoTorch-style) | 0.6 | 4 | 0.0305 | 0.2594 | +0.0021 | +0.0051 |
+| draws 1024, temp 0.05 | 14.5 | 100 | 0.2549 | 0.0350 | +0.0683 | +0.0768 |
+| draws 4096 (BoTorch-style) | 45.1 | 100 | 0.1748 | 0.1151 | +0.0066 | +0.0108 |
+| draws 4096, temp 0.05 | 29.8 | 100 | 0.2858 | 0.0041 | +0.0324 | +0.0393 |
+| engine high > highest | 13.5 | 2 | 0.2291 | 0.0608 | +0.0325 | +0.0443 |
+| unreleased engine variant | 13.1 | 27 | 0.2570 | 0.0329 | +0.0408 | +0.0616 |

@@ -1,0 +1,74 @@
+d=32 s=0 engine low             1.8 s  obj   39.161  P_ref 0.9060  iters 78 status 0
+d=32 s=0 engine high            2.5 s  obj   39.158  P_ref 0.9067  iters 78 status 0
+d=32 s=0 engine highest         5.8 s  obj   39.174  P_ref 0.9014  iters 80 status 0
+d=32 s=0 engine smooth          7.6 s  obj   39.175  P_ref 0.9005  iters 78 status 0
+d=32 s=0 engine ovus            4.4 s  obj   39.168  P_ref 0.9040  iters 99 status 0
+d=32 s=0 GHK-256 fixed          6.8 s  obj   39.171  P_ref 0.9029  iters 79 status 0
+d=32 s=0 GHK-1024 fixed        21.2 s  obj   39.174  P_ref 0.9010  iters 75 status 0
+d=32 s=0 engine high, Plackett grad    11.7 s  obj   39.158  P_ref 0.9067  iters 76 status 0
+d=32 s=0 MC 10,000 fixed       45.4 s  obj   39.177  P_ref 0.8967  iters 122 status 0
+d=32 s=1 engine low             1.9 s  obj   39.238  P_ref 0.9192  iters 79 status 0
+d=32 s=1 engine high            2.5 s  obj   39.238  P_ref 0.9193  iters 77 status 0
+d=32 s=1 engine highest         6.0 s  obj   39.238  P_ref 0.9192  iters 77 status 0
+d=32 s=1 engine smooth          7.5 s  obj   39.238  P_ref 0.9192  iters 77 status 0
+d=32 s=1 engine ovus            3.1 s  obj   39.238  P_ref 0.9192  iters 89 status 0
+d=32 s=1 GHK-256 fixed          6.9 s  obj   39.238  P_ref 0.9193  iters 80 status 0
+d=32 s=1 GHK-1024 fixed        21.6 s  obj   39.238  P_ref 0.9193  iters 76 status 0
+d=32 s=1 engine high, Plackett grad    10.8 s  obj   39.238  P_ref 0.9193  iters 78 status 0
+d=32 s=1 MC 10,000 fixed       52.2 s  obj   38.995  P_ref 0.8974  iters 109 status 0
+d=32 s=2 engine low             2.1 s  obj   39.199  P_ref 0.9078  iters 84 status 0
+d=32 s=2 engine high            2.9 s  obj   39.211  P_ref 0.9188  iters 96 status 0
+d=32 s=2 engine highest         7.0 s  obj   39.211  P_ref 0.9188  iters 93 status 0
+d=32 s=2 engine smooth         10.5 s  obj   39.239  P_ref 0.9179  iters 117 status 0
+d=32 s=2 engine ovus            6.8 s  obj   38.959  P_ref 0.9035  iters 200 status 9
+d=32 s=2 GHK-256 fixed          9.0 s  obj   39.211  P_ref 0.9188  iters 114 status 0
+d=32 s=2 GHK-1024 fixed        33.1 s  obj   39.211  P_ref 0.9188  iters 147 status 0
+d=32 s=2 engine high, Plackett grad    13.1 s  obj   39.199  P_ref 0.9063  iters 101 status 0
+d=32 s=2 MC 10,000 fixed      141.7 s  obj   38.416  P_ref 0.8955  iters 200 status 9
+d=48 s=0 engine low             7.2 s  obj   39.327  P_ref 0.9575  iters 114 status 0
+d=48 s=0 engine high            8.9 s  obj   39.327  P_ref 0.9575  iters 114 status 0
+d=48 s=0 engine highest        21.1 s  obj   39.327  P_ref 0.9575  iters 114 status 0
+d=48 s=0 engine smooth         34.0 s  obj   39.327  P_ref 0.9575  iters 114 status 0
+d=48 s=0 engine ovus           10.0 s  obj   39.355  P_ref 0.9571  iters 101 status 0
+d=48 s=0 GHK-256 fixed         21.8 s  obj   39.327  P_ref 0.9575  iters 114 status 0
+d=48 s=0 GHK-1024 fixed        69.7 s  obj   39.327  P_ref 0.9575  iters 114 status 0
+d=48 s=0 engine high, Plackett grad    65.0 s  obj   39.327  P_ref 0.9575  iters 114 status 0
+d=48 s=1 engine low             7.0 s  obj   39.177  P_ref 0.9599  iters 118 status 0
+d=48 s=1 engine high            8.9 s  obj   39.177  P_ref 0.9599  iters 118 status 0
+d=48 s=1 engine highest        20.9 s  obj   39.177  P_ref 0.9599  iters 118 status 0
+d=48 s=1 engine smooth         34.7 s  obj   39.177  P_ref 0.9599  iters 118 status 0
+d=48 s=1 engine ovus            8.9 s  obj   39.177  P_ref 0.9599  iters 90 status 0
+d=48 s=1 GHK-256 fixed         21.8 s  obj   39.177  P_ref 0.9599  iters 118 status 0
+d=48 s=1 GHK-1024 fixed        70.0 s  obj   39.177  P_ref 0.9599  iters 118 status 0
+d=48 s=1 engine high, Plackett grad    64.8 s  obj   39.177  P_ref 0.9599  iters 118 status 0
+d=48 s=2 engine low             7.3 s  obj   39.364  P_ref 0.9798  iters 119 status 0
+d=48 s=2 engine high            9.4 s  obj   39.364  P_ref 0.9798  iters 119 status 0
+d=48 s=2 engine highest        21.7 s  obj   39.364  P_ref 0.9798  iters 119 status 0
+d=48 s=2 engine smooth         35.3 s  obj   39.364  P_ref 0.9798  iters 119 status 0
+d=48 s=2 engine ovus           11.0 s  obj   39.364  P_ref 0.9798  iters 119 status 0
+d=48 s=2 GHK-256 fixed         22.8 s  obj   39.364  P_ref 0.9798  iters 119 status 0
+d=48 s=2 GHK-1024 fixed        71.7 s  obj   39.364  P_ref 0.9798  iters 119 status 0
+d=48 s=2 engine high, Plackett grad    67.2 s  obj   39.364  P_ref 0.9798  iters 119 status 0
+Traceback (most recent call last):
+  File "/home/ubuntu/projects/orthant_rfc/analysis/T71/run_rest.py", line 3, in <module>
+    t71.run(ds=(32, 48))
+  File "/home/ubuntu/projects/orthant_rfc/analysis/T71/t71.py", line 252, in run
+    summary(pd.DataFrame(rows), __version__)
+  File "/home/ubuntu/projects/orthant_rfc/analysis/T71/t71.py", line 257, in summary
+    df = df.merge(best.reset_index(), on=["d", "seed"], how="left")
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/miniconda3/lib/python3.12/site-packages/pandas/core/frame.py", line 10859, in merge
+    return merge(
+           ^^^^^^
+  File "/home/ubuntu/miniconda3/lib/python3.12/site-packages/pandas/core/reshape/merge.py", line 170, in merge
+    op = _MergeOperation(
+         ^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/miniconda3/lib/python3.12/site-packages/pandas/core/reshape/merge.py", line 794, in __init__
+    ) = self._get_merge_keys()
+        ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/miniconda3/lib/python3.12/site-packages/pandas/core/reshape/merge.py", line 1298, in _get_merge_keys
+    right_keys.append(right._get_label_or_level_values(rk))
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/miniconda3/lib/python3.12/site-packages/pandas/core/generic.py", line 1914, in _get_label_or_level_values
+    raise KeyError(key)
+KeyError: 'd'

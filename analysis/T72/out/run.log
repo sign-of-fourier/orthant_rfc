@@ -1,0 +1,90 @@
+d=16 s=0 engine low             0.5 s  obj  121.425  P_ref 0.9230  iters 57 status 0
+d=16 s=0 engine high            0.6 s  obj  121.459  P_ref 0.9098  iters 56 status 0
+d=16 s=0 engine highest         1.0 s  obj  121.531  P_ref 0.9041  iters 49 status 0
+d=16 s=0 engine smooth          1.2 s  obj  121.524  P_ref 0.8997  iters 56 status 0
+d=16 s=0 engine ovus            0.7 s  obj  121.547  P_ref 0.9017  iters 70 status 0
+d=16 s=0 GHK-256 fixed          1.3 s  obj  121.594  P_ref 0.9002  iters 54 status 0
+d=16 s=0 GHK-1024 fixed         3.8 s  obj  121.557  P_ref 0.9002  iters 61 status 0
+d=16 s=1 engine low             0.6 s  obj  121.390  P_ref 0.9185  iters 61 status 0
+d=16 s=1 engine high            0.5 s  obj  121.474  P_ref 0.9123  iters 51 status 0
+d=16 s=1 engine highest         1.2 s  obj  121.507  P_ref 0.9022  iters 62 status 0
+d=16 s=1 engine smooth          1.0 s  obj  121.524  P_ref 0.8997  iters 48 status 0
+d=16 s=1 engine ovus            0.6 s  obj  121.547  P_ref 0.9017  iters 54 status 0
+d=16 s=1 GHK-256 fixed          1.1 s  obj  121.618  P_ref 0.8958  iters 51 status 0
+d=16 s=1 GHK-1024 fixed         3.6 s  obj  121.596  P_ref 0.8999  iters 57 status 0
+d=16 s=2 engine low             0.5 s  obj  121.425  P_ref 0.9230  iters 52 status 0
+d=16 s=2 engine high            0.6 s  obj  121.474  P_ref 0.9123  iters 59 status 0
+d=16 s=2 engine highest         1.1 s  obj  121.569  P_ref 0.9046  iters 54 status 0
+d=16 s=2 engine smooth          1.1 s  obj  121.523  P_ref 0.8971  iters 46 status 0
+d=16 s=2 engine ovus            0.7 s  obj  121.588  P_ref 0.9014  iters 60 status 0
+d=16 s=2 GHK-256 fixed          1.2 s  obj  121.589  P_ref 0.9010  iters 50 status 0
+d=16 s=2 GHK-1024 fixed         4.0 s  obj  121.595  P_ref 0.9002  iters 62 status 0
+d=32 s=0 engine low             2.7 s  obj  120.969  P_ref 0.9234  iters 92 status 0
+d=32 s=0 engine high            2.8 s  obj  121.091  P_ref 0.9155  iters 81 status 0
+d=32 s=0 engine highest         6.4 s  obj  121.269  P_ref 0.9048  iters 90 status 0
+d=32 s=0 engine smooth         10.9 s  obj  121.416  P_ref 0.8905  iters 91 status 0
+d=32 s=0 engine ovus            4.6 s  obj  121.307  P_ref 0.9020  iters 124 status 0
+d=32 s=0 GHK-256 fixed          7.8 s  obj  121.394  P_ref 0.8940  iters 98 status 0
+d=32 s=0 GHK-1024 fixed        27.8 s  obj  121.333  P_ref 0.9002  iters 127 status 0
+d=32 s=1 engine low             2.2 s  obj  120.969  P_ref 0.9234  iters 78 status 0
+d=32 s=1 engine high            2.9 s  obj  121.092  P_ref 0.9155  iters 86 status 0
+d=32 s=1 engine highest         6.3 s  obj  121.268  P_ref 0.9048  iters 87 status 0
+d=32 s=1 engine smooth          9.8 s  obj  121.416  P_ref 0.8904  iters 91 status 0
+d=32 s=1 engine ovus            7.8 s  obj  121.309  P_ref 0.9019  iters 197 status 0
+d=32 s=1 GHK-256 fixed          8.6 s  obj  121.446  P_ref 0.8885  iters 107 status 0
+d=32 s=1 GHK-1024 fixed        22.4 s  obj  121.350  P_ref 0.8990  iters 91 status 0
+d=32 s=2 engine low             2.6 s  obj  120.969  P_ref 0.9234  iters 96 status 0
+d=32 s=2 engine high            2.6 s  obj  121.091  P_ref 0.9155  iters 72 status 0
+d=32 s=2 engine highest         7.7 s  obj  121.269  P_ref 0.9048  iters 110 status 0
+d=32 s=2 engine smooth         22.4 s  obj  121.385  P_ref 0.8898  iters 137 status 0
+d=32 s=2 engine ovus            8.5 s  obj  121.388  P_ref 0.8956  iters 200 status 9
+d=32 s=2 GHK-256 fixed          9.7 s  obj  121.344  P_ref 0.8990  iters 125 status 0
+d=32 s=2 GHK-1024 fixed        22.0 s  obj  121.319  P_ref 0.9000  iters 82 status 0
+d=48 s=0 engine low             5.9 s  obj  121.078  P_ref 0.9207  iters 78 status 0
+d=48 s=0 engine high            8.6 s  obj  121.130  P_ref 0.9191  iters 80 status 0
+d=48 s=0 engine highest        26.2 s  obj  121.670  P_ref 0.9028  iters 119 status 0
+d=48 s=0 engine smooth        125.0 s  obj  122.085  P_ref 0.8489  iters 200 status 9
+d=48 s=0 engine ovus           34.8 s  obj  121.860  P_ref 0.8818  iters 200 status 9
+d=48 s=0 GHK-256 fixed         32.6 s  obj  121.940  P_ref 0.8796  iters 195 status 0
+d=48 s=0 GHK-1024 fixed        69.7 s  obj  121.769  P_ref 0.8970  iters 116 status 0
+d=48 s=1 engine low             7.1 s  obj  121.275  P_ref 0.9290  iters 86 status 0
+d=48 s=1 engine high            8.7 s  obj  121.452  P_ref 0.9224  iters 107 status 0
+d=48 s=1 engine highest       100.4 s  obj  121.699  P_ref 0.9036  iters 200 status 9
+d=48 s=1 engine smooth        103.6 s  obj  122.137  P_ref 0.8440  iters 200 status 9
+d=48 s=1 engine ovus           34.1 s  obj  121.935  P_ref 0.8762  iters 200 status 9
+d=48 s=1 GHK-256 fixed         29.2 s  obj  121.914  P_ref 0.8821  iters 173 status 0
+d=48 s=1 GHK-1024 fixed        75.7 s  obj  121.763  P_ref 0.8977  iters 144 status 0
+d=48 s=2 engine low             6.7 s  obj  121.276  P_ref 0.9293  iters 100 status 0
+d=48 s=2 engine high            7.0 s  obj  121.347  P_ref 0.9231  iters 80 status 0
+d=48 s=2 engine highest        54.9 s  obj  121.707  P_ref 0.9009  iters 200 status 9
+d=48 s=2 engine smooth        116.9 s  obj  122.253  P_ref 0.8210  iters 200 status 9
+d=48 s=2 engine ovus           34.5 s  obj  122.025  P_ref 0.8567  iters 200 status 9
+d=48 s=2 GHK-256 fixed         34.3 s  obj  121.972  P_ref 0.8760  iters 200 status 9
+d=48 s=2 GHK-1024 fixed        94.3 s  obj  121.864  P_ref 0.8880  iters 184 status 0
+# T71 results (multivariate-probit 0.3.6, 2 threads, target P >= 0.90)
+
+secs = optimizer wall time (median over starts); rows = orthants evaluated; gap = best feasible objective over arms (same start) minus this arm's (mean; negative = above the best feasible, i.e. infeasible); P_ref = reference P(all listed) of the final design (mean, min); feasible = share with P_ref >= target - 2 SE.
+
+| d | arm | secs | rows | iters | gap | P_ref mean | P_ref min | feasible |
+|---|---|---|---|---|---|---|---|---|
+| 16 | engine low | 0.5 | 3630 | 57 | 0.166 | 0.9215 | 0.9185 | 1.00 |
+| 16 | engine high | 0.6 | 3498 | 56 | 0.110 | 0.9115 | 0.9098 | 1.00 |
+| 16 | engine highest | 1.1 | 3498 | 54 | 0.043 | 0.9037 | 0.9022 | 1.00 |
+| 16 | engine smooth | 1.1 | 3201 | 48 | 0.055 | 0.8988 | 0.8971 | 0.00 |
+| 16 | engine ovus | 0.7 | 3762 | 60 | 0.018 | 0.9016 | 0.9014 | 1.00 |
+| 16 | GHK-256 fixed | 1.2 | 3432 | 51 | -0.022 | 0.8990 | 0.8958 | 0.67 |
+| 16 | GHK-1024 fixed | 3.8 | 3795 | 61 | -0.004 | 0.9001 | 0.8999 | 0.67 |
+| 32 | engine low | 2.6 | 11310 | 92 | 0.351 | 0.9234 | 0.9234 | 1.00 |
+| 32 | engine high | 2.8 | 10595 | 81 | 0.229 | 0.9155 | 0.9155 | 1.00 |
+| 32 | engine highest | 6.4 | 10920 | 90 | 0.052 | 0.9048 | 0.9048 | 1.00 |
+| 32 | engine smooth | 10.9 | 14300 | 91 | -0.085 | 0.8902 | 0.8898 | 0.00 |
+| 32 | engine ovus | 7.8 | 28015 | 197 | -0.014 | 0.8999 | 0.8956 | 0.67 |
+| 32 | GHK-256 fixed | 8.6 | 12805 | 107 | -0.074 | 0.8938 | 0.8885 | 0.00 |
+| 32 | GHK-1024 fixed | 22.4 | 10985 | 91 | -0.013 | 0.8998 | 0.8990 | 0.67 |
+| 48 | engine low | 6.7 | 18527 | 86 | 0.482 | 0.9263 | 0.9207 | 1.00 |
+| 48 | engine high | 8.6 | 19303 | 80 | 0.382 | 0.9215 | 0.9191 | 1.00 |
+| 48 | engine highest | 54.9 | 56745 | 200 | 0.000 | 0.9024 | 0.9009 | 1.00 |
+| 48 | engine smooth | 116.9 | 75078 | 200 | -0.467 | 0.8380 | 0.8210 | 0.00 |
+| 48 | engine ovus | 34.5 | 78085 | 200 | -0.248 | 0.8716 | 0.8567 | 0.00 |
+| 48 | GHK-256 fixed | 32.6 | 30943 | 195 | -0.250 | 0.8793 | 0.8760 | 0.00 |
+| 48 | GHK-1024 fixed | 75.7 | 23377 | 144 | -0.106 | 0.8942 | 0.8880 | 0.00 |

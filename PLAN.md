@@ -82,6 +82,23 @@ T38 open.
   100%. Fail: taste spreads 87.8% [82.1, 92.2] (too narrow), none's mean 15% (biased +0.32 by holding none's spread
   at 0; none share 80% covered, 0.15 pts low). Curvature warning back on 1 / 20. ~$0.30.
   [Write-up](analysis/cpu_pertask/TEST.md#t50--range-coverage-of-the-paid-tier-cpu-fit-2026-11-11-coveragepy-out_coveragejson).
+- **T75 · Tiered screen for a 32-recipe batch: random subsets and local moves (2026-11-29): KILL.** T74's GP. Random
+  subsets of a 500-recipe pool: independence (1 us/batch) ranks as well as engine order 0 (97 us); 10M batches reach
+  q-PI 0.166 vs 0.402 by joint search. Harder set (4-16 swaps around T74's optimum, 89% with a pair >= 0.97): OVUS
+  keeps 90-95% of the true top 1% in its top 5-10% at 97 us; engine low/highest keep under half, high 70-80%, at
+  2-7x OVUS's cost. Screen = OVUS -> GHK-1024. One seed. [Write-up](analysis/T75/TEST.md).
+- **T74 · Joint q-PI batch design, q = 32, GP over 6-D recipes (2026-11-29): KILL.** L-BFGS-B over all 192
+  coordinates. Optimized batches form clusters of near-duplicates (corr 0.92-0.95). GHK-1024 fixed best (true q-PI
+  0.290, 41 s), tempered draws-4096 0.286; engine, OVUS and an unreleased variant stall on line-search failures
+  (switch jumps) at 0.23-0.26 and overclaim 0.02-0.08; switch-free "smooth" runs on but overclaims 0.065.
+  [Write-up](analysis/T74/TEST.md).
+- **T72 · T71 with conjoint uncertainty, d = 48 at 90% and 95% (2026-11-28 / 29): not a showcase.** At 90% engine
+  highest is the only arm on target (GHK and OVUS overpromise). At 95% conditioned part-worth draws (Sobol, K = 18)
+  are on target every start in 38 s; highest misses 4/10 from SLSQP's iteration cap (smooth surface, no kinks);
+  warm start high > highest fixes it (3/3, ~2x faster than draws on 3 starts, contribution tied). Independence ≈
+  engine high. [Write-up](analysis/T72/TEST.md).
+- **T71 · Chance-constrained product line, stylized shocks, d = 16-48 (2026-11-28).** Engine 3-8x faster than
+  GHK-1024 for the same layout; vs OVUS modest. [Write-up](analysis/T71/TEST.md).
 - **T69 · Large-shelf simulator shares: simulated shoppers vs GHK vs the engine, d = 24-60 (registered
   2026-11-28, not run).** Paid shelves reach 60 products; above 25 alternatives the product counts shares over
   simulated shoppers (T42), and the engine was never compared with that. T41's world, 10 shelves per size, shares
