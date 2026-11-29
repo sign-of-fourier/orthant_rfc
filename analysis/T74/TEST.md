@@ -38,3 +38,11 @@ KILL for the engine as showcase. Joint batch search drives batches into clusters
 weak ground: it either jumps (switches -> optimizer stalls) or overclaims (switch-free modes). Best: GHK-1024 fixed,
 then tempered draws-4096. Open engine problem: accurate, smooth handling of nested clusters (near-duplicates
 inside weakly linked groups).
+
+## Follow-up: would an OVUS/engine hybrid fix this? (analysis only, 2026-11-29, no new runs)
+No. T74 was lost on smoothness, not accuracy.
+- On the optimized clusters OVUS is already as accurate as GHK-1024: it overclaims +0.021 against GHK's +0.024. Routing those batches to OVUS adds no accuracy.
+- OVUS lost because it stopped at a line-search failure after 15 iterations. Its limit-based variable order changes from call to call, and every change is a small jump. The engine has the same problem at its near-duplicate switch.
+- A switch hybrid adds a third jump: the router boundary. The optimizer pushes batches into clusters, so it would cross that boundary constantly.
+
+Candidate that might work (untested): a smooth OVUS, with the variable order frozen (set from the start batch, refreshed only between restarts) and analytic gradients. It keeps OVUS's cluster accuracy and its speed, without the jumps, which is what makes fixed-order GHK smooth. That would be an OVUS win, not an engine win. For the engine, the open problem above still stands.
