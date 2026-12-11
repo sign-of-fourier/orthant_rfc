@@ -1,0 +1,42 @@
+{
+ "10": {
+  "reps": [
+   0,
+   1,
+   2
+  ],
+  "twin_probit": 5.28,
+  "twin_hb": 7.02,
+  "twin_diff": 1.73,
+  "twin_diff_ci": [
+   1.05,
+   2.4
+  ],
+  "pair_probit": 0.631,
+  "pair_hb": 0.688,
+  "pair_diff_ci": [
+   0.03,
+   0.09
+  ]
+ },
+ "20": {
+  "reps": [
+   0,
+   1,
+   2
+  ],
+  "twin_probit": 3.84,
+  "twin_hb": 7.16,
+  "twin_diff": 3.33,
+  "twin_diff_ci": [
+   2.63,
+   3.98
+  ],
+  "pair_probit": 0.494,
+  "pair_hb": 0.758,
+  "pair_diff_ci": [
+   0.24,
+   0.28
+  ]
+ }
+}

@@ -1,0 +1,40 @@
+✓ Initialized. View run at 
+https://modal.com/apps/markshipman4273/main/ap-yI1mj2CX1QUs6yE79ruUkJ
+✓ Created objects.
+├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T78/nuts.py
+├── 🔨 Created mount 
+│   /home/ubuntu/projects/orthant_rfc/analysis/T78/data/mayor2025.csv.gz
+├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T78/plaus.py
+├── 🔨 Created mount PythonPackage:conjoint
+├── 🔨 Created function fit_long.
+└── 🔨 Created function probe.
+╭─ Modal Deprecation Warning (2025-06-27) ─────────────────────────────────────╮
+│ Function.map currently leaks an internal exception wrapping type             │
+│ (modal.exceptions.UserCodeException) when `return_exceptions=True` is set.   │
+│ In the future, this will change, and the underlying exception will be        │
+│ returned directly.                                                           │
+│ To opt into the future behavior and silence this warning, add                │
+│ `wrap_returned_exceptions=False`:                                            │
+│                                                                              │
+│     f.map(..., return_exceptions=True, wrap_returned_exceptions=False)       │
+│                                                                              │
+│ Source: /home/ubuntu/projects/orthant_rfc/analysis/T78/nuts.py:137           │
+│   for (n, cut), r in zip(jobs, fit_long.map(jobs, return_exceptions=True)):  │
+╰──────────────────────────────────────────────────────────────────────────────╯
+an error occurred during closing of asynchronous generator <async_generator object async_merge at 0x71d6c23d8ea0>
+asyncgen: <async_generator object async_merge at 0x71d6c23d8ea0>
+Traceback (most recent call last):
+  File "/home/ubuntu/miniconda3/lib/python3.12/site-packages/modal/_utils/async_utils.py", line 807, in __iter__
+    yield from run_async_gen(runner, self._async_iterable)
+GeneratorExit
+
+During handling of the above exception, another exception occurred:
+
+RuntimeError: aclose(): asynchronous generator is already running
+nuts_2000_blind 81.9 s, divergences 0 steps 95.0 err cand 6.03 | r_hat>1.01 or ess<400: {'tau_0': (1.037, 98), 'tau_1': (1.005, 94), 'tau_2': (1.029, 106), 'tau_3': (1.008, 123), 'tau_4': (1.023, 129), 'tau_5': (1.011, 133), 'tau_6': (1.009, 180), 'tau_7': (1.008, 178), 'tau_8': (1.008, 188), 'tau_9': (1.009, 342), 'tau_10': (1.04, 104), 'var_L_minus_M': (1.004, 99), 'var_C_minus_M': (1.036, 100), 'corr_L_C': (1.007, 136)}
+nuts_5000_blind 126.0 s, divergences 0 steps 127.0 err cand 3.96 | r_hat>1.01 or ess<400: {'tau_0': (1.02, 73), 'tau_1': (1.029, 52), 'tau_2': (1.008, 58), 'tau_3': (1.026, 52), 'tau_4': (1.011, 68), 'tau_5': (1.033, 59), 'tau_6': (1.008, 84), 'tau_7': (1.019, 83), 'tau_8': (1.003, 134), 'tau_9': (1.004, 142), 'tau_10': (1.016, 42), 'var_L_minus_M': (1.028, 53), 'var_C_minus_M': (1.019, 74), 'corr_L_C': (1.021, 75)}
+nuts_5000_holdout 147.9 s, divergences 0 steps 127.0 err cand 1.17 | r_hat>1.01 or ess<400: {'tau_0': (1.005, 103), 'tau_1': (1.004, 95), 'tau_2': (1.006, 88), 'tau_3': (1.006, 74), 'tau_4': (1.005, 87), 'tau_5': (1.01, 70), 'tau_6': (1.005, 90), 'tau_7': (1.005, 85), 'tau_8': (1.015, 78), 'tau_9': (1.004, 84), 'tau_10': (1.005, 75), 'var_L_minus_M': (1.004, 95), 'var_C_minus_M': (1.005, 102), 'corr_L_C': (1.016, 375)}
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/markshipman4273/main/ap-yI1mj2CX1QUs6yE79ruUkJ
+exit 0

@@ -1,0 +1,23 @@
+✓ Initialized. View run at 
+https://modal.com/apps/markshipman4273/main/ap-ovdfk68lNt0vgqd3Y0nUiY
+✓ Created objects.
+├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T79/t79.py
+├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T18/t18.py
+├── 🔨 Created function fit_sub.
+└── 🔨 Created function hb_sub.
+/usr/local/lib/python3.11/site-packages/torch/distributions/wishart.py:275: UserWarning: Singular sample detected.
+  warnings.warn("Singular sample detected.")
+/usr/local/lib/python3.11/site-packages/torch/distributions/wishart.py:275: UserWarning: Singular sample detected.
+  warnings.warn("Singular sample detected.")
+/usr/local/lib/python3.11/site-packages/torch/distributions/wishart.py:275: UserWarning: Singular sample detected.
+  warnings.warn("Singular sample detected.")
+[04:14:37] fit k=60 r0: 15.4 min, 1000 iter, grad max 1.4e+00
+[04:14:37] hb k=60 r0: 1.5 min, accept 0.30
+[04:14:37] fit k=60 r1: 15.2 min, 1000 iter, grad max 9.2e-01
+[04:14:38] hb k=60 r1: 1.5 min, accept 0.30
+[04:14:56] fit k=60 r2: 15.7 min, 1000 iter, grad max 7.0e-01
+[04:14:57] hb k=60 r2: 1.5 min, accept 0.30
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/markshipman4273/main/ap-ovdfk68lNt0vgqd3Y0nUiY
+exit 0

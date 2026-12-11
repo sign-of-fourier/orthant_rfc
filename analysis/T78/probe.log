@@ -1,0 +1,19 @@
+✓ Initialized. View run at 
+https://modal.com/apps/markshipman4273/main/ap-AuPSyfnLiPxxocgKtIKTsF
+✓ Created objects.
+├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T78/probe.py
+├── 🔨 Created mount 
+│   /home/ubuntu/projects/orthant_rfc/analysis/T78/data/mayor2025.csv.gz
+├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T78/plaus.py
+├── 🔨 Created mount PythonPackage:conjoint
+└── 🔨 Created function probe.
+logit: LL -16005.3 (0.21s)
+MNP: LL -12725.2, 337 iterations, 4 order rounds, CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH (19s)
+MNP Newton finish: +0.06 nats, 2 steps, 2 evaluations
+HB logit: acceptance 0.28 (25s)
+{"fit_s": 58.7, "sim_s": 0.6, "ll": -12725.394545941681, "timings": null, "cut": null, "warnings": []} total 63.9
+{'model': 1.03, 'hb_logit': 0.8, 'logit': 7.2} mean abs error, pts
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/markshipman4273/main/ap-AuPSyfnLiPxxocgKtIKTsF
+exit 0

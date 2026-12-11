@@ -1,0 +1,104 @@
+✓ Initialized. View run at 
+https://modal.com/apps/markshipman4273/main/ap-nCfk5wOIL2HFPE6DdcT86p
+✓ Created objects.
+├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T78/t78.py
+├── 🔨 Created mount 
+│   /home/ubuntu/projects/orthant_rfc/analysis/T78/data/mayor2025.csv.gz
+├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T78/plaus.py
+├── 🔨 Created mount PythonPackage:conjoint
+└── 🔨 Created function fit.
+╭─ Modal Deprecation Warning (2025-06-27) ─────────────────────────────────────╮
+│ Function.map currently leaks an internal exception wrapping type             │
+│ (modal.exceptions.UserCodeException) when `return_exceptions=True` is set.   │
+│ In the future, this will change, and the underlying exception will be        │
+│ returned directly.                                                           │
+│ To opt into the future behavior and silence this warning, add                │
+│ `wrap_returned_exceptions=False`:                                            │
+│                                                                              │
+│     f.map(..., return_exceptions=True, wrap_returned_exceptions=False)       │
+│                                                                              │
+│ Source: /home/ubuntu/projects/orthant_rfc/analysis/T78/t78.py:43             │
+│   for r in fit.map(jobs, return_exceptions=True):                            │
+╰──────────────────────────────────────────────────────────────────────────────╯
+Mamdani holdout 1 41.8 {'model': 1.27, 'logit': 7.33}
+Mamdani blind 1 46.0 {'model': 2.78, 'logit': 9.82}
+Cuomo holdout 1 38.0 {'model': 1.32, 'logit': 7.89}
+Cuomo blind 1 32.1 {'model': 5.94, 'logit': 9.89}
+Lander holdout 1 38.3 {'model': 1.73, 'logit': 3.58}
+Lander blind 1 34.2 {'model': 3.34, 'logit': 5.95}
+Adams holdout 1 37.9 {'model': 3.35, 'logit': 3.02}
+Adams blind 1 41.2 {'model': 5.26, 'logit': 3.04}
+Traceback (most recent call last):
+  File "/pkg/modal/_runtime/container_io_manager.py", line 947, in handle_input_exception
+    yield
+  File "/pkg/modal/_container_entrypoint.py", line 172, in run_input_sync
+    values = io_context.call_function_sync()
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pkg/modal/_runtime/container_io_manager.py", line 225, in call_function_sync
+    expected_value_or_values = self.finalized_function.callable(*args, **kwargs)
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/t78.py", line 34, in fit
+    r = plaus.one(job)
+        ^^^^^^^^^^^^^^
+  File "/root/plaus.py", line 123, in one
+    div, info = fit_and_divert(train, x, job["cut"], job["hb_iters"], log=job.get("log") and print or (lambda *a: None),
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/plaus.py", line 96, in fit_and_divert
+    res, _, arrays = run(D, spec, hb_iters=hb_iters, holdout_last=False, log=log, deadline=deadline)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/conjoint/cbc/run.py", line 135, in run
+    fit = mnp.fit(lik, th0, callback=lambda n, ll: progress("model", dict(evaluations=n, loglik=float(ll))),
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/conjoint/cbc/mnp.py", line 680, in fit
+    r = minimize(f, th, jac=True, method="L-BFGS-B", bounds=bounds or theta_bounds(lik.P, lik.spec),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/scipy/optimize/_minimize.py", line 784, in minimize
+    res = _minimize_lbfgsb(fun, x0, args, jac, bounds,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/scipy/optimize/_lbfgsb_py.py", line 420, in _minimize_lbfgsb
+    f, g = func_and_grad(x)
+           ^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/scipy/optimize/_differentiable_functions.py", line 412, in fun_and_grad
+    self._update_fun()
+  File "/usr/local/lib/python3.12/site-packages/scipy/optimize/_differentiable_functions.py", line 362, in _update_fun
+    fx = self._wrapped_fun(self.x)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/scipy/_lib/_util.py", line 544, in __call__
+    fx = self.f(np.copy(x), *self.args)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/scipy/optimize/_optimize.py", line 80, in __call__
+    self._compute_if_needed(x, *args)
+  File "/usr/local/lib/python3.12/site-packages/scipy/optimize/_optimize.py", line 74, in _compute_if_needed
+    fg = self.fun(x, *args)
+         ^^^^^^^^^^^^^^^^^^
+  File "/root/conjoint/cbc/mnp.py", line 670, in f
+    ll, g = lik(th)
+            ^^^^^^^
+  File "/root/conjoint/cbc/mnp.py", line 420, in __call__
+    ll = self._chunk_ll(th, r)
+         ^^^^^^^^^^^^^^^^^^^^^
+  File "/root/conjoint/cbc/mnp.py", line 406, in _chunk_ll
+    L = torch.linalg.cholesky(cov)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch._C._LinAlgError: linalg.cholesky: (Batch element 0): The factorization could not be completed because the input is not positive-definite (the leading minor of order 17 is not positive-definite).
+Mamdani holdout 2 34.1 {'model': 1.24, 'logit': 7.09}
+Mamdani blind 2 32.0 {'model': 3.05, 'logit': 9.7}
+Cuomo holdout 2 33.8 {'model': 1.14, 'logit': 8.21}
+failed: UserCodeException(_LinAlgError('linalg.cholesky: (Batch element 0): The factorization could not be completed because the input is not positive-definite (the leading minor of order 17 is not positive-d
+Lander holdout 2 33.8 {'model': 1.65, 'logit': 3.62}
+Lander blind 2 37.4 {'model': 2.43, 'logit': 5.69}
+Adams holdout 2 33.4 {'model': 3.44, 'logit': 3.05}
+Adams blind 2 39.8 {'model': 4.68, 'logit': 3.19}
+Mamdani holdout 3 32.3 {'model': 0.9, 'logit': 7.25}
+Mamdani blind 3 28.6 {'model': 2.09, 'logit': 9.66}
+Cuomo holdout 3 33.5 {'model': 1.53, 'logit': 8.1}
+Cuomo blind 3 31.0 {'model': 6.36, 'logit': 9.95}
+Lander holdout 3 33.0 {'model': 1.79, 'logit': 3.74}
+Lander blind 3 32.0 {'model': 2.9, 'logit': 5.75}
+Adams holdout 3 33.7 {'model': 3.28, 'logit': 3.08}
+Adams blind 3 31.0 {'model': 4.62, 'logit': 3.37}
+23 of 24 fits
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/markshipman4273/main/ap-nCfk5wOIL2HFPE6DdcT86p
+exit 0

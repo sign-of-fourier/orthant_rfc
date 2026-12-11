@@ -1,0 +1,15 @@
+✓ Initialized. View run at 
+https://modal.com/apps/markshipman4273/main/ap-G79caAhC7UZES3hbtaW5xR
+✓ Created objects.
+├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T79/t79.py
+├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T18/t18.py
+├── 🔨 Created function fit_sub.
+└── 🔨 Created function hb_sub.
+[03:57:56] refit60 r0: 4.5 min, 300 more iter, nll 43319.62, grad max 5.3e-01
+[03:57:57] refit60 r1: 4.5 min, 300 more iter, nll 43274.65, grad max 8.8e-01
+[03:57:57] refit60 r2: 4.5 min, 300 more iter, nll 43376.44, grad max 9.1e-01
+Stopping app - local entrypoint completed.
+Runner terminated.
+✓ App completed. View run at 
+https://modal.com/apps/markshipman4273/main/ap-G79caAhC7UZES3hbtaW5xR
+exit 0

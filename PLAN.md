@@ -82,6 +82,31 @@ T38 open.
   100%. Fail: taste spreads 87.8% [82.1, 92.2] (too narrow), none's mean 15% (biased +0.32 by holding none's spread
   at 0; none share 80% covered, 0.15 pts low). Curvature warning back on 1 / 20. ~$0.30.
   [Write-up](analysis/cpu_pertask/TEST.md#t50--range-coverage-of-the-paid-tier-cpu-fit-2026-11-11-coveragepy-out_coveragejson).
+- **T79 · Shown-set size at fixed sample, probit vs HB-MNL on near-twin diversion (2026-12-10).** T31 world, stress truth, N 1,000 x 12, k of 60 SKUs per task. Near-twin diversion error, ours vs HB: 10 shown 5.3 vs 7.0 (+1.7 [1.1, 2.4]); 20 shown 3.8 vs 7.2 (+3.3 [2.6, 4.0]); 60 shown (T31 fits) 7.5 vs 8.3 (+0.7 [-0.7, 2.1]). The 60 result has our error rising with more data: unchecked convergence of T31's J = 60 fits on diversion. 2026-12-11: the 60-shown fits are converged for diversion (300 more iterations: 7.54 -> 7.41); 100-SKU world built (top 100 dunnhumby soft drinks), 60 of 100 shown: 7.8 vs 9.0 (+1.2 [0.1, 2.3]). Edge in every cell, largest at 20 of 60. Same number shown, bigger pool (user's like-for-like): 10 shown +1.7 (pool 60) vs +1.4 (pool 100); 20 shown +3.3 vs +1.7: at a fixed sample the bigger pool does not widen the edge (fewer choices per SKU); bigger sample at pool 100 untested. Spend about $12 (incl. $5.90 lost to a refit with no checkpoint). analysis/T79/TEST.md.
+- **T78 · Where voters go when their candidate is out (NYC 2025 Democratic mayoral primary CVR): PAUSED (2026-12-09).** Current state, corrections and the open "which model, beforehand" question: TEST.md "Where it stands". In short: big edge over HB at Sawtooth settings (mostly non-convergence); 1.4-3.3 pts over converged HB for concentrated lanes only (2025, 2 candidates); 2021 is mostly a no-lane election (0.16-0.24), fits not run. H1: probit predicts a dropped candidate's transfers better than rank-ordered logit and HB logit
+  (holdout and blind dropout); H2: better held-out rankings. 1,077,230 ballots; replay matches the certified rounds
+  exactly (overvote ends the ballot). For a blog piece. Plausibility (24 H100 fits, N = 2,000, ~$3.70): on the
+  ordinary holdout HB logit ties or edges the probit (0.1-0.6 pts); on the blind dropout the probit is closer in
+  11 of 11 fits (Mamdani's transfers 2.6 vs HB 7.2 vs logit 9.7 pts); plain logit best for Adams, whose voters
+  split broadly. Main run (120 H100 fits, N = 500 / 2,000 / 5,000 × 5 splits, + HB first choice and RFC, ~$15):
+  blind dropout, among candidates, at 2,000-5,000 the probit beats every HB simulator for Mamdani (2.4 vs 9.0-11.1
+  pts), Lander, Adams, CIs clear of zero; Cuomo tie / leaning probit. REVIEWED 2026-12-09: that HB is Sawtooth's
+  sampler at 20,000 iterations and is not converged; at 200,000 its Mamdani blind error is 3.95 vs probit 2.42
+  (split 1, 5,000), so the gap is mostly non-convergence. Against converged HB (NUTS, 24 fits, blind, 2,000 /
+  5,000 × 3 splits, ~$6.40): probit better for Mamdani and Lander by 1.4-3.3 pts (12/12 fits, narrowing with N),
+  marginally for Adams, not for Cuomo; R-hat still up to 1.065 (TEST.md "First pass against converged HB");
+  plain logit best where voters spread broadly (Adams, Cuomo); ordinary holdout: HB 0.2-0.8 pts better. H2 not
+  done. [Write-up](analysis/T78/TEST.md).
+- **T77 · TURF: the winner's reach corrected for being picked (run 2026-12-05): NOT AS DESIGNED.** Ice cream tutorial
+  truth and a 40-item near-tie truth, N = 200 / 500 / 2,000, k = 1 / 3 / 5, 300 surveys per cell. Today's winner reach
+  reads +0.4 to +3.1 pts high where sets are close (coverage down to 0.32); re-pick removes most of it there (coverage
+  better in 9 of 18 cells) but over-corrects where the winner is clear (worse in 3); "chance it's best" overconfident
+  (said 0.80 -> 0.59). Split sample unbiased but picks worse sets. ~$0.05. Round 2: stepwise in resamples falls short of a near-winner in
+  36-76% of resamples (0.1-1.1 pts); the better of the two cuts remaining bias to +0.04-0.50 but its ranges are too
+  narrow at N = 200-500, k = 5 (0.69 / 0.80); left-out respondents read low, ranges wide, coverage 0.94-1.00. ~$0.05. Round 3, new surveys: better-of-two number + stepwise range covers 0.81-0.96 (today
+  0.31-0.95), bias −0.84 to +1.38 (today up to +3.34); worse than today only for a clear winner (0.81 vs 0.95 at
+  hard40 N = 200, k = 1). ~$0.05. [Write-up](analysis/T77/TEST.md).
+- **T76 · Beer 0.0% launch in 8 markets at 1,000 / 2,500 / 10,000 respondents (run 2026-11-30).** Fictional 26-SKU beer shelf, error-component logit truth, market as a covariate; ours (pooled panel probit, full tastes, H100) vs HB logit pooled, per market, and with randomized first choice (holdout-tuned and oracle-tuned). Ours holds the truth in 88 / 78 / 67% of readouts by size (HB arms 8-37%): B KILLED (threshold 85% at 10,000), so no range claim at scale and A not claimed. Diversion / source-of-volume error: ours 3.0-3.2 pts vs HB 5.9-6.3 (CI excludes 0 at every size, also vs RFC as practised; vs the oracle tuning -0.4 to -0.8). Added profit: ours worse (29-32% vs 7-13%). Structure: nearest substitute right 78-82% vs HB 19% (oracle RFC 57%); decision-tree parts 1-3 of 5 in range. One cause: equal error share per strength level while the truth groups only the 0.0% products. 10,000 fit 3,745 s vs 5,696 s estimate. [Write-up](analysis/T76/TEST.md).
 - **T75 · Tiered screen for a 32-recipe batch: random subsets and local moves (2026-11-29): KILL.** T74's GP. Random
   subsets of a 500-recipe pool: independence (1 us/batch) ranks as well as engine order 0 (97 us); 10M batches reach
   q-PI 0.166 vs 0.402 by joint search. Harder set (4-16 swaps around T74's optimum, 89% with a pair >= 0.97): OVUS

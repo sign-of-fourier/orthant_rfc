@@ -1,0 +1,26 @@
+✓ Initialized. View run at 
+https://modal.com/apps/markshipman4273/main/ap-siFfYnHmEja5xWzidNrAyb
+✓ Created objects.
+├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T78/hbdiag.py
+├── 🔨 Created mount 
+│   /home/ubuntu/projects/orthant_rfc/analysis/T78/data/mayor2025.csv.gz
+├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T78/plaus.py
+├── 🔨 Created mount PythonPackage:conjoint
+├── 🔨 Created function diag.
+└── 🔨 Created function long.
+an error occurred during closing of asynchronous generator <async_generator object async_merge at 0x78fb841b12f0>
+asyncgen: <async_generator object async_merge at 0x78fb841b12f0>
+Traceback (most recent call last):
+  File "/home/ubuntu/miniconda3/lib/python3.12/site-packages/modal/_utils/async_utils.py", line 807, in __iter__
+    yield from run_async_gen(runner, self._async_iterable)
+GeneratorExit
+
+During handling of the above exception, another exception occurred:
+
+RuntimeError: aclose(): asynchronous generator is already running
+blind saved
+holdout saved
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/markshipman4273/main/ap-siFfYnHmEja5xWzidNrAyb
+exit 0

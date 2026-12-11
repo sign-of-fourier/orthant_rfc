@@ -1,0 +1,52 @@
+✓ Initialized. View run at 
+https://modal.com/apps/markshipman4273/main/ap-MFwwv28Gb13UWwENjNeIJJ
+✓ Created objects.
+├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T78/nuts.py
+├── 🔨 Created mount 
+│   /home/ubuntu/projects/orthant_rfc/analysis/T78/data/mayor2025.csv.gz
+├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T78/plaus.py
+├── 🔨 Created mount PythonPackage:conjoint
+├── 🔨 Created function probe.
+├── 🔨 Created function fit_long.
+└── 🔨 Created function fit_grid.
+╭─ Modal Deprecation Warning (2025-06-27) ─────────────────────────────────────╮
+│ Function.map currently leaks an internal exception wrapping type             │
+│ (modal.exceptions.UserCodeException) when `return_exceptions=True` is set.   │
+│ In the future, this will change, and the underlying exception will be        │
+│ returned directly.                                                           │
+│ To opt into the future behavior and silence this warning, add                │
+│ `wrap_returned_exceptions=False`:                                            │
+│                                                                              │
+│     f.map(..., return_exceptions=True, wrap_returned_exceptions=False)       │
+│                                                                              │
+│ Source: /home/ubuntu/projects/orthant_rfc/analysis/T78/nuts.py:164           │
+│   for r in fit_grid.map(jobs, return_exceptions=True):                       │
+╰──────────────────────────────────────────────────────────────────────────────╯
+2000 Mamdani 1 141.8 s div 0 rhat 1.005 ess 341 cand 6.10
+2000 Mamdani 2 129.3 s div 0 rhat 1.009 ess 204 cand 6.67
+2000 Mamdani 3 131.9 s div 0 rhat 1.011 ess 225 cand 4.54
+2000 Cuomo 1 128.7 s div 0 rhat 1.015 ess 139 cand 5.80
+2000 Cuomo 2 130.4 s div 0 rhat 1.039 ess 85 cand 5.89
+2000 Cuomo 3 129.0 s div 0 rhat 1.005 ess 175 cand 6.06
+2000 Lander 1 91.0 s div 0 rhat 1.006 ess 224 cand 5.62
+2000 Lander 2 91.3 s div 0 rhat 1.006 ess 179 cand 5.38
+2000 Lander 3 82.3 s div 0 rhat 1.020 ess 136 cand 5.34
+2000 Adams 1 82.7 s div 0 rhat 1.021 ess 135 cand 4.78
+2000 Adams 2 82.5 s div 0 rhat 1.015 ess 197 cand 4.73
+2000 Adams 3 118.9 s div 0 rhat 1.009 ess 248 cand 4.62
+5000 Mamdani 1 189.6 s div 0 rhat 1.019 ess 108 cand 3.99
+5000 Mamdani 2 173.0 s div 0 rhat 1.009 ess 234 cand 3.48
+5000 Mamdani 3 176.8 s div 0 rhat 1.013 ess 130 cand 3.26
+5000 Cuomo 1 198.2 s div 0 rhat 1.011 ess 208 cand 7.17
+5000 Cuomo 2 198.4 s div 0 rhat 1.065 ess 107 cand 7.48
+5000 Cuomo 3 307.5 s div 0 rhat 1.014 ess 206 cand 6.94
+5000 Lander 1 198.1 s div 0 rhat 1.003 ess 186 cand 4.36
+5000 Lander 2 165.2 s div 0 rhat 1.014 ess 218 cand 4.06
+5000 Lander 3 167.2 s div 0 rhat 1.006 ess 193 cand 3.90
+5000 Adams 1 183.2 s div 0 rhat 1.021 ess 144 cand 4.47
+5000 Adams 2 178.0 s div 0 rhat 1.008 ess 156 cand 3.84
+5000 Adams 3 181.9 s div 0 rhat 1.025 ess 144 cand 4.06
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/markshipman4273/main/ap-MFwwv28Gb13UWwENjNeIJJ
+exit 0

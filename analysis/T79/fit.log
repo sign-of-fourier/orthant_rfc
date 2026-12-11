@@ -1,0 +1,34 @@
+✓ Initialized. View run at 
+https://modal.com/apps/markshipman4273/main/ap-FD2pnruaEFsFNFHoysWmEt
+✓ Created objects.
+├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T79/t79.py
+├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T18/t18.py
+├── 🔨 Created function fit_sub.
+└── 🔨 Created function hb_sub.
+/usr/local/lib/python3.11/site-packages/torch/distributions/wishart.py:275: UserWarning: Singular sample detected.
+  warnings.warn("Singular sample detected.")
+/usr/local/lib/python3.11/site-packages/torch/distributions/wishart.py:275: UserWarning: Singular sample detected.
+  warnings.warn("Singular sample detected.")
+/usr/local/lib/python3.11/site-packages/torch/distributions/wishart.py:275: UserWarning: Singular sample detected.
+  warnings.warn("Singular sample detected.")
+/usr/local/lib/python3.11/site-packages/torch/distributions/wishart.py:275: UserWarning: Singular sample detected.
+  warnings.warn("Singular sample detected.")
+[02:27:23] fit k=10 r0: 0.7 min, 535 iter, grad max 2.5e+00
+/usr/local/lib/python3.11/site-packages/torch/distributions/wishart.py:275: UserWarning: Singular sample detected.
+  warnings.warn("Singular sample detected.")
+[02:28:07] hb k=10 r0: 1.5 min, accept 0.30
+[02:28:07] fit k=10 r1: 1.2 min, 902 iter, grad max 5.6e-01
+[02:28:07] hb k=10 r1: 1.5 min, accept 0.30
+[02:28:07] fit k=10 r2: 0.9 min, 627 iter, grad max 1.1e+00
+[02:28:07] hb k=10 r2: 1.4 min, accept 0.30
+[02:29:58] fit k=20 r0: 3.3 min, 848 iter, grad max 1.4e-01
+[02:29:59] hb k=20 r0: 1.4 min, accept 0.30
+[02:30:32] fit k=20 r1: 3.9 min, 989 iter, grad max 2.5e+00
+[02:30:32] hb k=20 r1: 1.4 min, accept 0.30
+[02:30:32] fit k=20 r2: 2.8 min, 711 iter, grad max 2.1e+00
+[02:30:32] hb k=20 r2: 1.5 min, accept 0.30
+Stopping app - local entrypoint completed.
+[modal-client] 2026-12-10T02:30:42+0000 Timed out waiting for final app logs.
+✓ App completed. View run at 
+https://modal.com/apps/markshipman4273/main/ap-FD2pnruaEFsFNFHoysWmEt
+exit 0

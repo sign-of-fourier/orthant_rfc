@@ -1,0 +1,14 @@
+[03:01:16] transactions 1,469,307 rows, 2469 households, 53 weeks
+[03:01:16] SOFT DRINKS: 1304 SKUs sold, 356 with >= 30 occasions; top 100 kept (occasions 155-2771)
+[03:01:17] stores with >= 200 category occasions: 76; cluster sizes [15, 61]
+[03:01:17] cluster 0: 15 stores, 4287 category occasions, 12861 outside, 677 households; choice-set size median 21; top-3 by sales [np.str_('1208|NB|SOFT DRINKS 12/18&15PK|12 OZ|5569230'), np.str_('103|NB|SOFT DRINKS 12/18&15PK|12 OZ|926905'), np.str_('103|NB|SOFT DRINKS 12/18&15PK|12 OZ|1016800')]
+[03:01:21] cluster 1: 61 stores, 20613 category occasions, 61839 outside, 2024 households; choice-set size median 23; top-3 by sales [np.str_('1208|NB|SOFT DRINKS 12/18&15PK|12 OZ|5569230'), np.str_('103|NB|SOFT DRINKS 12/18&15PK|12 OZ|8090521'), np.str_('1208|NB|SOFT DRINKS 12/18&15PK|12 OZ|5569471')]
+[03:01:21] near-duplicate pairs (same manufacturer + sub-commodity + same/adjacent size band): 372 of 4950; diet/regular pairs: not identifiable (no flavor or description field in this release)
+[03:01:21] size bands [13, 39, 43, 5]; private label 31; manufacturers {'103': np.int64(26), '1208': np.int64(22), '2224': np.int64(21), '69': np.int64(31)}
+[03:01:27]   K=1 it 0 ll -132226.8 w min 1.000
+[03:01:27] pooled MNL: b0 0.000, a0 range -5.18 to -3.23
+[03:02:39]   K=10: start ll [np.float64(-18499.4), np.float64(-18373.1), np.float64(-18476.1), np.float64(-18595.0), np.float64(-18565.2)]
+[03:02:39] cluster 0: ll -18373.1; merged 0; weights [0.296, 0.189, 0.096, 0.088, 0.078, 0.065, 0.059, 0.046, 0.043, 0.041]
+[03:09:08]   K=10: start ll [np.float64(-94288.5), np.float64(-94208.2), np.float64(-94044.6), np.float64(-94274.7), np.float64(-93897.3)]
+[03:09:08] cluster 1: ll -93897.3; merged 1; weights [0.38, 0.12, 0.102, 0.09, 0.078, 0.075, 0.074, 0.045, 0.035]
+exit 0
