@@ -1,0 +1,17 @@
+✓ Initialized. View run at 
+https://modal.com/apps/info-29741/main/ap-E5SZ5bhmob0dQAC2H9TniP
+✓ Created objects.
+├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T84/t84.py
+└── 🔨 Created function hb_remote.
+/usr/local/lib/python3.11/site-packages/torch/distributions/wishart.py:275: UserWarning: Singular sample detected.
+  warnings.warn("Singular sample detected.")
+/usr/local/lib/python3.11/site-packages/torch/distributions/wishart.py:275: UserWarning: Singular sample detected.
+  warnings.warn("Singular sample detected.")
+/usr/local/lib/python3.11/site-packages/torch/distributions/wishart.py:275: UserWarning: Singular sample detected.
+  warnings.warn("Singular sample detected.")
+[21:33:06] HBPW r0: 1.4 min, accept 0.30, knots [0.47 0.8  1.16 1.88 3.   8.5 ]
+[21:34:31] HBPW r1: 1.5 min, accept 0.30, knots [0.47 0.83 1.16 1.87 3.   8.5 ]
+[21:34:32] HBPW r2: 1.5 min, accept 0.30, knots [0.47 0.83 1.16 1.87 3.02 8.5 ]
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/info-29741/main/ap-E5SZ5bhmob0dQAC2H9TniP
