@@ -1,0 +1,10 @@
+✓ Initialized. View run at 
+https://modal.com/apps/info-29741/main/ap-svSS8ppdcevYnVvF1L51U8
+✓ Created objects.
+├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T82/t82.py
+├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T18/t18.py
+└── 🔨 Created function fit_panel.
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/info-29741/main/ap-svSS8ppdcevYnVvF1L51U8
+LP r1 (start: KP r1 without kernel): 2.9 min, 175 iter, converged True, nll 26988.5, grad max 1.5e-01

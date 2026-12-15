@@ -1,0 +1,24 @@
+✓ Initialized. View run at 
+https://modal.com/apps/info-29741/main/ap-pig3pMmliHFgRm8g75CLEW
+✓ Created objects.
+├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T81/t81.py
+├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T18/t18.py
+├── 🔨 Created function fit_k.
+└── 🔨 Created function hb_k.
+/usr/local/lib/python3.11/site-packages/torch/distributions/wishart.py:275: UserWarning: Singular sample detected.
+  warnings.warn("Singular sample detected.")
+[14:04:02] stress K r0: 2.9 min, 758 iter, nll 29887.0, s 0.561 l 0.907
+[14:04:02] stress K r1: 2.8 min, 717 iter, nll 29576.3, s 0.589 l 0.040
+[14:04:02] stress K r2: 2.9 min, 756 iter, nll 29465.9, s 0.017 l 0.085
+[14:05:01] gp L r0: 3.9 min, 1000 iter, nll 30675.4
+[14:05:01] gp K r0: 3.9 min, 1000 iter, nll 30676.7, s 0.027 l 0.093
+[14:05:01] gp HB r0: 1.8 min, accept 0.30
+[14:05:01] gp L r1: 3.4 min, 879 iter, nll 30705.8
+[14:05:01] gp K r1: 3.9 min, 1000 iter, nll 30705.1, s 1.317 l 0.029
+[14:05:01] gp HB r1: 1.8 min, accept 0.30
+[14:05:01] gp L r2: 3.9 min, 1000 iter, nll 30638.3
+[14:05:01] gp K r2: 3.2 min, 807 iter, nll 30637.5, s 0.118 l 0.018
+[14:06:43] gp HB r2: 1.8 min, accept 0.30
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/info-29741/main/ap-pig3pMmliHFgRm8g75CLEW

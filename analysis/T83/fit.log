@@ -1,0 +1,25 @@
+[17:21:50] knots [0.924, 1.374, 2.783]
+✓ Initialized. View run at 
+https://modal.com/apps/info-29741/main/ap-Xm8C82OcdXw7uD4Nn0pM0d
+✓ Created objects.
+├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T83/t83.py
+├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T18/t18.py
+└── 🔨 Created function fit_panel.
+[17:27:47] stress LP r0: 5.8 min, 375 iter, converged True, nll 26210.1, held-out ll -26039.7
+[17:27:47] stress KP r0: 5.4 min, 350 iter, converged True, nll 26221.9, held-out ll -26045.0, s 0.011 l 0.861
+[17:27:48] stress LP r1: 4.4 min, 275 iter, converged True, nll 26002.7, held-out ll -26400.7
+[17:27:48] stress KP r1: 0.9 min, 49 iter, converged True, nll 26140.8, held-out ll -26548.3, s 0.032 l 1.802
+[17:27:48] stress LP r2: 2.3 min, 147 iter, converged True, nll 26096.1, held-out ll -26063.8
+[17:27:48] stress KP r2: 2.5 min, 147 iter, converged True, nll 26103.2, held-out ll -26071.9, s 0.114 l 0.000
+[17:27:48] cmean LP r0: 3.2 min, 199 iter, converged True, nll 25527.5, held-out ll -25638.1
+[17:27:49] cmean KP r0: 5.1 min, 325 iter, converged True, nll 25523.3, held-out ll -25639.3, s 0.009 l 0.423
+[17:28:16] cmean SP r0: 6.2 min, 400 iter, converged True, nll 25462.2, held-out ll -25572.4, hinges [-0.16, -1.09, -0.42]
+[17:28:16] cmean LP r1: 4.4 min, 273 iter, converged True, nll 25547.9, held-out ll -25863.3
+[17:28:24] cmean KP r1: 5.5 min, 353 iter, converged True, nll 25551.9, held-out ll -25856.8, s 0.227 l 0.020
+[17:28:24] cmean SP r1: 0.5 min, 24 iter, converged True, nll 25825.7, held-out ll -26152.2, hinges [-1.0, -1.03, -0.54]
+[17:30:43] cmean LP r2: 6.2 min, 400 iter, converged True, nll 25478.6, held-out ll -25473.3
+[17:30:44] cmean KP r2: 2.8 min, 174 iter, converged True, nll 25588.8, held-out ll -25604.0, s 0.542 l 4.292
+[17:30:44] cmean SP r2: 4.5 min, 274 iter, converged True, nll 25416.2, held-out ll -25409.4, hinges [0.42, -0.89, -0.68]
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/info-29741/main/ap-Xm8C82OcdXw7uD4Nn0pM0d

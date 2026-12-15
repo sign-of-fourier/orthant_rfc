@@ -1,0 +1,19 @@
+✓ Initialized. View run at 
+https://modal.com/apps/info-29741/main/ap-jGLwkFIWd4sxH4v1KUNPZF
+✓ Created objects.
+├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T83/t83.py
+├── 🔨 Created mount /home/ubuntu/projects/orthant_rfc/analysis/T18/t18.py
+├── 🔨 Created function refit_panel.
+└── 🔨 Created function fit_panel.
+[17:36:20] stress KP r0: 4.4 min, 286 iter, 2 runs, converged True, nll 26214.5 (LP 26210.1), held-out ll -26042.9 (LP -26039.7), s 0.000 l 73.650
+[17:36:20] stress KP r1: 3.2 min, 205 iter, 2 runs, converged True, nll 25994.3 (LP 26002.7), held-out ll -26411.3 (LP -26400.7), s 0.136 l 0.646
+[17:36:56] stress KP r2: 5.0 min, 310 iter, 3 runs, converged True, nll 26083.4 (LP 26096.1), held-out ll -26050.6 (LP -26063.8), s 0.001 l 0.035
+[17:36:56] cmean KP r0: 3.9 min, 255 iter, 2 runs, converged True, nll 25521.8 (LP 25527.5), held-out ll -25639.0 (LP -25638.1), s 0.000 l 17.589
+[17:37:22] cmean SP r0: 5.4 min, 350 iter, 1 runs, converged False, nll 25457.9 (LP 25527.5), held-out ll -25571.6 (LP -25638.1), hinges [-0.22, -1.07, -0.45]
+[17:37:22] cmean KP r1: 2.7 min, 170 iter, 2 runs, converged True, nll 25535.7 (LP 25547.9), held-out ll -25857.7 (LP -25863.3), s 0.004 l 1.599
+[17:37:23] cmean SP r1: 2.7 min, 171 iter, 2 runs, converged True, nll 25450.2 (LP 25547.9), held-out ll -25789.1 (LP -25863.3), hinges [0.1, -1.17, -0.64]
+[17:37:23] cmean KP r2: 3.5 min, 222 iter, 2 runs, converged True, nll 25466.2 (LP 25478.6), held-out ll -25474.8 (LP -25473.3), s 0.000 l 0.000
+[17:37:23] cmean SP r2: 5.1 min, 325 iter, 1 runs, converged False, nll 25406.8 (LP 25478.6), held-out ll -25403.3 (LP -25473.3), hinges [0.17, -0.86, -0.69]
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/info-29741/main/ap-jGLwkFIWd4sxH4v1KUNPZF
